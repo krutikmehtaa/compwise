@@ -1,0 +1,411 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 441685,
+  "message": "Comp 3 has a garage apartment, please remove it.",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "not_supported_by_records",
+      "explanation": "The claim that Comp 3 has a garage apartment is not supported by the records. Improvements for Comp 3 show an attached garage but no separate second living unit."
+    }
+  ],
+  "original": {
+    "subject_prop_id": 441685,
+    "address": "18105  NORTH RIM DR",
+    "hood_cd": "T2100",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      441625,
+      441605,
+      441726,
+      441725,
+      441634,
+      441723,
+      441622,
+      441731,
+      441657,
+      441674,
+      441645,
+      182149
+    ],
+    "market_value": 945101.0,
+    "median_adjusted": 981458.0,
+    "gap": -0.0384689043816481,
+    "comparison": [
+      {
+        "prop_id": 441625,
+        "market_value": 944370.0,
+        "adj_land": 70528.0,
+        "adj_size": 908,
+        "adj_age": 33874,
+        "adjusted_value": 1049680.0,
+        "gross_pct": 11.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441605,
+        "market_value": 1173676.0,
+        "adj_land": -81428.0,
+        "adj_size": -2767,
+        "adj_age": 30193,
+        "adjusted_value": 1119674.0,
+        "gross_pct": 9.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441726,
+        "market_value": 855000.0,
+        "adj_land": -43971.0,
+        "adj_size": -5634,
+        "adj_age": -9472,
+        "adjusted_value": 795923.0,
+        "gross_pct": 6.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441725,
+        "market_value": 868681.0,
+        "adj_land": -45656.0,
+        "adj_size": 7588,
+        "adj_age": -9712,
+        "adjusted_value": 820901.0,
+        "gross_pct": 7.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441634,
+        "market_value": 748840.0,
+        "adj_land": 186865.0,
+        "adj_size": 15393,
+        "adj_age": 17949,
+        "adjusted_value": 969047.0,
+        "gross_pct": 29.4,
+        "flags": [
+          "F1",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441723,
+        "market_value": 844973.0,
+        "adj_land": 172562.0,
+        "adj_size": 17738,
+        "adj_age": 20403,
+        "adjusted_value": 1055676.0,
+        "gross_pct": 24.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441622,
+        "market_value": 796157.0,
+        "adj_land": 35712.0,
+        "adj_size": 14467,
+        "adj_age": -4944,
+        "adjusted_value": 841392.0,
+        "gross_pct": 6.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441731,
+        "market_value": 1076552.0,
+        "adj_land": 20847.0,
+        "adj_size": 38734,
+        "adj_age": -15200,
+        "adjusted_value": 1120933.0,
+        "gross_pct": 6.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 441657,
+        "market_value": 793760.0,
+        "adj_land": 173156.0,
+        "adj_size": 33248,
+        "adj_age": -6295,
+        "adjusted_value": 993869.0,
+        "gross_pct": 26.8,
+        "flags": [
+          "F1",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441674,
+        "market_value": 835000.0,
+        "adj_land": 116146.0,
+        "adj_size": -29318,
+        "adj_age": -18412,
+        "adjusted_value": 903416.0,
+        "gross_pct": 19.6,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441645,
+        "market_value": 642000.0,
+        "adj_land": 213005.0,
+        "adj_size": -26056,
+        "adj_age": 15528,
+        "adjusted_value": 844477.0,
+        "gross_pct": 39.7,
+        "flags": [
+          "F1",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 182149,
+        "market_value": 1063252.0,
+        "adj_land": 32441.0,
+        "adj_size": 43437,
+        "adj_age": 7583,
+        "adjusted_value": 1146713.0,
+        "gross_pct": 7.8,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 441685,
+    "address": "18105  NORTH RIM DR",
+    "hood_cd": "T2100",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      441625,
+      441605,
+      441726,
+      441725,
+      441634,
+      441723,
+      441622,
+      441731,
+      441657,
+      441674,
+      441645,
+      182149
+    ],
+    "market_value": 945101.0,
+    "median_adjusted": 981458.0,
+    "gap": -0.0384689043816481,
+    "comparison": [
+      {
+        "prop_id": 441625,
+        "market_value": 944370.0,
+        "adj_land": 70528.0,
+        "adj_size": 908,
+        "adj_age": 33874,
+        "adjusted_value": 1049680.0,
+        "gross_pct": 11.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441605,
+        "market_value": 1173676.0,
+        "adj_land": -81428.0,
+        "adj_size": -2767,
+        "adj_age": 30193,
+        "adjusted_value": 1119674.0,
+        "gross_pct": 9.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441726,
+        "market_value": 855000.0,
+        "adj_land": -43971.0,
+        "adj_size": -5634,
+        "adj_age": -9472,
+        "adjusted_value": 795923.0,
+        "gross_pct": 6.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441725,
+        "market_value": 868681.0,
+        "adj_land": -45656.0,
+        "adj_size": 7588,
+        "adj_age": -9712,
+        "adjusted_value": 820901.0,
+        "gross_pct": 7.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441634,
+        "market_value": 748840.0,
+        "adj_land": 186865.0,
+        "adj_size": 15393,
+        "adj_age": 17949,
+        "adjusted_value": 969047.0,
+        "gross_pct": 29.4,
+        "flags": [
+          "F1",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441723,
+        "market_value": 844973.0,
+        "adj_land": 172562.0,
+        "adj_size": 17738,
+        "adj_age": 20403,
+        "adjusted_value": 1055676.0,
+        "gross_pct": 24.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441622,
+        "market_value": 796157.0,
+        "adj_land": 35712.0,
+        "adj_size": 14467,
+        "adj_age": -4944,
+        "adjusted_value": 841392.0,
+        "gross_pct": 6.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441731,
+        "market_value": 1076552.0,
+        "adj_land": 20847.0,
+        "adj_size": 38734,
+        "adj_age": -15200,
+        "adjusted_value": 1120933.0,
+        "gross_pct": 6.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 441657,
+        "market_value": 793760.0,
+        "adj_land": 173156.0,
+        "adj_size": 33248,
+        "adj_age": -6295,
+        "adjusted_value": 993869.0,
+        "gross_pct": 26.8,
+        "flags": [
+          "F1",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441674,
+        "market_value": 835000.0,
+        "adj_land": 116146.0,
+        "adj_size": -29318,
+        "adj_age": -18412,
+        "adjusted_value": 903416.0,
+        "gross_pct": 19.6,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441645,
+        "market_value": 642000.0,
+        "adj_land": 213005.0,
+        "adj_size": -26056,
+        "adj_age": 15528,
+        "adjusted_value": 844477.0,
+        "gross_pct": 39.7,
+        "flags": [
+          "F1",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 182149,
+        "market_value": 1063252.0,
+        "adj_land": 32441.0,
+        "adj_size": 43437,
+        "adj_age": 7583,
+        "adjusted_value": 1146713.0,
+        "gross_pct": 7.8,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": false,
+  "message_to_homeowner": "I checked Comp 3 as you asked. The records show an attached garage but no separate living unit. I can\u2019t remove Comp 3 based on the garage apartment claim.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": "441726"
+      },
+      "ok": true
+    },
+    {
+      "tool": "decline_request",
+      "arguments": {
+        "kind": "not_supported_by_records",
+        "explanation": "The claim that Comp 3 has a garage apartment is not supported by the records. Improvements for Comp 3 show an attached \u2026"
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 3,
+  "tokens": 14774,
+  "seconds": 12.64
+}

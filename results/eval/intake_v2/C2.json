@@ -1,0 +1,364 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 553030,
+  "message": "We finished the attic two years ago, so the house is actually about 2,150 square feet now.",
+  "actions": [
+    {
+      "action": "correct_fact",
+      "field": "living_area",
+      "value": 2150.0,
+      "source": "homeowner_message: attic finished two years ago"
+    }
+  ],
+  "original": {
+    "subject_prop_id": 553030,
+    "address": "2651  KINNEY OAKS CT",
+    "hood_cd": "K3009",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      553028,
+      553083,
+      553019,
+      553021,
+      553025,
+      552962,
+      552965,
+      552971,
+      552975,
+      552961,
+      552976,
+      552958
+    ],
+    "market_value": 647791.0,
+    "median_adjusted": 648602.0,
+    "gap": -0.0012519470014248422,
+    "comparison": [
+      {
+        "prop_id": 553028,
+        "market_value": 619744.0,
+        "adj_land": 261.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 620005.0,
+        "gross_pct": 0.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 553083,
+        "market_value": 645178.0,
+        "adj_land": 2293.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 647471.0,
+        "gross_pct": 0.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 553019,
+        "market_value": 656674.0,
+        "adj_land": 464.0,
+        "adj_size": 0,
+        "adj_age": 3923,
+        "adjusted_value": 661061.0,
+        "gross_pct": 0.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 553021,
+        "market_value": 645138.0,
+        "adj_land": 784.0,
+        "adj_size": 0,
+        "adj_age": 3811,
+        "adjusted_value": 649733.0,
+        "gross_pct": 0.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 553025,
+        "market_value": 753125.0,
+        "adj_land": 406.0,
+        "adj_size": 0,
+        "adj_age": 4887,
+        "adjusted_value": 758418.0,
+        "gross_pct": 0.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 552962,
+        "market_value": 668451.0,
+        "adj_land": -2003.0,
+        "adj_size": 803,
+        "adj_age": -12050,
+        "adjusted_value": 655201.0,
+        "gross_pct": 2.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 552965,
+        "market_value": 625000.0,
+        "adj_land": -1219.0,
+        "adj_size": 717,
+        "adj_age": -10770,
+        "adjusted_value": 613728.0,
+        "gross_pct": 2.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 552971,
+        "market_value": 717907.0,
+        "adj_land": -68402.0,
+        "adj_size": 769,
+        "adj_age": -11541,
+        "adjusted_value": 638733.0,
+        "gross_pct": 11.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 552975,
+        "market_value": 635567.0,
+        "adj_land": -2699.0,
+        "adj_size": 735,
+        "adj_age": -11042,
+        "adjusted_value": 622561.0,
+        "gross_pct": 2.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 552961,
+        "market_value": 749852.0,
+        "adj_land": -2003.0,
+        "adj_size": 2907,
+        "adj_age": -14492,
+        "adjusted_value": 736264.0,
+        "gross_pct": 2.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 552976,
+        "market_value": 673781.0,
+        "adj_land": -2641.0,
+        "adj_size": 2856,
+        "adj_age": -12190,
+        "adjusted_value": 661806.0,
+        "gross_pct": 2.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 552958,
+        "market_value": 750989.0,
+        "adj_land": -110207.0,
+        "adj_size": 2833,
+        "adj_age": -15040,
+        "adjusted_value": 628575.0,
+        "gross_pct": 17.1,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 553030,
+    "address": "2651  KINNEY OAKS CT",
+    "hood_cd": "K3009",
+    "overrides": {
+      "living_area": 2150.0
+    },
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      552959,
+      552963,
+      553042,
+      552974,
+      553104,
+      552970,
+      553109,
+      553101,
+      553031,
+      552957,
+      552967,
+      553099
+    ],
+    "market_value": 647791.0,
+    "median_adjusted": 725919.5,
+    "gap": -0.12060757250409468,
+    "comparison": [
+      {
+        "prop_id": 552959,
+        "market_value": 691496.0,
+        "adj_land": -2003.0,
+        "adj_size": 3988,
+        "adj_age": -12741,
+        "adjusted_value": 680740.0,
+        "gross_pct": 2.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 552963,
+        "market_value": 674206.0,
+        "adj_land": -2003.0,
+        "adj_size": 4599,
+        "adj_age": -12222,
+        "adjusted_value": 664580.0,
+        "gross_pct": 2.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 553042,
+        "market_value": 784960.0,
+        "adj_land": -21632.0,
+        "adj_size": 7771,
+        "adj_age": 0,
+        "adjusted_value": 771099.0,
+        "gross_pct": 3.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 552974,
+        "market_value": 817130.0,
+        "adj_land": -2670.0,
+        "adj_size": -9299,
+        "adj_age": -16490,
+        "adjusted_value": 788671.0,
+        "gross_pct": 3.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 553104,
+        "market_value": 735485.0,
+        "adj_land": -77852.0,
+        "adj_size": -9712,
+        "adj_age": 3928,
+        "adjusted_value": 651849.0,
+        "gross_pct": 12.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 552970,
+        "market_value": 681550.0,
+        "adj_land": -3425.0,
+        "adj_size": 12477,
+        "adj_age": -12400,
+        "adjusted_value": 678202.0,
+        "gross_pct": 4.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 553109,
+        "market_value": 848515.0,
+        "adj_land": -60392.0,
+        "adj_size": -16273,
+        "adj_age": 0,
+        "adjusted_value": 771850.0,
+        "gross_pct": 9.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 553101,
+        "market_value": 835892.0,
+        "adj_land": -11378.0,
+        "adj_size": -17771,
+        "adj_age": 0,
+        "adjusted_value": 806743.0,
+        "gross_pct": 3.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 553031,
+        "market_value": 796981.0,
+        "adj_land": -115690.0,
+        "adj_size": -14220,
+        "adj_age": 0,
+        "adjusted_value": 667071.0,
+        "gross_pct": 16.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 552957,
+        "market_value": 945405.0,
+        "adj_land": -114540.0,
+        "adj_size": -22258,
+        "adj_age": -16982,
+        "adjusted_value": 791625.0,
+        "gross_pct": 16.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 552967,
+        "market_value": 793078.0,
+        "adj_land": -6414.0,
+        "adj_size": 24125,
+        "adj_age": -15656,
+        "adjusted_value": 795133.0,
+        "gross_pct": 5.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 553099,
+        "market_value": 646741.0,
+        "adj_land": -11378.0,
+        "adj_size": 17509,
+        "adj_age": 0,
+        "adjusted_value": 652872.0,
+        "gross_pct": 4.5,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": true,
+  "message_to_homeowner": "Thanks for the note. I updated the living area to reflect your attic finish and that the home is about 2,150 square feet. The results will be recomputed with this change.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "correct_fact",
+      "arguments": {
+        "field": "living_area",
+        "value": "2150",
+        "source": "homeowner_message: attic finished two years ago"
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 2,
+  "tokens": 7208,
+  "seconds": 7.36
+}

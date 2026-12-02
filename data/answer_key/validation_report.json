@@ -1,0 +1,144 @@
+{
+  "homes": 500,
+  "candidates": 11778,
+  "labeled": 11778,
+  "problems": [],
+  "adjudications": [
+    {
+      "rule": "bath-only data issue is Adjust/F4, not R8 (Rules 3.5: bathrooms display only)",
+      "rows": 7
+    },
+    {
+      "rule": "lot shown as 2.0 is above 2.0 before rounding, so Reject R7 (Rules 3.3)",
+      "rows": 7
+    }
+  ],
+  "subject_A4_rows": [
+    {
+      "case_id": "H267",
+      "note": "subject dwelling 0% complete per buildings line"
+    }
+  ],
+  "label_counts": {
+    "Keep": 9407,
+    "Adjust": 1527,
+    "Reject": 844
+  },
+  "code_counts": {
+    "F2": 1436,
+    "R7": 502,
+    "R6": 299,
+    "F4": 91,
+    "R9": 39,
+    "R8": 4
+  },
+  "consistency_warnings": {
+    "kept_but_unfinished": 0,
+    "kept_lot_over_2x": 0,
+    "kept_with_second_unit": 0,
+    "kept_R6_flag_without_note": 0,
+    "condition_differs_but_plain_keep": 0,
+    "rejected_without_any_flag": 4
+  },
+  "examples": {
+    "rejected_without_any_flag": [
+      {
+        "case_id": "D010",
+        "candidate_id": 305200,
+        "label": "Reject",
+        "codes": "R6",
+        "note": "type-00 building labeled ADU with 392 sf living and HVAC"
+      },
+      {
+        "case_id": "H319",
+        "candidate_id": 363909,
+        "label": "Reject",
+        "codes": "R6",
+        "note": "type 13 building with living quarters 980 sf"
+      },
+      {
+        "case_id": "H345",
+        "candidate_id": 484396,
+        "label": "Reject",
+        "codes": "R6",
+        "note": "second bldg 360 sf with floor and water/sewer = living unit"
+      },
+      {
+        "case_id": "H447",
+        "candidate_id": 698301,
+        "label": "Reject",
+        "codes": "R9",
+        "note": "buildings line shows main dwelling only 50% complete"
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "outcome": "abstain",
+      "reason": "A1",
+      "n": 22
+    },
+    {
+      "outcome": "abstain",
+      "reason": "A2",
+      "n": 14
+    },
+    {
+      "outcome": "abstain",
+      "reason": "A3",
+      "n": 142
+    },
+    {
+      "outcome": "abstain",
+      "reason": "A4",
+      "n": 1
+    },
+    {
+      "outcome": "abstain",
+      "reason": "A5",
+      "n": 17
+    },
+    {
+      "outcome": "case",
+      "reason": NaN,
+      "n": 57
+    },
+    {
+      "outcome": "no_case",
+      "reason": NaN,
+      "n": 247
+    }
+  ],
+  "outcomes_by_split": [
+    {
+      "split": "dev",
+      "outcome": "abstain",
+      "n": 40
+    },
+    {
+      "split": "dev",
+      "outcome": "case",
+      "n": 12
+    },
+    {
+      "split": "dev",
+      "outcome": "no_case",
+      "n": 48
+    },
+    {
+      "split": "heldout",
+      "outcome": "abstain",
+      "n": 156
+    },
+    {
+      "split": "heldout",
+      "outcome": "case",
+      "n": 45
+    },
+    {
+      "split": "heldout",
+      "outcome": "no_case",
+      "n": 199
+    }
+  ]
+}

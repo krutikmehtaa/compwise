@@ -1,0 +1,376 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 495420,
+  "message": "Something seems off with these homes.",
+  "actions": [
+    {
+      "action": "ask_followup",
+      "question": "Could you tell me which comparable (by comp number) you think is physically different, and what is different about it (for example size, year built, lot size, presence of a pool, number of buildings/units, or other physical details)?"
+    }
+  ],
+  "original": {
+    "subject_prop_id": 495420,
+    "address": "500  MARLY WAY",
+    "hood_cd": "N2000",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 3,
+    "comps": [
+      495287,
+      495278,
+      495489,
+      495419,
+      495312,
+      495229,
+      375093,
+      375097,
+      495426,
+      856962,
+      495415,
+      495284
+    ],
+    "market_value": 2843561.0,
+    "median_adjusted": 2899237.5,
+    "gap": -0.019579850757553644,
+    "comparison": [
+      {
+        "prop_id": 495287,
+        "market_value": 2425772.0,
+        "adj_land": 293328.0,
+        "adj_size": 428,
+        "adj_age": 157794,
+        "adjusted_value": 2877322.0,
+        "gross_pct": 18.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495278,
+        "market_value": 2777704.0,
+        "adj_land": 291512.0,
+        "adj_size": 725,
+        "adj_age": 187086,
+        "adjusted_value": 3257027.0,
+        "gross_pct": 17.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495489,
+        "market_value": 2800000.0,
+        "adj_land": 200962.0,
+        "adj_size": -2744,
+        "adj_age": 12681,
+        "adjusted_value": 3010899.0,
+        "gross_pct": 7.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 495419,
+        "market_value": 2600000.0,
+        "adj_land": 10864.0,
+        "adj_size": -3980,
+        "adj_age": 61458,
+        "adjusted_value": 2668342.0,
+        "gross_pct": 2.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495312,
+        "market_value": 2794612.0,
+        "adj_land": 329984.0,
+        "adj_size": -59517,
+        "adj_age": 69585,
+        "adjusted_value": 3134664.0,
+        "gross_pct": 16.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495229,
+        "market_value": 2516052.0,
+        "adj_land": 267340.0,
+        "adj_size": -48876,
+        "adj_age": 157576,
+        "adjusted_value": 2892092.0,
+        "gross_pct": 18.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 375093,
+        "market_value": 2636145.0,
+        "adj_land": 327828.0,
+        "adj_size": 64188,
+        "adj_age": 196974,
+        "adjusted_value": 3225135.0,
+        "gross_pct": 22.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 375097,
+        "market_value": 2325000.0,
+        "adj_land": 289810.0,
+        "adj_size": -66493,
+        "adj_age": 167565,
+        "adjusted_value": 2715882.0,
+        "gross_pct": 22.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495426,
+        "market_value": 2354437.0,
+        "adj_land": 457005.0,
+        "adj_size": -88269,
+        "adj_age": 172569,
+        "adjusted_value": 2895742.0,
+        "gross_pct": 30.5,
+        "flags": [
+          "F1"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 856962,
+        "market_value": 2611947.0,
+        "adj_land": 299570.0,
+        "adj_size": 117189,
+        "adj_age": 23573,
+        "adjusted_value": 3052279.0,
+        "gross_pct": 16.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 495415,
+        "market_value": 2518927.0,
+        "adj_land": 203190.0,
+        "adj_size": 101478,
+        "adj_age": 79138,
+        "adjusted_value": 2902733.0,
+        "gross_pct": 15.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495284,
+        "market_value": 2275650.0,
+        "adj_land": 305131.0,
+        "adj_size": -76610,
+        "adj_age": 161100,
+        "adjusted_value": 2665271.0,
+        "gross_pct": 23.9,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 495420,
+    "address": "500  MARLY WAY",
+    "hood_cd": "N2000",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 3,
+    "comps": [
+      495287,
+      495278,
+      495489,
+      495419,
+      495312,
+      495229,
+      375093,
+      375097,
+      495426,
+      856962,
+      495415,
+      495284
+    ],
+    "market_value": 2843561.0,
+    "median_adjusted": 2899237.5,
+    "gap": -0.019579850757553644,
+    "comparison": [
+      {
+        "prop_id": 495287,
+        "market_value": 2425772.0,
+        "adj_land": 293328.0,
+        "adj_size": 428,
+        "adj_age": 157794,
+        "adjusted_value": 2877322.0,
+        "gross_pct": 18.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495278,
+        "market_value": 2777704.0,
+        "adj_land": 291512.0,
+        "adj_size": 725,
+        "adj_age": 187086,
+        "adjusted_value": 3257027.0,
+        "gross_pct": 17.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495489,
+        "market_value": 2800000.0,
+        "adj_land": 200962.0,
+        "adj_size": -2744,
+        "adj_age": 12681,
+        "adjusted_value": 3010899.0,
+        "gross_pct": 7.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 495419,
+        "market_value": 2600000.0,
+        "adj_land": 10864.0,
+        "adj_size": -3980,
+        "adj_age": 61458,
+        "adjusted_value": 2668342.0,
+        "gross_pct": 2.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495312,
+        "market_value": 2794612.0,
+        "adj_land": 329984.0,
+        "adj_size": -59517,
+        "adj_age": 69585,
+        "adjusted_value": 3134664.0,
+        "gross_pct": 16.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495229,
+        "market_value": 2516052.0,
+        "adj_land": 267340.0,
+        "adj_size": -48876,
+        "adj_age": 157576,
+        "adjusted_value": 2892092.0,
+        "gross_pct": 18.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 375093,
+        "market_value": 2636145.0,
+        "adj_land": 327828.0,
+        "adj_size": 64188,
+        "adj_age": 196974,
+        "adjusted_value": 3225135.0,
+        "gross_pct": 22.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 375097,
+        "market_value": 2325000.0,
+        "adj_land": 289810.0,
+        "adj_size": -66493,
+        "adj_age": 167565,
+        "adjusted_value": 2715882.0,
+        "gross_pct": 22.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495426,
+        "market_value": 2354437.0,
+        "adj_land": 457005.0,
+        "adj_size": -88269,
+        "adj_age": 172569,
+        "adjusted_value": 2895742.0,
+        "gross_pct": 30.5,
+        "flags": [
+          "F1"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 856962,
+        "market_value": 2611947.0,
+        "adj_land": 299570.0,
+        "adj_size": 117189,
+        "adj_age": 23573,
+        "adjusted_value": 3052279.0,
+        "gross_pct": 16.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 495415,
+        "market_value": 2518927.0,
+        "adj_land": 203190.0,
+        "adj_size": 101478,
+        "adj_age": 79138,
+        "adjusted_value": 2902733.0,
+        "gross_pct": 15.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495284,
+        "market_value": 2275650.0,
+        "adj_land": 305131.0,
+        "adj_size": -76610,
+        "adj_age": 161100,
+        "adjusted_value": 2665271.0,
+        "gross_pct": 23.9,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": false,
+  "message_to_homeowner": "",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "ask_followup",
+      "arguments": {
+        "question": "Could you tell me which comparable (by comp number) you think is physically different, and what is different about it \u2026"
+      },
+      "ok": true
+    },
+    {
+      "event": "model_error",
+      "error": "ValueError"
+    },
+    {
+      "event": "model_error",
+      "error": "ValueError"
+    },
+    {
+      "event": "model_error",
+      "error": "ValueError"
+    }
+  ],
+  "model_calls": 4,
+  "tokens": 19385,
+  "seconds": 17.19
+}

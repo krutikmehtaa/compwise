@@ -1,0 +1,370 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 235361,
+  "message": "We closed in the back porch years ago, so the living space is really about 1,340 square feet.",
+  "actions": [
+    {
+      "action": "correct_fact",
+      "field": "living_area",
+      "value": 1340.0,
+      "source": "homeowner: we closed in the back porch years ago; living space about 1,340 square feet."
+    }
+  ],
+  "original": {
+    "subject_prop_id": 235361,
+    "address": "7603  DELAFIELD LN",
+    "hood_cd": "Y7000",
+    "overrides": {},
+    "removed": [],
+    "outcome": "abstain",
+    "reason": "A3",
+    "tier": 1,
+    "comps": [
+      230029,
+      233893,
+      235159,
+      233905,
+      234052,
+      235235,
+      235259,
+      233929,
+      228950,
+      233901,
+      233904,
+      230137
+    ],
+    "market_value": 378117.0,
+    "median_adjusted": 364382.5,
+    "gap": 0.036323413123451206,
+    "comparison": [
+      {
+        "prop_id": 230029,
+        "market_value": 362627.0,
+        "adj_land": 14109.0,
+        "adj_size": 0,
+        "adj_age": 2493,
+        "adjusted_value": 379229.0,
+        "gross_pct": 4.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 233893,
+        "market_value": 360466.0,
+        "adj_land": 6504.0,
+        "adj_size": 284,
+        "adj_age": -1149,
+        "adjusted_value": 366105.0,
+        "gross_pct": 2.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235159,
+        "market_value": 362719.0,
+        "adj_land": 6927.0,
+        "adj_size": 388,
+        "adj_age": 1176,
+        "adjusted_value": 371210.0,
+        "gross_pct": 2.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 233905,
+        "market_value": 336656.0,
+        "adj_land": 5413.0,
+        "adj_size": 297,
+        "adj_age": -2700,
+        "adjusted_value": 339666.0,
+        "gross_pct": 2.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 234052,
+        "market_value": 294041.0,
+        "adj_land": 31808.0,
+        "adj_size": 243,
+        "adj_age": -2951,
+        "adjusted_value": 323141.0,
+        "gross_pct": 11.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235235,
+        "market_value": 371909.0,
+        "adj_land": -2013.0,
+        "adj_size": 682,
+        "adj_age": 2356,
+        "adjusted_value": 372934.0,
+        "gross_pct": 1.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235259,
+        "market_value": 360079.0,
+        "adj_land": -2652.0,
+        "adj_size": 698,
+        "adj_age": -3161,
+        "adjusted_value": 354964.0,
+        "gross_pct": 1.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 233929,
+        "market_value": 285349.0,
+        "adj_land": 43033.0,
+        "adj_size": -561,
+        "adj_age": -3052,
+        "adjusted_value": 324769.0,
+        "gross_pct": 16.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 228950,
+        "market_value": 327561.0,
+        "adj_land": 41901.0,
+        "adj_size": -1336,
+        "adj_age": 1174,
+        "adjusted_value": 369300.0,
+        "gross_pct": 13.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 233901,
+        "market_value": 354082.0,
+        "adj_land": 10453.0,
+        "adj_size": 1499,
+        "adj_age": -3374,
+        "adjusted_value": 362660.0,
+        "gross_pct": 4.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 233904,
+        "market_value": 367333.0,
+        "adj_land": 16260.0,
+        "adj_size": 1754,
+        "adj_age": -3946,
+        "adjusted_value": 381401.0,
+        "gross_pct": 6.0,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 230137,
+        "market_value": 352768.0,
+        "adj_land": 11057.0,
+        "adj_size": 1490,
+        "adj_age": -4470,
+        "adjusted_value": 360845.0,
+        "gross_pct": 4.8,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 235361,
+    "address": "7603  DELAFIELD LN",
+    "hood_cd": "Y7000",
+    "overrides": {
+      "living_area": 1340.0
+    },
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      235346,
+      233896,
+      234023,
+      235375,
+      235247,
+      235230,
+      232672,
+      234059,
+      235357,
+      235239,
+      234009,
+      230172
+    ],
+    "market_value": 378117.0,
+    "median_adjusted": 379044.0,
+    "gap": -0.002451622116963797,
+    "comparison": [
+      {
+        "prop_id": 235346,
+        "market_value": 386753.0,
+        "adj_land": -3736.0,
+        "adj_size": -390,
+        "adj_age": -2619,
+        "adjusted_value": 380008.0,
+        "gross_pct": 1.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 233896,
+        "market_value": 370018.0,
+        "adj_land": 20190.0,
+        "adj_size": 621,
+        "adj_age": -2763,
+        "adjusted_value": 388066.0,
+        "gross_pct": 6.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 234023,
+        "market_value": 361609.0,
+        "adj_land": 10849.0,
+        "adj_size": -892,
+        "adj_age": 1204,
+        "adjusted_value": 372770.0,
+        "gross_pct": 3.6,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 235375,
+        "market_value": 313153.0,
+        "adj_land": 25259.0,
+        "adj_size": -766,
+        "adj_age": -2590,
+        "adjusted_value": 335056.0,
+        "gross_pct": 9.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235247,
+        "market_value": 349288.0,
+        "adj_land": -3387.0,
+        "adj_size": -1244,
+        "adj_age": -938,
+        "adjusted_value": 343719.0,
+        "gross_pct": 1.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235230,
+        "market_value": 317878.0,
+        "adj_land": 37070.0,
+        "adj_size": 1559,
+        "adj_age": 2057,
+        "adjusted_value": 358564.0,
+        "gross_pct": 12.8,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 232672,
+        "market_value": 389094.0,
+        "adj_land": -8178.0,
+        "adj_size": 1952,
+        "adj_age": -3865,
+        "adjusted_value": 379003.0,
+        "gross_pct": 3.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 234059,
+        "market_value": 367975.0,
+        "adj_land": 13025.0,
+        "adj_size": 1953,
+        "adj_age": -3868,
+        "adjusted_value": 379085.0,
+        "gross_pct": 5.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235357,
+        "market_value": 317518.0,
+        "adj_land": 7376.0,
+        "adj_size": 1103,
+        "adj_age": -2185,
+        "adjusted_value": 323812.0,
+        "gross_pct": 3.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235239,
+        "market_value": 381372.0,
+        "adj_land": 1279.0,
+        "adj_size": -2015,
+        "adj_age": 1306,
+        "adjusted_value": 381942.0,
+        "gross_pct": 1.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 234009,
+        "market_value": 339304.0,
+        "adj_land": 42471.0,
+        "adj_size": -2189,
+        "adj_age": 1297,
+        "adjusted_value": 380883.0,
+        "gross_pct": 13.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 230172,
+        "market_value": 345239.0,
+        "adj_land": 36406.0,
+        "adj_size": 2263,
+        "adj_age": 2591,
+        "adjusted_value": 386499.0,
+        "gross_pct": 12.0,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": true,
+  "message_to_homeowner": "Thanks for the update. I\u2019ve noted the change to your living area based on your note about the back porch. If you have any other corrections, please let me know.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "correct_fact",
+      "arguments": {
+        "field": "living_area",
+        "value": "1340",
+        "source": "homeowner: we closed in the back porch years ago; living space about 1,340 square feet."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 2,
+  "tokens": 7279,
+  "seconds": 7.13
+}

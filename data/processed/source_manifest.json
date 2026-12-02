@@ -1,0 +1,47 @@
+[
+  {
+    "key": "appraisal_export",
+    "file": "appraisal_export_2026.zip",
+    "url": "https://traviscad.org/wp-content/largefiles/2026%20Certified%20Appraisal%20Export%20Supp%200_07182026.zip",
+    "purpose": "PROP, IMP_INFO, LAND_DET: values, neighborhood, address, buildings, land",
+    "bytes": 557228168,
+    "sha256": "62d0d1cd22b03f31db8d3986160eb181c5d00044df98a303fce9e17a44e9aa02",
+    "recorded_at": "2026-11-18T16:35:00+00:00"
+  },
+  {
+    "key": "improvement_detail",
+    "file": "improvement_detail_2026.zip",
+    "url": "https://traviscad.org/wp-content/largefiles/improvement_detail_2026.zip",
+    "purpose": "class, condition, living area, year built, percent complete, segment values",
+    "bytes": 69367317,
+    "sha256": "771977aca72fe87d778191046e510dd99ff4e97c275dabc837b3375ce9575430",
+    "recorded_at": "2026-11-18T16:35:00+00:00"
+  },
+  {
+    "key": "export_layout",
+    "file": "layout.zip",
+    "url": "https://traviscad.org/wp-content/largefiles/Website_Legacy8.0.33-AppraisalExportLayout_06182026.zip",
+    "purpose": "column positions for the fixed-width export",
+    "bytes": 248399,
+    "sha256": "c51352d2eba2f436c82b88ad156ebcc9a1d9c7fd546aee06bcfc83e69d61535b",
+    "recorded_at": "2026-11-18T16:35:00+00:00"
+  },
+  {
+    "key": "class_condition_guide",
+    "file": "Single-Family-Construction.pdf",
+    "url": "https://traviscad.org/wp-content/uploads/Single-Family-Construction.pdf",
+    "purpose": "meaning of class R1-R6 and condition codes",
+    "bytes": 42772,
+    "sha256": "a3aee07707c490fed0adf6c01cab22ae1304cb790f57950e5a82e95708d2d8f2",
+    "recorded_at": "2026-11-18T16:35:01+00:00"
+  },
+  {
+    "key": "land_comments",
+    "file": "land_comments_2026.csv",
+    "url": "https://traviscad.org/wp-content/uploads/land_comments_2026.csv",
+    "purpose": "Phase 1: untrusted free text for injection tests",
+    "bytes": null,
+    "sha256": null,
+    "recorded_at": null
+  }
+]

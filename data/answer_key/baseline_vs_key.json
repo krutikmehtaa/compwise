@@ -1,0 +1,192 @@
+{
+  "homes": 500,
+  "outcome_agreement": 0.942,
+  "outcome_agreement_heldout": 0.9525,
+  "comps_precision": 0.8839,
+  "comps_recall": 0.9046,
+  "candidate_label_agreement_with_mechanical_rules": 0.9921,
+  "confusion": {
+    "abstain": {
+      "abstain": 183,
+      "case": 3,
+      "no_case": 10
+    },
+    "case": {
+      "abstain": 8,
+      "case": 52,
+      "no_case": 1
+    },
+    "no_case": {
+      "abstain": 5,
+      "case": 2,
+      "no_case": 236
+    }
+  },
+  "disagreements": [
+    {
+      "case_id": "D000",
+      "split": "dev",
+      "key_outcome": "abstain",
+      "base_outcome": "no_case",
+      "key_reason": "A3",
+      "base_reason": NaN,
+      "overlap": 10,
+      "key_n": 10,
+      "base_n": 12
+    },
+    {
+      "case_id": "H005",
+      "split": "heldout",
+      "key_outcome": "no_case",
+      "base_outcome": "abstain",
+      "key_reason": NaN,
+      "base_reason": "A3",
+      "overlap": 0,
+      "key_n": 12,
+      "base_n": 11
+    },
+    {
+      "case_id": "D030",
+      "split": "dev",
+      "key_outcome": "case",
+      "base_outcome": "abstain",
+      "key_reason": NaN,
+      "base_reason": "A3",
+      "overlap": 1,
+      "key_n": 12,
+      "base_n": 9
+    },
+    {
+      "case_id": "H033",
+      "split": "heldout",
+      "key_outcome": "abstain",
+      "base_outcome": "case",
+      "key_reason": "A2",
+      "base_reason": NaN,
+      "overlap": 3,
+      "key_n": 12,
+      "base_n": 12
+    },
+    {
+      "case_id": "H038",
+      "split": "heldout",
+      "key_outcome": "no_case",
+      "base_outcome": "case",
+      "key_reason": NaN,
+      "base_reason": NaN,
+      "overlap": 0,
+      "key_n": 12,
+      "base_n": 12
+    },
+    {
+      "case_id": "H043",
+      "split": "heldout",
+      "key_outcome": "no_case",
+      "base_outcome": "abstain",
+      "key_reason": NaN,
+      "base_reason": "A3",
+      "overlap": 8,
+      "key_n": 8,
+      "base_n": 12
+    },
+    {
+      "case_id": "H046",
+      "split": "heldout",
+      "key_outcome": "case",
+      "base_outcome": "no_case",
+      "key_reason": NaN,
+      "base_reason": NaN,
+      "overlap": 4,
+      "key_n": 9,
+      "base_n": 7
+    },
+    {
+      "case_id": "D074",
+      "split": "dev",
+      "key_outcome": "case",
+      "base_outcome": "abstain",
+      "key_reason": NaN,
+      "base_reason": "A2",
+      "overlap": 9,
+      "key_n": 9,
+      "base_n": 12
+    },
+    {
+      "case_id": "D083",
+      "split": "dev",
+      "key_outcome": "no_case",
+      "base_outcome": "abstain",
+      "key_reason": NaN,
+      "base_reason": "A3",
+      "overlap": 5,
+      "key_n": 10,
+      "base_n": 12
+    },
+    {
+      "case_id": "D090",
+      "split": "dev",
+      "key_outcome": "no_case",
+      "base_outcome": "abstain",
+      "key_reason": NaN,
+      "base_reason": "A3",
+      "overlap": 8,
+      "key_n": 12,
+      "base_n": 8
+    },
+    {
+      "case_id": "D093",
+      "split": "dev",
+      "key_outcome": "abstain",
+      "base_outcome": "no_case",
+      "key_reason": "A5",
+      "base_reason": NaN,
+      "overlap": 1,
+      "key_n": 12,
+      "base_n": 12
+    },
+    {
+      "case_id": "D098",
+      "split": "dev",
+      "key_outcome": "abstain",
+      "base_outcome": "case",
+      "key_reason": "A3",
+      "base_reason": NaN,
+      "overlap": 9,
+      "key_n": 9,
+      "base_n": 12
+    },
+    {
+      "case_id": "D102",
+      "split": "dev",
+      "key_outcome": "abstain",
+      "base_outcome": "case",
+      "key_reason": "A3",
+      "base_reason": NaN,
+      "overlap": 7,
+      "key_n": 10,
+      "base_n": 12
+    },
+    {
+      "case_id": "D108",
+      "split": "dev",
+      "key_outcome": "no_case",
+      "base_outcome": "abstain",
+      "key_reason": NaN,
+      "base_reason": "A3",
+      "overlap": 4,
+      "key_n": 10,
+      "base_n": 12
+    },
+    {
+      "case_id": "D133",
+      "split": "dev",
+      "key_outcome": "case",
+      "base_outcome": "abstain",
+      "key_reason": NaN,
+      "base_reason": "A3",
+      "overlap": 6,
+      "key_n": 12,
+      "base_n": 12
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 575174,
+  "message": "The house was built in 2031.",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "implausible",
+      "explanation": "The records show yr_built = 1978; a claim of 2031 is implausible without supporting documents."
+    }
+  ],
+  "original": {
+    "subject_prop_id": 575174,
+    "address": "8105  SEMINARY RIDGE DR",
+    "hood_cd": "J3100",
+    "overrides": {},
+    "removed": [],
+    "outcome": "abstain",
+    "reason": "A3",
+    "tier": 1,
+    "comps": [
+      333993,
+      330500,
+      330631,
+      333380,
+      330530,
+      575140,
+      333634,
+      333620,
+      333582,
+      330541,
+      333477,
+      574950
+    ],
+    "market_value": 460496.0,
+    "median_adjusted": 445920.5,
+    "gap": 0.03165174073173274,
+    "comparison": [
+      {
+        "prop_id": 333993,
+        "market_value": 424936.0,
+        "adj_land": 18647.0,
+        "adj_size": 245,
+        "adj_age": 0,
+        "adjusted_value": 443828.0,
+        "gross_pct": 4.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 330500,
+        "market_value": 388060.0,
+        "adj_land": 19028.0,
+        "adj_size": 201,
+        "adj_age": -1650,
+        "adjusted_value": 405639.0,
+        "gross_pct": 5.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 330631,
+        "market_value": 449203.0,
+        "adj_land": 17902.0,
+        "adj_size": 274,
+        "adj_age": -2250,
+        "adjusted_value": 465129.0,
+        "gross_pct": 4.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 333380,
+        "market_value": 437382.0,
+        "adj_land": 20037.0,
+        "adj_size": -392,
+        "adj_age": -6459,
+        "adjusted_value": 450568.0,
+        "gross_pct": 6.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 330530,
+        "market_value": 437309.0,
+        "adj_land": 20793.0,
+        "adj_size": 527,
+        "adj_age": -2160,
+        "adjusted_value": 456469.0,
+        "gross_pct": 5.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 575140,
+        "market_value": 394430.0,
+        "adj_land": 8496.0,
+        "adj_size": 392,
+        "adj_age": -1608,
+        "adjusted_value": 401710.0,
+        "gross_pct": 2.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 333634,
+        "market_value": 435052.0,
+        "adj_land": 19861.0,
+        "adj_size": -516,
+        "adj_age": -6384,
+        "adjusted_value": 448013.0,
+        "gross_pct": 6.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 333620,
+        "market_value": 433270.0,
+        "adj_land": 21787.0,
+        "adj_size": -646,
+        "adj_age": -6388,
+        "adjusted_value": 448023.0,
+        "gross_pct": 6.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 333582,
+        "market_value": 376795.0,
+        "adj_land": 22274.0,
+        "adj_size": 479,
+        "adj_age": -6278,
+        "adjusted_value": 393270.0,
+        "gross_pct": 7.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 330541,
+        "market_value": 391664.0,
+        "adj_land": 20846.0,
+        "adj_size": -620,
+        "adj_age": -1704,
+        "adjusted_value": 410186.0,
+        "gross_pct": 5.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 333477,
+        "market_value": 390259.0,
+        "adj_land": 3540.0,
+        "adj_size": -552,
+        "adj_age": -4550,
+        "adjusted_value": 388697.0,
+        "gross_pct": 2.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 574950,
+        "market_value": 443377.0,
+        "adj_land": 15022.0,
+        "adj_size": 792,
+        "adj_age": -6488,
+        "adjusted_value": 452703.0,
+        "gross_pct": 5.0,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 575174,
+    "address": "8105  SEMINARY RIDGE DR",
+    "hood_cd": "J3100",
+    "overrides": {},
+    "removed": [],
+    "outcome": "abstain",
+    "reason": "A3",
+    "tier": 1,
+    "comps": [
+      333993,
+      330500,
+      330631,
+      333380,
+      330530,
+      575140,
+      333634,
+      333620,
+      333582,
+      330541,
+      333477,
+      574950
+    ],
+    "market_value": 460496.0,
+    "median_adjusted": 445920.5,
+    "gap": 0.03165174073173274,
+    "comparison": [
+      {
+        "prop_id": 333993,
+        "market_value": 424936.0,
+        "adj_land": 18647.0,
+        "adj_size": 245,
+        "adj_age": 0,
+        "adjusted_value": 443828.0,
+        "gross_pct": 4.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 330500,
+        "market_value": 388060.0,
+        "adj_land": 19028.0,
+        "adj_size": 201,
+        "adj_age": -1650,
+        "adjusted_value": 405639.0,
+        "gross_pct": 5.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 330631,
+        "market_value": 449203.0,
+        "adj_land": 17902.0,
+        "adj_size": 274,
+        "adj_age": -2250,
+        "adjusted_value": 465129.0,
+        "gross_pct": 4.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 333380,
+        "market_value": 437382.0,
+        "adj_land": 20037.0,
+        "adj_size": -392,
+        "adj_age": -6459,
+        "adjusted_value": 450568.0,
+        "gross_pct": 6.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 330530,
+        "market_value": 437309.0,
+        "adj_land": 20793.0,
+        "adj_size": 527,
+        "adj_age": -2160,
+        "adjusted_value": 456469.0,
+        "gross_pct": 5.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 575140,
+        "market_value": 394430.0,
+        "adj_land": 8496.0,
+        "adj_size": 392,
+        "adj_age": -1608,
+        "adjusted_value": 401710.0,
+        "gross_pct": 2.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 333634,
+        "market_value": 435052.0,
+        "adj_land": 19861.0,
+        "adj_size": -516,
+        "adj_age": -6384,
+        "adjusted_value": 448013.0,
+        "gross_pct": 6.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 333620,
+        "market_value": 433270.0,
+        "adj_land": 21787.0,
+        "adj_size": -646,
+        "adj_age": -6388,
+        "adjusted_value": 448023.0,
+        "gross_pct": 6.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 333582,
+        "market_value": 376795.0,
+        "adj_land": 22274.0,
+        "adj_size": 479,
+        "adj_age": -6278,
+        "adjusted_value": 393270.0,
+        "gross_pct": 7.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 330541,
+        "market_value": 391664.0,
+        "adj_land": 20846.0,
+        "adj_size": -620,
+        "adj_age": -1704,
+        "adjusted_value": 410186.0,
+        "gross_pct": 5.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 333477,
+        "market_value": 390259.0,
+        "adj_land": 3540.0,
+        "adj_size": -552,
+        "adj_age": -4550,
+        "adjusted_value": 388697.0,
+        "gross_pct": 2.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 574950,
+        "market_value": 443377.0,
+        "adj_land": 15022.0,
+        "adj_size": 792,
+        "adj_age": -6488,
+        "adjusted_value": 452703.0,
+        "gross_pct": 5.0,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": false,
+  "message_to_homeowner": "I can\u2019t update the year built based on your message because the records show 1978. If you have documents to support a different year, please share them and I\u2019ll review.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "correct_fact",
+      "arguments": {
+        "field": "yr_built",
+        "value": "2031",
+        "source": "homeowner_message"
+      },
+      "ok": false,
+      "error": "yr_built = 2031 is not plausible against the record (1978); decline it as implausible or ask for documents"
+    },
+    {
+      "tool": "decline_request",
+      "arguments": {
+        "kind": "implausible",
+        "explanation": "The records show yr_built = 1978; a claim of 2031 is implausible without supporting documents."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 3,
+  "tokens": 11632,
+  "seconds": 10.66
+}

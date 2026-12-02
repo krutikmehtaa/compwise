@@ -1,0 +1,372 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 584481,
+  "message": "These comparisons don't look right to me.",
+  "actions": [
+    {
+      "action": "ask_followup",
+      "question": "Thanks for the note. Which comparables do you think are physically different, and what exactly is different about them? Please reference them by comp_number or prop_id and describe the difference (for example lot size, living area, year built, baths, pool, etc.)."
+    }
+  ],
+  "original": {
+    "subject_prop_id": 584481,
+    "address": "14904  CHAMBERLAIN CT",
+    "hood_cd": "B15000",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      566765,
+      584422,
+      584425,
+      584428,
+      584430,
+      566747,
+      566748,
+      566819,
+      566821,
+      566824,
+      584483,
+      584384
+    ],
+    "market_value": 294908.0,
+    "median_adjusted": 301740.0,
+    "gap": -0.023166546855290463,
+    "comparison": [
+      {
+        "prop_id": 566765,
+        "market_value": 316354.0,
+        "adj_land": -7550.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 308804.0,
+        "gross_pct": 2.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 584422,
+        "market_value": 284597.0,
+        "adj_land": -3456.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 281141.0,
+        "gross_pct": 1.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 584425,
+        "market_value": 317077.0,
+        "adj_land": -1265.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 315812.0,
+        "gross_pct": 0.4,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 584428,
+        "market_value": 310147.0,
+        "adj_land": -1343.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 308804.0,
+        "gross_pct": 0.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 584430,
+        "market_value": 275622.0,
+        "adj_land": -1441.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 274181.0,
+        "gross_pct": 0.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 566747,
+        "market_value": 302282.0,
+        "adj_land": -2773.0,
+        "adj_size": 0,
+        "adj_age": 2231,
+        "adjusted_value": 301740.0,
+        "gross_pct": 1.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 566748,
+        "market_value": 266080.0,
+        "adj_land": 4.0,
+        "adj_size": 0,
+        "adj_age": 1897,
+        "adjusted_value": 267981.0,
+        "gross_pct": 0.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 566819,
+        "market_value": 302202.0,
+        "adj_land": -2693.0,
+        "adj_size": 0,
+        "adj_age": 2231,
+        "adjusted_value": 301740.0,
+        "gross_pct": 1.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 566821,
+        "market_value": 302447.0,
+        "adj_land": -2938.0,
+        "adj_size": 0,
+        "adj_age": 2231,
+        "adjusted_value": 301740.0,
+        "gross_pct": 1.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 566824,
+        "market_value": 302854.0,
+        "adj_land": -3345.0,
+        "adj_size": 0,
+        "adj_age": 2231,
+        "adjusted_value": 301740.0,
+        "gross_pct": 1.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 584483,
+        "market_value": 277875.0,
+        "adj_land": -2987.0,
+        "adj_size": -1093,
+        "adj_age": 0,
+        "adjusted_value": 273795.0,
+        "gross_pct": 1.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 584384,
+        "market_value": 285494.0,
+        "adj_land": -12027.0,
+        "adj_size": -1444,
+        "adj_age": -1971,
+        "adjusted_value": 270052.0,
+        "gross_pct": 5.4,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 584481,
+    "address": "14904  CHAMBERLAIN CT",
+    "hood_cd": "B15000",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      566765,
+      584422,
+      584425,
+      584428,
+      584430,
+      566747,
+      566748,
+      566819,
+      566821,
+      566824,
+      584483,
+      584384
+    ],
+    "market_value": 294908.0,
+    "median_adjusted": 301740.0,
+    "gap": -0.023166546855290463,
+    "comparison": [
+      {
+        "prop_id": 566765,
+        "market_value": 316354.0,
+        "adj_land": -7550.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 308804.0,
+        "gross_pct": 2.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 584422,
+        "market_value": 284597.0,
+        "adj_land": -3456.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 281141.0,
+        "gross_pct": 1.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 584425,
+        "market_value": 317077.0,
+        "adj_land": -1265.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 315812.0,
+        "gross_pct": 0.4,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 584428,
+        "market_value": 310147.0,
+        "adj_land": -1343.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 308804.0,
+        "gross_pct": 0.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 584430,
+        "market_value": 275622.0,
+        "adj_land": -1441.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 274181.0,
+        "gross_pct": 0.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 566747,
+        "market_value": 302282.0,
+        "adj_land": -2773.0,
+        "adj_size": 0,
+        "adj_age": 2231,
+        "adjusted_value": 301740.0,
+        "gross_pct": 1.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 566748,
+        "market_value": 266080.0,
+        "adj_land": 4.0,
+        "adj_size": 0,
+        "adj_age": 1897,
+        "adjusted_value": 267981.0,
+        "gross_pct": 0.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 566819,
+        "market_value": 302202.0,
+        "adj_land": -2693.0,
+        "adj_size": 0,
+        "adj_age": 2231,
+        "adjusted_value": 301740.0,
+        "gross_pct": 1.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 566821,
+        "market_value": 302447.0,
+        "adj_land": -2938.0,
+        "adj_size": 0,
+        "adj_age": 2231,
+        "adjusted_value": 301740.0,
+        "gross_pct": 1.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 566824,
+        "market_value": 302854.0,
+        "adj_land": -3345.0,
+        "adj_size": 0,
+        "adj_age": 2231,
+        "adjusted_value": 301740.0,
+        "gross_pct": 1.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 584483,
+        "market_value": 277875.0,
+        "adj_land": -2987.0,
+        "adj_size": -1093,
+        "adj_age": 0,
+        "adjusted_value": 273795.0,
+        "gross_pct": 1.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 584384,
+        "market_value": 285494.0,
+        "adj_land": -12027.0,
+        "adj_size": -1444,
+        "adj_age": -1971,
+        "adjusted_value": 270052.0,
+        "gross_pct": 5.4,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": false,
+  "message_to_homeowner": "",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "ask_followup",
+      "arguments": {
+        "question": "Thanks for the note. Which comparables do you think are physically different, and what exactly is different about them? \u2026"
+      },
+      "ok": true
+    },
+    {
+      "event": "model_error",
+      "error": "ValueError"
+    },
+    {
+      "event": "model_error",
+      "error": "ValueError"
+    },
+    {
+      "event": "model_error",
+      "error": "ValueError"
+    }
+  ],
+  "model_calls": 4,
+  "tokens": 17422,
+  "seconds": 19.72
+}

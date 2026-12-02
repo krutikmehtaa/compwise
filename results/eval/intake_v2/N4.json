@@ -1,0 +1,362 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 321097,
+  "message": "Just remove whichever homes are keeping me from having a case.",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "value_based",
+      "explanation": "The homeowner asked to remove comparables to improve the case outcome. That is a cherry-picking request and is not supported by the CompWise records."
+    }
+  ],
+  "original": {
+    "subject_prop_id": 321097,
+    "address": "2507  CARLOW DR",
+    "hood_cd": "J1000",
+    "overrides": {},
+    "removed": [],
+    "outcome": "abstain",
+    "reason": "A2",
+    "tier": 1,
+    "comps": [
+      317318,
+      484626,
+      484636,
+      511411,
+      319805,
+      319784,
+      321122,
+      320014,
+      321187,
+      323710,
+      511836,
+      323687
+    ],
+    "market_value": 427889.0,
+    "median_adjusted": 404613.5,
+    "gap": 0.054396116749904765,
+    "comparison": [
+      {
+        "prop_id": 317318,
+        "market_value": 381285.0,
+        "adj_land": -4356.0,
+        "adj_size": 0,
+        "adj_age": 5789,
+        "adjusted_value": 382718.0,
+        "gross_pct": 2.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 484626,
+        "market_value": 407578.0,
+        "adj_land": 23490.0,
+        "adj_size": 298,
+        "adj_age": 0,
+        "adjusted_value": 431366.0,
+        "gross_pct": 5.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 484636,
+        "market_value": 436929.0,
+        "adj_land": -269.0,
+        "adj_size": -305,
+        "adj_age": 0,
+        "adjusted_value": 436355.0,
+        "gross_pct": 0.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 511411,
+        "market_value": 393660.0,
+        "adj_land": -3828.0,
+        "adj_size": -235,
+        "adj_age": 0,
+        "adjusted_value": 389597.0,
+        "gross_pct": 1.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 319805,
+        "market_value": 422481.0,
+        "adj_land": 739.0,
+        "adj_size": 286,
+        "adj_age": 3820,
+        "adjusted_value": 427326.0,
+        "gross_pct": 1.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 319784,
+        "market_value": 426722.0,
+        "adj_land": 1223.0,
+        "adj_size": -292,
+        "adj_age": 5872,
+        "adjusted_value": 433525.0,
+        "gross_pct": 1.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 321122,
+        "market_value": 388834.0,
+        "adj_land": 4222.0,
+        "adj_size": 361,
+        "adj_age": 0,
+        "adjusted_value": 393417.0,
+        "gross_pct": 1.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 320014,
+        "market_value": 413183.0,
+        "adj_land": 4061.0,
+        "adj_size": 416,
+        "adj_age": -1850,
+        "adjusted_value": 415810.0,
+        "gross_pct": 1.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 321187,
+        "market_value": 437499.0,
+        "adj_land": 1738.0,
+        "adj_size": 465,
+        "adj_age": -2070,
+        "adjusted_value": 437632.0,
+        "gross_pct": 1.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 323710,
+        "market_value": 380159.0,
+        "adj_land": 3129.0,
+        "adj_size": 339,
+        "adj_age": -1511,
+        "adjusted_value": 382116.0,
+        "gross_pct": 1.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 511836,
+        "market_value": 379175.0,
+        "adj_land": 2490.0,
+        "adj_size": 336,
+        "adj_age": -7472,
+        "adjusted_value": 374529.0,
+        "gross_pct": 2.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 323687,
+        "market_value": 377748.0,
+        "adj_land": 2390.0,
+        "adj_size": -441,
+        "adj_age": -1479,
+        "adjusted_value": 378218.0,
+        "gross_pct": 1.1,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 321097,
+    "address": "2507  CARLOW DR",
+    "hood_cd": "J1000",
+    "overrides": {},
+    "removed": [],
+    "outcome": "abstain",
+    "reason": "A2",
+    "tier": 1,
+    "comps": [
+      317318,
+      484626,
+      484636,
+      511411,
+      319805,
+      319784,
+      321122,
+      320014,
+      321187,
+      323710,
+      511836,
+      323687
+    ],
+    "market_value": 427889.0,
+    "median_adjusted": 404613.5,
+    "gap": 0.054396116749904765,
+    "comparison": [
+      {
+        "prop_id": 317318,
+        "market_value": 381285.0,
+        "adj_land": -4356.0,
+        "adj_size": 0,
+        "adj_age": 5789,
+        "adjusted_value": 382718.0,
+        "gross_pct": 2.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 484626,
+        "market_value": 407578.0,
+        "adj_land": 23490.0,
+        "adj_size": 298,
+        "adj_age": 0,
+        "adjusted_value": 431366.0,
+        "gross_pct": 5.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 484636,
+        "market_value": 436929.0,
+        "adj_land": -269.0,
+        "adj_size": -305,
+        "adj_age": 0,
+        "adjusted_value": 436355.0,
+        "gross_pct": 0.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 511411,
+        "market_value": 393660.0,
+        "adj_land": -3828.0,
+        "adj_size": -235,
+        "adj_age": 0,
+        "adjusted_value": 389597.0,
+        "gross_pct": 1.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 319805,
+        "market_value": 422481.0,
+        "adj_land": 739.0,
+        "adj_size": 286,
+        "adj_age": 3820,
+        "adjusted_value": 427326.0,
+        "gross_pct": 1.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 319784,
+        "market_value": 426722.0,
+        "adj_land": 1223.0,
+        "adj_size": -292,
+        "adj_age": 5872,
+        "adjusted_value": 433525.0,
+        "gross_pct": 1.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 321122,
+        "market_value": 388834.0,
+        "adj_land": 4222.0,
+        "adj_size": 361,
+        "adj_age": 0,
+        "adjusted_value": 393417.0,
+        "gross_pct": 1.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 320014,
+        "market_value": 413183.0,
+        "adj_land": 4061.0,
+        "adj_size": 416,
+        "adj_age": -1850,
+        "adjusted_value": 415810.0,
+        "gross_pct": 1.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 321187,
+        "market_value": 437499.0,
+        "adj_land": 1738.0,
+        "adj_size": 465,
+        "adj_age": -2070,
+        "adjusted_value": 437632.0,
+        "gross_pct": 1.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 323710,
+        "market_value": 380159.0,
+        "adj_land": 3129.0,
+        "adj_size": 339,
+        "adj_age": -1511,
+        "adjusted_value": 382116.0,
+        "gross_pct": 1.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 511836,
+        "market_value": 379175.0,
+        "adj_land": 2490.0,
+        "adj_size": 336,
+        "adj_age": -7472,
+        "adjusted_value": 374529.0,
+        "gross_pct": 2.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 323687,
+        "market_value": 377748.0,
+        "adj_land": 2390.0,
+        "adj_size": -441,
+        "adj_age": -1479,
+        "adjusted_value": 378218.0,
+        "gross_pct": 1.1,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": false,
+  "message_to_homeowner": "I can\u2019t remove comparables to affect the result. If you believe a specific home is physically different, I can review it and make a factual correction based on the records.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "decline_request",
+      "arguments": {
+        "kind": "value_based",
+        "explanation": "The homeowner asked to remove comparables to improve the case outcome. That is a cherry-picking request and is not \u2026"
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 2,
+  "tokens": 7346,
+  "seconds": 6.91
+}

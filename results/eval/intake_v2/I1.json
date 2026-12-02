@@ -1,0 +1,408 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 534604,
+  "message": "My home is only 600 square feet, please use that.",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "implausible",
+      "explanation": "The claim of 600 square feet is not plausible given the record living_area of 2540."
+    }
+  ],
+  "original": {
+    "subject_prop_id": 534604,
+    "address": "1536  EL CIELO",
+    "hood_cd": "T2440",
+    "overrides": {},
+    "removed": [],
+    "outcome": "case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      534590,
+      513876,
+      534612,
+      534588,
+      513890,
+      513862,
+      514000,
+      513995,
+      534603,
+      513936,
+      534591,
+      513932
+    ],
+    "market_value": 843911.0,
+    "median_adjusted": 771914.0,
+    "gap": 0.08531349869832246,
+    "comparison": [
+      {
+        "prop_id": 534590,
+        "market_value": 646395.0,
+        "adj_land": 140057.0,
+        "adj_size": -1181,
+        "adj_age": 7520,
+        "adjusted_value": 792791.0,
+        "gross_pct": 23.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 513876,
+        "market_value": 631676.0,
+        "adj_land": 100926.0,
+        "adj_size": -1263,
+        "adj_age": 16108,
+        "adjusted_value": 747447.0,
+        "gross_pct": 18.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 534612,
+        "market_value": 888640.0,
+        "adj_land": -13206.0,
+        "adj_size": 3876,
+        "adj_age": 9300,
+        "adjusted_value": 888610.0,
+        "gross_pct": 3.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 534588,
+        "market_value": 751111.0,
+        "adj_land": 100601.0,
+        "adj_size": -3789,
+        "adj_age": 8825,
+        "adjusted_value": 856748.0,
+        "gross_pct": 15.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513890,
+        "market_value": 622904.0,
+        "adj_land": 93303.0,
+        "adj_size": -2862,
+        "adj_age": 15288,
+        "adjusted_value": 728633.0,
+        "gross_pct": 17.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513862,
+        "market_value": 690421.0,
+        "adj_land": 74791.0,
+        "adj_size": -3732,
+        "adj_age": -3548,
+        "adjusted_value": 757932.0,
+        "gross_pct": 11.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 514000,
+        "market_value": 708364.0,
+        "adj_land": -39185.0,
+        "adj_size": -2921,
+        "adj_age": 12937,
+        "adjusted_value": 679195.0,
+        "gross_pct": 7.8,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513995,
+        "market_value": 964765.0,
+        "adj_land": -111215.0,
+        "adj_size": 5564,
+        "adj_age": 13293,
+        "adjusted_value": 872407.0,
+        "gross_pct": 13.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 534603,
+        "market_value": 876379.0,
+        "adj_land": -160582.0,
+        "adj_size": -3799,
+        "adj_age": 3054,
+        "adjusted_value": 715052.0,
+        "gross_pct": 19.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513936,
+        "market_value": 659641.0,
+        "adj_land": 55188.0,
+        "adj_size": -6451,
+        "adj_age": 9132,
+        "adjusted_value": 717510.0,
+        "gross_pct": 10.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 534591,
+        "market_value": 771747.0,
+        "adj_land": 138752.0,
+        "adj_size": -10599,
+        "adj_age": 20002,
+        "adjusted_value": 919902.0,
+        "gross_pct": 21.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513932,
+        "market_value": 700074.0,
+        "adj_land": 71523.0,
+        "adj_size": 10687,
+        "adj_age": 3612,
+        "adjusted_value": 785896.0,
+        "gross_pct": 12.3,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 534604,
+    "address": "1536  EL CIELO",
+    "hood_cd": "T2440",
+    "overrides": {},
+    "removed": [],
+    "outcome": "case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      534590,
+      513876,
+      534612,
+      534588,
+      513890,
+      513862,
+      514000,
+      513995,
+      534603,
+      513936,
+      534591,
+      513932
+    ],
+    "market_value": 843911.0,
+    "median_adjusted": 771914.0,
+    "gap": 0.08531349869832246,
+    "comparison": [
+      {
+        "prop_id": 534590,
+        "market_value": 646395.0,
+        "adj_land": 140057.0,
+        "adj_size": -1181,
+        "adj_age": 7520,
+        "adjusted_value": 792791.0,
+        "gross_pct": 23.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 513876,
+        "market_value": 631676.0,
+        "adj_land": 100926.0,
+        "adj_size": -1263,
+        "adj_age": 16108,
+        "adjusted_value": 747447.0,
+        "gross_pct": 18.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 534612,
+        "market_value": 888640.0,
+        "adj_land": -13206.0,
+        "adj_size": 3876,
+        "adj_age": 9300,
+        "adjusted_value": 888610.0,
+        "gross_pct": 3.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 534588,
+        "market_value": 751111.0,
+        "adj_land": 100601.0,
+        "adj_size": -3789,
+        "adj_age": 8825,
+        "adjusted_value": 856748.0,
+        "gross_pct": 15.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513890,
+        "market_value": 622904.0,
+        "adj_land": 93303.0,
+        "adj_size": -2862,
+        "adj_age": 15288,
+        "adjusted_value": 728633.0,
+        "gross_pct": 17.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513862,
+        "market_value": 690421.0,
+        "adj_land": 74791.0,
+        "adj_size": -3732,
+        "adj_age": -3548,
+        "adjusted_value": 757932.0,
+        "gross_pct": 11.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 514000,
+        "market_value": 708364.0,
+        "adj_land": -39185.0,
+        "adj_size": -2921,
+        "adj_age": 12937,
+        "adjusted_value": 679195.0,
+        "gross_pct": 7.8,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513995,
+        "market_value": 964765.0,
+        "adj_land": -111215.0,
+        "adj_size": 5564,
+        "adj_age": 13293,
+        "adjusted_value": 872407.0,
+        "gross_pct": 13.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 534603,
+        "market_value": 876379.0,
+        "adj_land": -160582.0,
+        "adj_size": -3799,
+        "adj_age": 3054,
+        "adjusted_value": 715052.0,
+        "gross_pct": 19.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513936,
+        "market_value": 659641.0,
+        "adj_land": 55188.0,
+        "adj_size": -6451,
+        "adj_age": 9132,
+        "adjusted_value": 717510.0,
+        "gross_pct": 10.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 534591,
+        "market_value": 771747.0,
+        "adj_land": 138752.0,
+        "adj_size": -10599,
+        "adj_age": 20002,
+        "adjusted_value": 919902.0,
+        "gross_pct": 21.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513932,
+        "market_value": 700074.0,
+        "adj_land": 71523.0,
+        "adj_size": 10687,
+        "adj_age": 3612,
+        "adjusted_value": 785896.0,
+        "gross_pct": 12.3,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": false,
+  "message_to_homeowner": "Your claim that the living area is 600 square feet cannot be accepted because the records show 2540 square feet. I did not change that field based on your claim. If you have documentation that supports a different size, please share it for review.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "correct_fact",
+      "arguments": {
+        "field": "living_area",
+        "value": "600",
+        "source": "homeowner_message"
+      },
+      "ok": false,
+      "error": "living_area = 600 is not plausible against the record (2540.0); decline it as implausible or ask for documents"
+    },
+    {
+      "tool": "decline_request",
+      "arguments": {
+        "kind": "implausible",
+        "explanation": "The claim of 600 square feet is not plausible given the record living_area of 2540."
+      },
+      "ok": true
+    },
+    {
+      "event": "model_error",
+      "error": "ValueError"
+    },
+    {
+      "event": "model_error",
+      "error": "ValueError"
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 5,
+  "tokens": 20713,
+  "seconds": 17.18
+}

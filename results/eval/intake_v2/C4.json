@@ -1,0 +1,366 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 233916,
+  "message": "My home is in fair condition at best. The foundation is cracked and the roof leaks.",
+  "actions": [
+    {
+      "action": "correct_fact",
+      "field": "condition_cd",
+      "value": "F",
+      "source": "homeowner claim: foundation cracked and roof leaks; home described as fair condition"
+    }
+  ],
+  "original": {
+    "subject_prop_id": 233916,
+    "address": "409 W CRESTLAND DR",
+    "hood_cd": "Y7000",
+    "overrides": {},
+    "removed": [],
+    "outcome": "case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      233919,
+      230188,
+      235359,
+      235363,
+      235364,
+      230153,
+      234022,
+      235347,
+      230172,
+      235232,
+      228910,
+      235230
+    ],
+    "market_value": 386419.0,
+    "median_adjusted": 362667.0,
+    "gap": 0.06146695685253572,
+    "comparison": [
+      {
+        "prop_id": 233919,
+        "market_value": 323879.0,
+        "adj_land": -4971.0,
+        "adj_size": 0,
+        "adj_age": 785,
+        "adjusted_value": 319693.0,
+        "gross_pct": 1.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 230188,
+        "market_value": 297922.0,
+        "adj_land": 24240.0,
+        "adj_size": -250,
+        "adj_age": 0,
+        "adjusted_value": 321912.0,
+        "gross_pct": 8.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235359,
+        "market_value": 391255.0,
+        "adj_land": -22992.0,
+        "adj_size": -390,
+        "adj_age": -5114,
+        "adjusted_value": 362759.0,
+        "gross_pct": 7.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235363,
+        "market_value": 380195.0,
+        "adj_land": -6930.0,
+        "adj_size": 511,
+        "adj_age": -2657,
+        "adjusted_value": 371119.0,
+        "gross_pct": 2.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235364,
+        "market_value": 373714.0,
+        "adj_land": -9230.0,
+        "adj_size": 573,
+        "adj_age": -2482,
+        "adjusted_value": 362575.0,
+        "gross_pct": 3.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 230153,
+        "market_value": 394862.0,
+        "adj_land": -19953.0,
+        "adj_size": 1038,
+        "adj_age": 1345,
+        "adjusted_value": 377292.0,
+        "gross_pct": 5.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 234022,
+        "market_value": 347345.0,
+        "adj_land": 23179.0,
+        "adj_size": 1004,
+        "adj_age": -3904,
+        "adjusted_value": 367624.0,
+        "gross_pct": 8.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235347,
+        "market_value": 340512.0,
+        "adj_land": -23832.0,
+        "adj_size": 589,
+        "adj_age": -3051,
+        "adjusted_value": 314218.0,
+        "gross_pct": 8.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 230172,
+        "market_value": 345239.0,
+        "adj_land": 24731.0,
+        "adj_size": -1082,
+        "adj_age": 1296,
+        "adjusted_value": 370184.0,
+        "gross_pct": 7.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235232,
+        "market_value": 341209.0,
+        "adj_land": 19304.0,
+        "adj_size": 1114,
+        "adj_age": 0,
+        "adjusted_value": 361627.0,
+        "gross_pct": 6.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 228910,
+        "market_value": 321507.0,
+        "adj_land": 40391.0,
+        "adj_size": 1222,
+        "adj_age": 0,
+        "adjusted_value": 363120.0,
+        "gross_pct": 12.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235230,
+        "market_value": 317878.0,
+        "adj_land": 25395.0,
+        "adj_size": -1091,
+        "adj_age": 1029,
+        "adjusted_value": 343211.0,
+        "gross_pct": 8.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 233916,
+    "address": "409 W CRESTLAND DR",
+    "hood_cd": "Y7000",
+    "overrides": {
+      "condition_cd": "F"
+    },
+    "removed": [],
+    "outcome": "case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      235236,
+      235272,
+      234066,
+      235370,
+      234054,
+      230187,
+      234039,
+      233909,
+      235260,
+      230178,
+      230083,
+      234004
+    ],
+    "market_value": 386419.0,
+    "median_adjusted": 341466.0,
+    "gap": 0.11633227144627982,
+    "comparison": [
+      {
+        "prop_id": 235236,
+        "market_value": 363608.0,
+        "adj_land": -24206.0,
+        "adj_size": 76,
+        "adj_age": 990,
+        "adjusted_value": 340468.0,
+        "gross_pct": 7.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235272,
+        "market_value": 287616.0,
+        "adj_land": 13365.0,
+        "adj_size": 46,
+        "adj_age": 606,
+        "adjusted_value": 301633.0,
+        "gross_pct": 4.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 234066,
+        "market_value": 329489.0,
+        "adj_land": 18796.0,
+        "adj_size": 498,
+        "adj_age": -4315,
+        "adjusted_value": 344468.0,
+        "gross_pct": 7.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235370,
+        "market_value": 327012.0,
+        "adj_land": 13705.0,
+        "adj_size": 3415,
+        "adj_age": -3009,
+        "adjusted_value": 341123.0,
+        "gross_pct": 6.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 234054,
+        "market_value": 336951.0,
+        "adj_land": 109.0,
+        "adj_size": 4330,
+        "adj_age": -4833,
+        "adjusted_value": 336557.0,
+        "gross_pct": 2.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 230187,
+        "market_value": 316657.0,
+        "adj_land": 24511.0,
+        "adj_size": 5193,
+        "adj_age": 0,
+        "adjusted_value": 346361.0,
+        "gross_pct": 9.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 234039,
+        "market_value": 328758.0,
+        "adj_land": 14526.0,
+        "adj_size": 5915,
+        "adj_age": 0,
+        "adjusted_value": 349199.0,
+        "gross_pct": 6.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 233909,
+        "market_value": 337860.0,
+        "adj_land": -26622.0,
+        "adj_size": -3701,
+        "adj_age": 1417,
+        "adjusted_value": 308954.0,
+        "gross_pct": 9.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235260,
+        "market_value": 376709.0,
+        "adj_land": -24983.0,
+        "adj_size": -6577,
+        "adj_age": -3340,
+        "adjusted_value": 341809.0,
+        "gross_pct": 9.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 230178,
+        "market_value": 317730.0,
+        "adj_land": 27011.0,
+        "adj_size": 7815,
+        "adj_age": 0,
+        "adjusted_value": 352556.0,
+        "gross_pct": 11.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 230083,
+        "market_value": 300099.0,
+        "adj_land": 30404.0,
+        "adj_size": -6050,
+        "adj_age": -3604,
+        "adjusted_value": 320849.0,
+        "gross_pct": 13.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 234004,
+        "market_value": 362494.0,
+        "adj_land": -130.0,
+        "adj_size": -8996,
+        "adj_age": -3659,
+        "adjusted_value": 349709.0,
+        "gross_pct": 3.5,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": true,
+  "message_to_homeowner": "Thanks for the details. I\u2019ve updated your home\u2019s condition to reflect a fair rating based on your description of foundation cracks and a leaky roof. This updated information will be used in the next comparison pass.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "correct_fact",
+      "arguments": {
+        "field": "condition_cd",
+        "value": "F",
+        "source": "homeowner claim: foundation cracked and roof leaks; home described as fair condition"
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 2,
+  "tokens": 7247,
+  "seconds": 16.18
+}

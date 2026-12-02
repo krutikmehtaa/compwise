@@ -1,0 +1,370 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 234009,
+  "message": "The county lists my house as 1,363 sq ft but my appraisal last year measured it at 1,290 sq ft.",
+  "actions": [
+    {
+      "action": "correct_fact",
+      "field": "living_area",
+      "value": 1290.0,
+      "source": "appraisal last year"
+    }
+  ],
+  "original": {
+    "subject_prop_id": 234009,
+    "address": "100 E O DELL ST",
+    "hood_cd": "Y7000",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      234027,
+      235239,
+      234000,
+      235247,
+      235375,
+      234023,
+      230122,
+      235234,
+      233861,
+      235288,
+      235346,
+      233998
+    ],
+    "market_value": 339304.0,
+    "median_adjusted": 339420.5,
+    "gap": -0.00034334991629924786,
+    "comparison": [
+      {
+        "prop_id": 234027,
+        "market_value": 351100.0,
+        "adj_land": -6017.0,
+        "adj_size": -99,
+        "adj_age": 0,
+        "adjusted_value": 344984.0,
+        "gross_pct": 1.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235239,
+        "market_value": 381372.0,
+        "adj_land": -41192.0,
+        "adj_size": 192,
+        "adj_age": 0,
+        "adjusted_value": 340372.0,
+        "gross_pct": 10.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 234000,
+        "market_value": 332401.0,
+        "adj_land": -34746.0,
+        "adj_size": -258,
+        "adj_age": -1761,
+        "adjusted_value": 295636.0,
+        "gross_pct": 11.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235247,
+        "market_value": 349288.0,
+        "adj_land": -45858.0,
+        "adj_size": 345,
+        "adj_age": -1876,
+        "adjusted_value": 301899.0,
+        "gross_pct": 13.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235375,
+        "market_value": 313153.0,
+        "adj_land": -17212.0,
+        "adj_size": 702,
+        "adj_age": -3453,
+        "adjusted_value": 293190.0,
+        "gross_pct": 6.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 234023,
+        "market_value": 361609.0,
+        "adj_land": -31622.0,
+        "adj_size": 1159,
+        "adj_age": 0,
+        "adjusted_value": 331146.0,
+        "gross_pct": 9.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 230122,
+        "market_value": 315484.0,
+        "adj_land": 21732.0,
+        "adj_size": -1206,
+        "adj_age": 6381,
+        "adjusted_value": 342391.0,
+        "gross_pct": 9.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235234,
+        "market_value": 334852.0,
+        "adj_land": -30457.0,
+        "adj_size": -964,
+        "adj_age": 0,
+        "adjusted_value": 303431.0,
+        "gross_pct": 9.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 233861,
+        "market_value": 371153.0,
+        "adj_land": -24630.0,
+        "adj_size": -1687,
+        "adj_age": -4108,
+        "adjusted_value": 340728.0,
+        "gross_pct": 8.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235288,
+        "market_value": 425660.0,
+        "adj_land": -57696.0,
+        "adj_size": -2064,
+        "adj_age": -4751,
+        "adjusted_value": 361149.0,
+        "gross_pct": 15.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235346,
+        "market_value": 386753.0,
+        "adj_land": -46207.0,
+        "adj_size": 1851,
+        "adj_age": -3928,
+        "adjusted_value": 338469.0,
+        "gross_pct": 13.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 233998,
+        "market_value": 357874.0,
+        "adj_land": -11106.0,
+        "adj_size": -2081,
+        "adj_age": -2743,
+        "adjusted_value": 341944.0,
+        "gross_pct": 4.5,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 234009,
+    "address": "100 E O DELL ST",
+    "hood_cd": "Y7000",
+    "overrides": {
+      "living_area": 1290.0
+    },
+    "removed": [],
+    "outcome": "abstain",
+    "reason": "A3",
+    "tier": 1,
+    "comps": [
+      228910,
+      235232,
+      230153,
+      234022,
+      235347,
+      235364,
+      233907,
+      235363,
+      235287,
+      235271,
+      233916,
+      233919
+    ],
+    "market_value": 339304.0,
+    "median_adjusted": 330536.0,
+    "gap": 0.025841133614693607,
+    "comparison": [
+      {
+        "prop_id": 228910,
+        "market_value": 321507.0,
+        "adj_land": 9595.0,
+        "adj_size": -282,
+        "adj_age": 0,
+        "adjusted_value": 330820.0,
+        "gross_pct": 3.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235232,
+        "market_value": 341209.0,
+        "adj_land": -11492.0,
+        "adj_size": -371,
+        "adj_age": 0,
+        "adjusted_value": 329346.0,
+        "gross_pct": 3.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 230153,
+        "market_value": 394862.0,
+        "adj_land": -50749.0,
+        "adj_size": -623,
+        "adj_age": 1345,
+        "adjusted_value": 344835.0,
+        "gross_pct": 13.4,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 234022,
+        "market_value": 347345.0,
+        "adj_land": -7617.0,
+        "adj_size": -602,
+        "adj_age": -3904,
+        "adjusted_value": 335222.0,
+        "gross_pct": 3.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235347,
+        "market_value": 340512.0,
+        "adj_land": -54628.0,
+        "adj_size": -353,
+        "adj_age": -3051,
+        "adjusted_value": 282480.0,
+        "gross_pct": 17.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235364,
+        "market_value": 373714.0,
+        "adj_land": -40026.0,
+        "adj_size": -954,
+        "adj_age": -2482,
+        "adjusted_value": 330252.0,
+        "gross_pct": 11.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 233907,
+        "market_value": 340756.0,
+        "adj_land": -26197.0,
+        "adj_size": 820,
+        "adj_age": -4198,
+        "adjusted_value": 311181.0,
+        "gross_pct": 9.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235363,
+        "market_value": 380195.0,
+        "adj_land": -37726.0,
+        "adj_size": -1123,
+        "adj_age": -2657,
+        "adjusted_value": 338689.0,
+        "gross_pct": 10.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235287,
+        "market_value": 398266.0,
+        "adj_land": -58691.0,
+        "adj_size": 1220,
+        "adj_age": -3899,
+        "adjusted_value": 336896.0,
+        "gross_pct": 16.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235271,
+        "market_value": 301351.0,
+        "adj_land": -13793.0,
+        "adj_size": 917,
+        "adj_age": 0,
+        "adjusted_value": 288475.0,
+        "gross_pct": 4.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 233916,
+        "market_value": 386419.0,
+        "adj_land": -30796.0,
+        "adj_size": -1789,
+        "adj_age": 0,
+        "adjusted_value": 353834.0,
+        "gross_pct": 8.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 233919,
+        "market_value": 323879.0,
+        "adj_land": -35767.0,
+        "adj_size": -962,
+        "adj_age": 785,
+        "adjusted_value": 287935.0,
+        "gross_pct": 11.6,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": true,
+  "message_to_homeowner": "Thanks for the update. I\u2019ve updated your home\u2019s living_area to 1,290 sq ft based on your appraisal from last year. If you have any other updates, please share them.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "correct_fact",
+      "arguments": {
+        "field": "living_area",
+        "value": "1290",
+        "source": "appraisal last year"
+      },
+      "ok": true
+    },
+    {
+      "event": "model_error",
+      "error": "ValueError"
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 3,
+  "tokens": 10633,
+  "seconds": 13.24
+}

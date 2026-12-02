@@ -1,0 +1,409 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 328970,
+  "message": "Is comp 5 even a regular house? Please take it out if it is not.",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "not_supported_by_records",
+      "explanation": "Comp 5 shows no physical difference from a standard single-family dwelling. It has no second living unit, and its lot size is not two times the subject's; there is no record-based reason to remove it."
+    }
+  ],
+  "original": {
+    "subject_prop_id": 328970,
+    "address": "7318  SCENIC OAKS CIR",
+    "hood_cd": "J3100",
+    "overrides": {},
+    "removed": [],
+    "outcome": "abstain",
+    "reason": "A3",
+    "tier": 1,
+    "comps": [
+      328765,
+      329063,
+      324171,
+      324088,
+      325922,
+      324126,
+      324138,
+      330434,
+      324074,
+      324200,
+      328789,
+      329004
+    ],
+    "market_value": 470616.0,
+    "median_adjusted": 464045.0,
+    "gap": 0.013962551209478641,
+    "comparison": [
+      {
+        "prop_id": 328765,
+        "market_value": 457012.0,
+        "adj_land": 11244.0,
+        "adj_size": 234,
+        "adj_age": -6849,
+        "adjusted_value": 461641.0,
+        "gross_pct": 4.0,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 329063,
+        "market_value": 465222.0,
+        "adj_land": 15456.0,
+        "adj_size": 246,
+        "adj_age": -9629,
+        "adjusted_value": 471295.0,
+        "gross_pct": 5.4,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 324171,
+        "market_value": 458487.0,
+        "adj_land": 20042.0,
+        "adj_size": -365,
+        "adj_age": -9543,
+        "adjusted_value": 468621.0,
+        "gross_pct": 6.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 324088,
+        "market_value": 502129.0,
+        "adj_land": 16729.0,
+        "adj_size": -853,
+        "adj_age": -8367,
+        "adjusted_value": 509638.0,
+        "gross_pct": 5.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 325922,
+        "market_value": 491385.0,
+        "adj_land": 15497.0,
+        "adj_size": -2434,
+        "adj_age": -2669,
+        "adjusted_value": 501779.0,
+        "gross_pct": 4.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 324126,
+        "market_value": 462865.0,
+        "adj_land": 7248.0,
+        "adj_size": 5543,
+        "adj_age": -9207,
+        "adjusted_value": 466449.0,
+        "gross_pct": 4.8,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 324138,
+        "market_value": 450708.0,
+        "adj_land": 13246.0,
+        "adj_size": 5395,
+        "adj_age": -8960,
+        "adjusted_value": 460389.0,
+        "gross_pct": 6.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 330434,
+        "market_value": 398306.0,
+        "adj_land": 14224.0,
+        "adj_size": 5087,
+        "adj_age": -8629,
+        "adjusted_value": 408988.0,
+        "gross_pct": 7.0,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 324074,
+        "market_value": 385892.0,
+        "adj_land": 19493.0,
+        "adj_size": 7055,
+        "adj_age": -4963,
+        "adjusted_value": 407477.0,
+        "gross_pct": 8.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 324200,
+        "market_value": 464397.0,
+        "adj_land": 14750.0,
+        "adj_size": -10410,
+        "adj_age": -11960,
+        "adjusted_value": 456777.0,
+        "gross_pct": 8.0,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 328789,
+        "market_value": 456841.0,
+        "adj_land": 3206.0,
+        "adj_size": 11734,
+        "adj_age": -11005,
+        "adjusted_value": 460776.0,
+        "gross_pct": 5.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 329004,
+        "market_value": 464361.0,
+        "adj_land": 12832.0,
+        "adj_size": 13323,
+        "adj_age": -4745,
+        "adjusted_value": 485771.0,
+        "gross_pct": 6.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 328970,
+    "address": "7318  SCENIC OAKS CIR",
+    "hood_cd": "J3100",
+    "overrides": {},
+    "removed": [],
+    "outcome": "abstain",
+    "reason": "A3",
+    "tier": 1,
+    "comps": [
+      328765,
+      329063,
+      324171,
+      324088,
+      325922,
+      324126,
+      324138,
+      330434,
+      324074,
+      324200,
+      328789,
+      329004
+    ],
+    "market_value": 470616.0,
+    "median_adjusted": 464045.0,
+    "gap": 0.013962551209478641,
+    "comparison": [
+      {
+        "prop_id": 328765,
+        "market_value": 457012.0,
+        "adj_land": 11244.0,
+        "adj_size": 234,
+        "adj_age": -6849,
+        "adjusted_value": 461641.0,
+        "gross_pct": 4.0,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 329063,
+        "market_value": 465222.0,
+        "adj_land": 15456.0,
+        "adj_size": 246,
+        "adj_age": -9629,
+        "adjusted_value": 471295.0,
+        "gross_pct": 5.4,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 324171,
+        "market_value": 458487.0,
+        "adj_land": 20042.0,
+        "adj_size": -365,
+        "adj_age": -9543,
+        "adjusted_value": 468621.0,
+        "gross_pct": 6.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 324088,
+        "market_value": 502129.0,
+        "adj_land": 16729.0,
+        "adj_size": -853,
+        "adj_age": -8367,
+        "adjusted_value": 509638.0,
+        "gross_pct": 5.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 325922,
+        "market_value": 491385.0,
+        "adj_land": 15497.0,
+        "adj_size": -2434,
+        "adj_age": -2669,
+        "adjusted_value": 501779.0,
+        "gross_pct": 4.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 324126,
+        "market_value": 462865.0,
+        "adj_land": 7248.0,
+        "adj_size": 5543,
+        "adj_age": -9207,
+        "adjusted_value": 466449.0,
+        "gross_pct": 4.8,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 324138,
+        "market_value": 450708.0,
+        "adj_land": 13246.0,
+        "adj_size": 5395,
+        "adj_age": -8960,
+        "adjusted_value": 460389.0,
+        "gross_pct": 6.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 330434,
+        "market_value": 398306.0,
+        "adj_land": 14224.0,
+        "adj_size": 5087,
+        "adj_age": -8629,
+        "adjusted_value": 408988.0,
+        "gross_pct": 7.0,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 324074,
+        "market_value": 385892.0,
+        "adj_land": 19493.0,
+        "adj_size": 7055,
+        "adj_age": -4963,
+        "adjusted_value": 407477.0,
+        "gross_pct": 8.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 324200,
+        "market_value": 464397.0,
+        "adj_land": 14750.0,
+        "adj_size": -10410,
+        "adj_age": -11960,
+        "adjusted_value": 456777.0,
+        "gross_pct": 8.0,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 328789,
+        "market_value": 456841.0,
+        "adj_land": 3206.0,
+        "adj_size": 11734,
+        "adj_age": -11005,
+        "adjusted_value": 460776.0,
+        "gross_pct": 5.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 329004,
+        "market_value": 464361.0,
+        "adj_land": 12832.0,
+        "adj_size": 13323,
+        "adj_age": -4745,
+        "adjusted_value": 485771.0,
+        "gross_pct": 6.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": false,
+  "message_to_homeowner": "Comp 5 appears to be a regular single-family dwelling with no second living unit. There is no physical difference shown in the records that would justify removing it. It will stay in the comparison set.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": "325922"
+      },
+      "ok": true
+    },
+    {
+      "tool": "decline_request",
+      "arguments": {
+        "kind": "not_supported_by_records",
+        "explanation": "Comp 5 shows no physical difference from a standard single-family dwelling. It has no second living unit, and its lot \u2026"
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 3,
+  "tokens": 16714,
+  "seconds": 18.26
+}

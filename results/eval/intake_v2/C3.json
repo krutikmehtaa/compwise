@@ -1,0 +1,406 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 513881,
+  "message": "Small thing: the house was built in 2003, not 2005 like your records say.",
+  "actions": [
+    {
+      "action": "correct_fact",
+      "field": "yr_built",
+      "value": 2003,
+      "source": "homeowner_message: built in 2003 claim"
+    }
+  ],
+  "original": {
+    "subject_prop_id": 513881,
+    "address": "2029  PALOS VERDES",
+    "hood_cd": "T2440",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      514004,
+      534598,
+      513917,
+      513899,
+      513960,
+      513938,
+      513883,
+      513957,
+      513879,
+      534609,
+      513913,
+      534614
+    ],
+    "market_value": 1218787.0,
+    "median_adjusted": 1243980.5,
+    "gap": -0.020670962194378507,
+    "comparison": [
+      {
+        "prop_id": 514004,
+        "market_value": 1232147.0,
+        "adj_land": 72503.0,
+        "adj_size": -1115,
+        "adj_age": 24558,
+        "adjusted_value": 1328093.0,
+        "gross_pct": 8.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 534598,
+        "market_value": 999651.0,
+        "adj_land": 205751.0,
+        "adj_size": -1566,
+        "adj_age": 21580,
+        "adjusted_value": 1225416.0,
+        "gross_pct": 22.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513917,
+        "market_value": 1319441.0,
+        "adj_land": -170185.0,
+        "adj_size": -3867,
+        "adj_age": -13264,
+        "adjusted_value": 1132125.0,
+        "gross_pct": 14.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513899,
+        "market_value": 1120958.0,
+        "adj_land": -16892.0,
+        "adj_size": 4243,
+        "adj_age": 12360,
+        "adjusted_value": 1120669.0,
+        "gross_pct": 3.0,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513960,
+        "market_value": 899272.0,
+        "adj_land": 172195.0,
+        "adj_size": -4359,
+        "adj_age": 23416,
+        "adjusted_value": 1090524.0,
+        "gross_pct": 22.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513938,
+        "market_value": 1092613.0,
+        "adj_land": 34501.0,
+        "adj_size": -7090,
+        "adj_age": 12821,
+        "adjusted_value": 1132845.0,
+        "gross_pct": 5.0,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513883,
+        "market_value": 1339171.0,
+        "adj_land": 4705.0,
+        "adj_size": 12583,
+        "adj_age": 17156,
+        "adjusted_value": 1373615.0,
+        "gross_pct": 2.6,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513957,
+        "market_value": 985239.0,
+        "adj_land": 164572.0,
+        "adj_size": -9899,
+        "adj_age": 0,
+        "adjusted_value": 1139912.0,
+        "gross_pct": 17.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513879,
+        "market_value": 1292776.0,
+        "adj_land": -3920.0,
+        "adj_size": 13131,
+        "adj_age": 32112,
+        "adjusted_value": 1334099.0,
+        "gross_pct": 3.8,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 534609,
+        "market_value": 1222527.0,
+        "adj_land": 84471.0,
+        "adj_size": 15399,
+        "adj_age": 0,
+        "adjusted_value": 1322397.0,
+        "gross_pct": 8.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513913,
+        "market_value": 1184437.0,
+        "adj_land": 86165.0,
+        "adj_size": -14906,
+        "adj_age": 23536,
+        "adjusted_value": 1279232.0,
+        "gross_pct": 10.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 534614,
+        "market_value": 1123942.0,
+        "adj_land": 121447.0,
+        "adj_size": 17156,
+        "adj_age": 0,
+        "adjusted_value": 1262545.0,
+        "gross_pct": 12.3,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 513881,
+    "address": "2029  PALOS VERDES",
+    "hood_cd": "T2440",
+    "overrides": {
+      "yr_built": 2003
+    },
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      514004,
+      534598,
+      513917,
+      513899,
+      513960,
+      513938,
+      513883,
+      513957,
+      513879,
+      534609,
+      513913,
+      534614
+    ],
+    "market_value": 1218787.0,
+    "median_adjusted": 1229194.0,
+    "gap": -0.008538817693329516,
+    "comparison": [
+      {
+        "prop_id": 514004,
+        "market_value": 1232147.0,
+        "adj_land": 72503.0,
+        "adj_size": -1115,
+        "adj_age": 8186,
+        "adjusted_value": 1311721.0,
+        "gross_pct": 6.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 534598,
+        "market_value": 999651.0,
+        "adj_land": 205751.0,
+        "adj_size": -1566,
+        "adj_age": 7193,
+        "adjusted_value": 1211029.0,
+        "gross_pct": 21.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513917,
+        "market_value": 1319441.0,
+        "adj_land": -170185.0,
+        "adj_size": -3867,
+        "adj_age": -26528,
+        "adjusted_value": 1118861.0,
+        "gross_pct": 15.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513899,
+        "market_value": 1120958.0,
+        "adj_land": -16892.0,
+        "adj_size": 4243,
+        "adj_age": 0,
+        "adjusted_value": 1108309.0,
+        "gross_pct": 1.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513960,
+        "market_value": 899272.0,
+        "adj_land": 172195.0,
+        "adj_size": -4359,
+        "adj_age": 11708,
+        "adjusted_value": 1078816.0,
+        "gross_pct": 20.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513938,
+        "market_value": 1092613.0,
+        "adj_land": 34501.0,
+        "adj_size": -7090,
+        "adj_age": 0,
+        "adjusted_value": 1120024.0,
+        "gross_pct": 3.8,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513883,
+        "market_value": 1339171.0,
+        "adj_land": 4705.0,
+        "adj_size": 12583,
+        "adj_age": 0,
+        "adjusted_value": 1356459.0,
+        "gross_pct": 1.3,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513957,
+        "market_value": 985239.0,
+        "adj_land": 164572.0,
+        "adj_size": -9899,
+        "adj_age": -13275,
+        "adjusted_value": 1126637.0,
+        "gross_pct": 19.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513879,
+        "market_value": 1292776.0,
+        "adj_land": -3920.0,
+        "adj_size": 13131,
+        "adj_age": 16056,
+        "adjusted_value": 1318043.0,
+        "gross_pct": 2.6,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 534609,
+        "market_value": 1222527.0,
+        "adj_land": 84471.0,
+        "adj_size": 15399,
+        "adj_age": -16419,
+        "adjusted_value": 1305978.0,
+        "gross_pct": 9.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513913,
+        "market_value": 1184437.0,
+        "adj_land": 86165.0,
+        "adj_size": -14906,
+        "adj_age": 7845,
+        "adjusted_value": 1263541.0,
+        "gross_pct": 9.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 534614,
+        "market_value": 1123942.0,
+        "adj_land": 121447.0,
+        "adj_size": 17156,
+        "adj_age": -15186,
+        "adjusted_value": 1247359.0,
+        "gross_pct": 13.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": true,
+  "message_to_homeowner": "Thanks for the note. I updated the records to reflect yr_built as 2003 based on your information. Your CompWise results will be recalculated with this correction.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "correct_fact",
+      "arguments": {
+        "field": "yr_built",
+        "value": "2003",
+        "source": "homeowner_message: built in 2003 claim"
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 2,
+  "tokens": 6839,
+  "seconds": 6.31
+}

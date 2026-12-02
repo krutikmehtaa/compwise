@@ -1,0 +1,109 @@
+{
+  "built_at": "2026-11-19T08:05:44+00:00",
+  "chunk_words": 180,
+  "overlap_words": 30,
+  "chunking": "statute section, or PDF page / web heading split into word windows",
+  "passages": 843,
+  "words": 129575,
+  "sources": [
+    {
+      "source_id": "tx_tax_code_ch1",
+      "title": "Texas Tax Code, Chapter 1: General Provisions (definitions, e.g. market value)",
+      "kind": "statute",
+      "url": "https://tcss.legis.texas.gov/resources/TX/htm/TX.1.htm",
+      "file": "TX.1.htm",
+      "bytes": 57325,
+      "sha256": "3e9ee3500aa5ea243b2d270bf8cf747a5dc5c1f93bd92635d4ab17f43c42ed0b",
+      "passages": 46,
+      "words": 6652
+    },
+    {
+      "source_id": "tx_tax_code_ch23",
+      "title": "Texas Tax Code, Chapter 23, Subchapter A: Appraisal Methods and Procedures",
+      "kind": "statute",
+      "url": "https://tcss.legis.texas.gov/resources/TX/htm/TX.23.htm",
+      "file": "TX.23.htm",
+      "bytes": 416854,
+      "sha256": "83762d69ad6e57c4a31f87a01573efa11cd43b4ebd74d43006ce723edbaae7b6",
+      "passages": 16,
+      "words": 2287
+    },
+    {
+      "source_id": "tx_tax_code_ch41",
+      "title": "Texas Tax Code, Chapter 41: Local Review (protests, incl. 41.43 unequal appraisal)",
+      "kind": "statute",
+      "url": "https://tcss.legis.texas.gov/resources/TX/htm/TX.41.htm",
+      "file": "TX.41.htm",
+      "bytes": 158613,
+      "sha256": "1104f684dc0e91da55f43585f296526d2d9b2aed882e9f98aea2cb19a533aed8",
+      "passages": 136,
+      "words": 20899
+    },
+    {
+      "source_id": "tx_tax_code_ch42",
+      "title": "Texas Tax Code, Chapter 42: Judicial Review (incl. 42.26 unequal appraisal remedy)",
+      "kind": "statute",
+      "url": "https://tcss.legis.texas.gov/resources/TX/htm/TX.42.htm",
+      "file": "TX.42.htm",
+      "bytes": 91242,
+      "sha256": "42d537c6730b73d145cabea1031e7334db5e465d5f6d2febb4a914ff6a8c7211",
+      "passages": 79,
+      "words": 11660
+    },
+    {
+      "source_id": "comptroller_arb_manual",
+      "title": "Texas Comptroller: Appraisal Review Board Manual (96-308)",
+      "kind": "pdf",
+      "url": "https://comptroller.texas.gov/taxes/property-tax/docs/96-308.pdf",
+      "file": "96-308.pdf",
+      "bytes": 3199192,
+      "sha256": "9ad9ef6bc72abfa61c5066f9df4b744c73c095aed60bdd02a5b4a2ffec345740",
+      "passages": 447,
+      "words": 72137
+    },
+    {
+      "source_id": "tcad_mass_appraisal_2026",
+      "title": "TCAD 2026 Mass Appraisal Report",
+      "kind": "pdf",
+      "url": "https://traviscad.org/wp-content/uploads/2026_Mass-Appraisal-Report.pdf",
+      "file": "2026_Mass-Appraisal-Report.pdf",
+      "bytes": 622537,
+      "sha256": "7e3721477d42ac91694b41f8cec4a2c27258b818fc0820b7e6714a911a373f6f",
+      "passages": 71,
+      "words": 10665
+    },
+    {
+      "source_id": "tcad_class_condition",
+      "title": "TCAD Single-Family Residence Class and Condition Guidelines",
+      "kind": "pdf",
+      "url": "https://traviscad.org/wp-content/uploads/Single-Family-Construction.pdf",
+      "file": "Single-Family-Construction.pdf",
+      "bytes": 42772,
+      "sha256": "a3aee07707c490fed0adf6c01cab22ae1304cb790f57950e5a82e95708d2d8f2",
+      "passages": 4,
+      "words": 675
+    },
+    {
+      "source_id": "tcad_protest_process",
+      "title": "TCAD: The Protest Process",
+      "kind": "web",
+      "url": "https://traviscad.org/protests",
+      "file": "tcad_protests.htm",
+      "bytes": 103703,
+      "sha256": "dc06ca56a71c9bf47eb7227462a0ded761f2930a4b63566d4496d4291bd5d493",
+      "passages": 8,
+      "words": 936
+    },
+    {
+      "source_id": "compwise_rules_doc",
+      "title": "CompWise Comparable-Selection and Labeling Rules (team draft v0.1)",
+      "kind": "local",
+      "url": "Project 2 working doc, \"Rules Doc\" tab",
+      "file": "compwise_rules_doc.txt",
+      "bytes": 20794,
+      "sha256": "b34bf14af7fe980327bf13002771ecc68d1dfb8702cb3f0a1d54fda8303773ad",
+      "passages": 36,
+      "words": 3664
+    }
+  ]
+}

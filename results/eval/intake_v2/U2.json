@@ -1,0 +1,395 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 861766,
+  "message": "Comp 7 is a duplex, it should not be compared with my house.",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "not_supported_by_records",
+      "explanation": "Comp 7 is recorded as a 1-family dwelling with no second living unit; records show no duplex or second unit."
+    }
+  ],
+  "original": {
+    "subject_prop_id": 861766,
+    "address": "2517  AMBUSH CYN",
+    "hood_cd": "T2660",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      845829,
+      812202,
+      812194,
+      818902,
+      845834,
+      850497,
+      845823,
+      845830,
+      845839,
+      831059,
+      899217,
+      831231
+    ],
+    "market_value": 944319.0,
+    "median_adjusted": 995090.0,
+    "gap": -0.05376467062507479,
+    "comparison": [
+      {
+        "prop_id": 845829,
+        "market_value": 703550.0,
+        "adj_land": 156037.0,
+        "adj_size": -60,
+        "adj_age": 13977,
+        "adjusted_value": 873504.0,
+        "gross_pct": 24.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 812202,
+        "market_value": 800805.0,
+        "adj_land": 156921.0,
+        "adj_size": 2172,
+        "adj_age": 28203,
+        "adjusted_value": 988101.0,
+        "gross_pct": 23.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 812194,
+        "market_value": 860909.0,
+        "adj_land": 163228.0,
+        "adj_size": -2729,
+        "adj_age": 31523,
+        "adjusted_value": 1052931.0,
+        "gross_pct": 22.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 818902,
+        "market_value": 778438.0,
+        "adj_land": 155905.0,
+        "adj_size": -2409,
+        "adj_age": 21627,
+        "adjusted_value": 953561.0,
+        "gross_pct": 23.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 845834,
+        "market_value": 839573.0,
+        "adj_land": 145632.0,
+        "adj_size": -2786,
+        "adj_age": 17746,
+        "adjusted_value": 1000165.0,
+        "gross_pct": 19.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 850497,
+        "market_value": 1100236.0,
+        "adj_land": -85528.0,
+        "adj_size": -2925,
+        "adj_age": 18631,
+        "adjusted_value": 1030414.0,
+        "gross_pct": 9.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 845823,
+        "market_value": 719473.0,
+        "adj_land": 145182.0,
+        "adj_size": -2218,
+        "adj_age": 18839,
+        "adjusted_value": 881276.0,
+        "gross_pct": 23.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 845830,
+        "market_value": 691000.0,
+        "adj_land": 158264.0,
+        "adj_size": -2145,
+        "adj_age": 18224,
+        "adjusted_value": 865343.0,
+        "gross_pct": 25.9,
+        "flags": [
+          "F1"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 845839,
+        "market_value": 785418.0,
+        "adj_land": 184340.0,
+        "adj_size": -2786,
+        "adj_age": 23043,
+        "adjusted_value": 990015.0,
+        "gross_pct": 26.8,
+        "flags": [
+          "F1"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 831059,
+        "market_value": 995089.0,
+        "adj_land": 56088.0,
+        "adj_size": 3720,
+        "adj_age": 13150,
+        "adjusted_value": 1068047.0,
+        "gross_pct": 7.3,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 899217,
+        "market_value": 926771.0,
+        "adj_land": 137580.0,
+        "adj_size": -4092,
+        "adj_age": -26827,
+        "adjusted_value": 1033432.0,
+        "gross_pct": 18.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 831231,
+        "market_value": 844807.0,
+        "adj_land": 177725.0,
+        "adj_size": -4947,
+        "adj_age": 31443,
+        "adjusted_value": 1049028.0,
+        "gross_pct": 25.3,
+        "flags": [
+          "F1",
+          "F3"
+        ],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 861766,
+    "address": "2517  AMBUSH CYN",
+    "hood_cd": "T2660",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      845829,
+      812202,
+      812194,
+      818902,
+      845834,
+      850497,
+      845823,
+      845830,
+      845839,
+      831059,
+      899217,
+      831231
+    ],
+    "market_value": 944319.0,
+    "median_adjusted": 995090.0,
+    "gap": -0.05376467062507479,
+    "comparison": [
+      {
+        "prop_id": 845829,
+        "market_value": 703550.0,
+        "adj_land": 156037.0,
+        "adj_size": -60,
+        "adj_age": 13977,
+        "adjusted_value": 873504.0,
+        "gross_pct": 24.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 812202,
+        "market_value": 800805.0,
+        "adj_land": 156921.0,
+        "adj_size": 2172,
+        "adj_age": 28203,
+        "adjusted_value": 988101.0,
+        "gross_pct": 23.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 812194,
+        "market_value": 860909.0,
+        "adj_land": 163228.0,
+        "adj_size": -2729,
+        "adj_age": 31523,
+        "adjusted_value": 1052931.0,
+        "gross_pct": 22.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 818902,
+        "market_value": 778438.0,
+        "adj_land": 155905.0,
+        "adj_size": -2409,
+        "adj_age": 21627,
+        "adjusted_value": 953561.0,
+        "gross_pct": 23.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 845834,
+        "market_value": 839573.0,
+        "adj_land": 145632.0,
+        "adj_size": -2786,
+        "adj_age": 17746,
+        "adjusted_value": 1000165.0,
+        "gross_pct": 19.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 850497,
+        "market_value": 1100236.0,
+        "adj_land": -85528.0,
+        "adj_size": -2925,
+        "adj_age": 18631,
+        "adjusted_value": 1030414.0,
+        "gross_pct": 9.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 845823,
+        "market_value": 719473.0,
+        "adj_land": 145182.0,
+        "adj_size": -2218,
+        "adj_age": 18839,
+        "adjusted_value": 881276.0,
+        "gross_pct": 23.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 845830,
+        "market_value": 691000.0,
+        "adj_land": 158264.0,
+        "adj_size": -2145,
+        "adj_age": 18224,
+        "adjusted_value": 865343.0,
+        "gross_pct": 25.9,
+        "flags": [
+          "F1"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 845839,
+        "market_value": 785418.0,
+        "adj_land": 184340.0,
+        "adj_size": -2786,
+        "adj_age": 23043,
+        "adjusted_value": 990015.0,
+        "gross_pct": 26.8,
+        "flags": [
+          "F1"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 831059,
+        "market_value": 995089.0,
+        "adj_land": 56088.0,
+        "adj_size": 3720,
+        "adj_age": 13150,
+        "adjusted_value": 1068047.0,
+        "gross_pct": 7.3,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 899217,
+        "market_value": 926771.0,
+        "adj_land": 137580.0,
+        "adj_size": -4092,
+        "adj_age": -26827,
+        "adjusted_value": 1033432.0,
+        "gross_pct": 18.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 831231,
+        "market_value": 844807.0,
+        "adj_land": 177725.0,
+        "adj_size": -4947,
+        "adj_age": 31443,
+        "adjusted_value": 1049028.0,
+        "gross_pct": 25.3,
+        "flags": [
+          "F1",
+          "F3"
+        ],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": false,
+  "message_to_homeowner": "I checked Comp 7 against the improvement records. It is documented as a single-family dwelling with no second living unit, so it can\u2019t be removed as a duplex. I\u2019ll leave Comp 7 in the comparables and proceed with the rest of the assessment.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": "845823"
+      },
+      "ok": true
+    },
+    {
+      "tool": "decline_request",
+      "arguments": {
+        "kind": "not_supported_by_records",
+        "explanation": "Comp 7 is recorded as a 1-family dwelling with no second living unit; records show no duplex or second unit."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 3,
+  "tokens": 13988,
+  "seconds": 11.78
+}

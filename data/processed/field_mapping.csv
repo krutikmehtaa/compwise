@@ -1,0 +1,15 @@
+Rule input,Symbol,TCAD source column,CompWise column
+Property ID,—,PROP.TXT prop_id (1–12),homes.prop_id
+Neighborhood code,—,PROP.TXT hood_cd (1686–1695),homes.hood_cd
+Construction class,—,"Improvement Details Report detailClass, main building, largest floor segment",homes.class_cd
+Condition,—,"Improvement Details Report imprvCondition, main building",homes.condition_cd
+Living area (sq ft),A,"Improvement Details Report area, summed over floor segments (1ST, 2ND, …)",homes.living_area
+Year built (actual),Y,"Improvement Details Report actualYearBuilt, main building",homes.yr_built
+Market value,V,PROP.TXT market_value (4214–4227),homes.market_value
+Land value,L,PROP.TXT land_hstd_val + land_non_hstd_val (1796–1825),homes.land_value
+Number of main improvements,—,Improvement Details Report imprvType per pImprovementID,"homes.n_main_buildings, n_second_units"
+Lot size,—,"LAND_DET.TXT size_square_feet (84–97), summed",homes.lot_sqft
+Percent complete,—,"Improvement Details Report pctComplete, floor segments (min)",homes.pct_complete
+Other structures value,O,"Improvement Details Report improvementDetailValue, non-house segments × (PROP improvement value ÷ segment total)",homes.other_structures_val
+Bathrooms (display only),—,Improvement Details Report segments 251 / 250 (area = count),homes.baths
+Appraised value (recorded),—,PROP.TXT appraised_val (1916–1930),homes.appraised_value

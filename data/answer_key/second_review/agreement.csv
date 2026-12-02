@@ -1,0 +1,4 @@
+level,n,agreement,kappa
+candidate: Keep / Adjust / Reject,1326,0.987,0.971
+candidate: usable vs Reject,1326,0.995,0.983
+home: Case / No case / Abstain,60,1.0,1.0

@@ -1,0 +1,6 @@
+streamlit>=1.40,<2
+duckdb>=1.2,<3
+pandas>=2,<3
+numpy>=2,<3
+openai>=1.70,<3
+nbformat>=5,<6

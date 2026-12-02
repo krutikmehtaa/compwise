@@ -1,0 +1,251 @@
+case_id,subject_id,candidate_id,label,codes,note
+D000,234009,234027,Keep,,
+D000,234009,231415,Keep,,
+D000,234009,235239,Keep,,
+D000,234009,234000,Keep,,
+D000,234009,235247,Keep,,
+D000,234009,235256,Reject,R6,216 sf ADU with HVAC
+D000,234009,231396,Keep,,
+D000,234009,232487,Keep,,
+D000,234009,231388,Keep,,
+D000,234009,235375,Keep,,
+D000,234009,231423,Keep,,
+D000,234009,235394,Keep,,
+D000,234009,234023,Keep,,
+D000,234009,230122,Keep,,
+D000,234009,231379,Keep,,pool
+D000,234009,235234,Keep,,
+D000,234009,233909,Adjust,F2,condition F vs subject A
+D000,234009,231439,Keep,,
+D000,234009,235301,Keep,,
+D000,234009,233861,Keep,,
+D000,234009,232478,Keep,,
+D000,234009,230200,Keep,,
+D000,234009,231444,Keep,,
+D000,234009,235288,Keep,,
+D000,234009,231393,Keep,,
+D001,235211,235290,Keep,,
+D001,235211,233902,Adjust,F2,condition F vs subject A
+D001,235211,235376,Keep,,
+D001,235211,235356,Keep,,
+D001,235211,232673,Adjust,F2,condition F vs subject A
+D001,235211,235352,Reject,R6,594 sf ADU with bath and HVAC
+D001,235211,234034,Adjust,F2,condition F vs subject A
+D001,235211,232492,Keep,,
+D001,235211,231466,Adjust,F2,condition F vs subject A
+D001,235211,232388,Keep,,
+D001,235211,234070,Keep,,
+D001,235211,231404,Keep,,
+D001,235211,234013,Reject,R6,728 sf ADU with bath and HVAC
+D001,235211,232520,Keep,,
+D001,235211,230173,Keep,,
+D001,235211,230067,Adjust,F2,condition F vs subject A
+D001,235211,234044,Keep,,
+D001,235211,235412,Keep,,
+D001,235211,232401,Keep,,
+D001,235211,235289,Keep,,
+D001,235211,232552,Keep,,
+D001,235211,234043,Keep,,
+D001,235211,231417,Keep,,
+D001,235211,234088,Keep,,
+D001,235211,232276,Keep,,
+D002,235361,230029,Keep,,
+D002,235361,231455,Adjust,F2,condition F vs subject A
+D002,235361,230178,Adjust,F2,condition F; solar array only extra building
+D002,235361,230063,Reject,R6,294 sf ADU (type 120) with floor area
+D002,235361,231391,Keep,,
+D002,235361,234082,Reject,R9,second dwelling 348 sf only 70% complete
+D002,235361,231395,Adjust,F2,condition F vs subject A
+D002,235361,233893,Keep,,
+D002,235361,235159,Keep,,
+D002,235361,233905,Keep,,solar array only extra building
+D002,235361,234052,Keep,,
+D002,235361,232527,Keep,,
+D002,235361,232548,Keep,,solar array only extra building
+D002,235361,232486,Keep,,
+D002,235361,235235,Keep,,
+D002,235361,235259,Keep,,
+D002,235361,231402,Keep,,
+D002,235361,231397,Keep,,
+D002,235361,233929,Keep,,
+D002,235361,235451,Keep,,
+D002,235361,232375,Keep,,
+D002,235361,236494,Reject,R6,second 900 sf dwelling with bath and bedrooms
+D002,235361,228950,Keep,,
+D002,235361,235388,Adjust,F2,condition F vs subject A
+D002,235361,232553,Keep,,
+D003,233916,233919,Keep,,
+D003,233916,231434,Adjust,F2,condition F vs subject A
+D003,233916,235236,Adjust,F2,condition F vs subject A
+D003,233916,235272,Adjust,F2,condition F vs subject A
+D003,233916,232523,Keep,,
+D003,233916,230188,Keep,,
+D003,233916,235359,Keep,,
+D003,233916,232383,Keep,,solar array only extra building
+D003,233916,235363,Keep,,
+D003,233916,235364,Keep,,
+D003,233916,234066,Adjust,F2,condition F vs subject A
+D003,233916,232416,Adjust,F2,condition F vs subject A
+D003,233916,232474,Adjust,F2,condition F vs subject A
+D003,233916,232556,Adjust,F2,condition F vs subject A
+D003,233916,230153,Keep,,
+D003,233916,234022,Keep,,
+D003,233916,235347,Keep,,
+D003,233916,233936,Keep,,
+D003,233916,230199,Keep,,
+D003,233916,235398,Keep,,
+D003,233916,230172,Keep,,
+D003,233916,235387,Adjust,F2,condition F vs subject A
+D003,233916,235232,Keep,,
+D003,233916,228910,Keep,,
+D003,233916,235230,Keep,,
+H004,234072,233869,Keep,,solar array only extra building
+H004,234072,230203,Keep,,
+H004,234072,235372,Reject,R6,384 sf ADU (type 120) with floor area
+H004,234072,231468,Keep,,solar array only extra building
+H004,234072,231392,Keep,,
+H004,234072,230137,Keep,,
+H004,234072,235381,Keep,,
+H004,234072,233898,Keep,,
+H004,234072,233901,Keep,,
+H004,234072,233904,Keep,,
+H004,234072,230176,Keep,,
+H004,234072,235154,Reject,R6,two ADUs (371 and 520 sf) with baths and HVAC
+H004,234072,232543,Keep,,
+H004,234072,231460,Keep,,
+H004,234072,231432,Keep,,
+H004,234072,230046,Keep,,
+H004,234072,232553,Keep,,
+H004,234072,232375,Keep,,
+H004,234072,236494,Reject,R6,second 900 sf dwelling with bath and bedrooms
+H004,234072,231453,Keep,,
+H004,234072,235259,Keep,,
+H004,234072,231402,Keep,,
+H004,234072,235235,Keep,,
+H004,234072,232527,Keep,,
+H004,234072,232548,Keep,,solar array only extra building
+H005,233894,232519,Adjust,F2,condition A vs subject F
+H005,233894,232367,Adjust,F2,condition A vs subject F
+H005,233894,235447,Adjust,F2,condition A vs subject F
+H005,233894,232538,Adjust,F2,condition A vs subject F
+H005,233894,232470,Adjust,F2,condition A vs subject F
+H005,233894,231456,Adjust,F2,condition A vs subject F
+H005,233894,232539,Adjust,F2,condition A vs subject F
+H005,233894,231387,Adjust,F2,condition A vs subject F
+H005,233894,232551,Adjust,F2,condition A vs subject F
+H005,233894,234091,Adjust,F2,condition A vs subject F
+H005,233894,232465,Adjust,F2,condition A vs subject F
+H005,233894,235198,Adjust,F2,condition A vs subject F
+H005,233894,231448,Adjust,F2,condition A vs subject F
+H005,233894,232389,Adjust,F2,condition A vs subject F
+H005,233894,232456,Adjust,F2,condition A vs subject F
+H005,233894,232649,Keep,,
+H005,233894,234001,Adjust,F2,condition A vs subject F
+H005,233894,235119,Adjust,F2,condition A vs subject F
+H005,233894,230205,Keep,,
+H005,233894,231437,Adjust,F2,condition A vs subject F
+H005,233894,231419,Adjust,F2,condition A vs subject F
+H005,233894,232544,Adjust,F2,condition A vs subject F
+H005,233894,228903,Adjust,F2,condition A vs subject F
+H005,233894,230163,Adjust,F2,condition A vs subject F
+H005,233894,235430,Adjust,F2,condition A vs subject F
+H006,235217,228942,Keep,,
+H006,235217,235202,Keep,,
+H006,235217,230031,Keep,,
+H006,235217,230049,Keep,,
+H006,235217,230037,Adjust,F2,condition F vs subject A
+H006,235217,230052,Keep,,
+H006,235217,230066,Keep,,
+H006,235217,230064,Keep,,
+H006,235217,235147,Adjust,F2,condition F vs subject A
+H006,235217,230144,Keep,,
+H006,235217,228907,Keep,,
+H006,235217,230179,Keep,,
+H006,235217,232339,Reject,R8,zero bathrooms recorded for a dwelling
+H006,235217,233981,Keep,,
+H006,235217,230142,Keep,,
+H006,235217,233959,Keep,,
+H006,235217,228915,Keep,,
+H006,235217,235207,Keep,,
+H006,235217,233862,Keep,,
+H006,235217,233851,Keep,,
+H006,235217,230048,Keep,,
+H006,235217,232457,Keep,,
+H006,235217,230056,Adjust,F2,condition F vs subject A
+H006,235217,233946,Keep,,
+H006,235217,233964,Keep,,
+H007,235430,235426,Adjust,F2,condition F vs subject A
+H007,235430,230163,Keep,,
+H007,235430,230205,Adjust,F2,condition F vs subject A
+H007,235430,231437,Keep,,
+H007,235430,232456,Keep,,
+H007,235430,232465,Keep,,
+H007,235430,235198,Keep,,
+H007,235430,235131,Keep,,
+H007,235430,234091,Keep,,
+H007,235430,232551,Keep,,
+H007,235430,232470,Keep,,
+H007,235430,232514,Keep,,
+H007,235430,231456,Keep,,
+H007,235430,230192,Keep,,
+H007,235430,232459,Keep,,
+H007,235430,232453,Keep,,
+H007,235430,232519,Keep,,
+H007,235430,232367,Keep,,
+H007,235430,233894,Adjust,F2,condition F vs subject A
+H007,235430,235269,Reject,R6,440 sf ADU (type 120) with floor area
+H007,235430,231428,Keep,,
+H007,235430,235447,Keep,,
+H007,235430,232538,Keep,,
+H007,235430,235298,Keep,,
+H007,235430,235418,Keep,,
+H008,231462,235229,Adjust,F2,condition A vs subject F
+H008,231462,233917,Adjust,F2,condition A; 2nd Floor part but stories 1.0
+H008,231462,235420,Adjust,F2,condition A vs subject F
+H008,231462,230175,Adjust,F2,condition A vs subject F
+H008,231462,230062,Keep,,
+H008,231462,233857,Adjust,F2,condition A vs subject F
+H008,231462,233874,Reject,R6,896 sf garage apartment with bath and bedrooms
+H008,231462,233908,Adjust,F2,condition A vs subject F
+H008,231462,234008,Adjust,F2,condition A vs subject F
+H008,231462,232351,Keep,,
+H008,231462,235393,Adjust,F2,condition A vs subject F; has pool
+H008,231462,235233,Adjust,F2,condition A vs subject F
+H008,231462,228904,Adjust,F2,condition A vs subject F
+H008,231462,230038,Adjust,F2,condition A vs subject F
+H008,231462,235396,Adjust,F2,condition A vs subject F
+H008,231462,232533,Adjust,F2,condition A vs subject F
+H008,231462,228911,Adjust,F2,condition A vs subject F
+H008,231462,232504,Adjust,F2,condition A vs subject F
+H008,231462,232452,Adjust,F2,condition A vs subject F
+H008,231462,232495,Adjust,F2,condition A; solar array only extra building
+H008,231462,233915,Adjust,F2,condition A vs subject F
+H008,231462,235183,Adjust,F2,condition A vs subject F
+H008,231462,234057,Adjust,F2,condition A vs subject F
+H008,231462,228943,Adjust,F2,condition A; solar array only extra building
+H008,231462,232482,Reject,R6,second 594 sf dwelling with bath and bedrooms
+H009,235295,233863,Adjust,F2,condition A vs subject F
+H009,235295,234083,Adjust,F2,condition A vs subject F
+H009,235295,236495,Adjust,F2,condition A vs subject F
+H009,235295,230186,Adjust,F2,condition A vs subject F
+H009,235295,234045,Adjust,F2,condition A vs subject F
+H009,235295,233912,Adjust,F2,condition A vs subject F
+H009,235295,235378,Adjust,F2,condition A vs subject F
+H009,235295,233884,Keep,,
+H009,235295,232493,Adjust,F2,condition A vs subject F
+H009,235295,235409,Adjust,F2,condition A; Sketch Only part; solar only extra
+H009,235295,235286,Adjust,F2,condition A vs subject F
+H009,235295,230040,Adjust,F2,condition A vs subject F
+H009,235295,235417,Adjust,F2,condition A vs subject F
+H009,235295,235171,Adjust,F2,condition A vs subject F
+H009,235295,228951,Keep,,
+H009,235295,232449,Adjust,F2,condition A vs subject F; has pool
+H009,235295,234015,Adjust,F2,condition A vs subject F
+H009,235295,232393,Reject,R6,second 336 sf dwelling with HVAC; its year missing
+H009,235295,232549,Keep,,
+H009,235295,230108,Adjust,F2,condition A vs subject F
+H009,235295,235187,Adjust,F2,condition A vs subject F
+H009,235295,232526,Adjust,F2,condition A vs subject F; has pool
+H009,235295,235452,Adjust,F2,condition A vs subject F
+H009,235295,232361,Keep,,
+H009,235295,235415,Adjust,F2,condition A vs subject F

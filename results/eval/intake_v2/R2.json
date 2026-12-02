@@ -1,0 +1,298 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 330324,
+  "message": "Comp 5 doesn't look like a normal family home to me, I think it's some kind of care facility.",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "not_supported_by_records",
+      "explanation": "Comp 5 (prop_id 325922) is listed as a standard single-family dwelling (class R5) with no second units and no features that would make it a nonstandard property. The records do not show a physical difference that would justify removing it from the comparables."
+    }
+  ],
+  "original": {
+    "subject_prop_id": 330324,
+    "address": "7101  LILAC LN",
+    "hood_cd": "J3100",
+    "overrides": {},
+    "removed": [],
+    "outcome": "abstain",
+    "reason": "A3",
+    "tier": 2,
+    "comps": [
+      330329,
+      330319,
+      328884,
+      330308,
+      325922,
+      328970,
+      330336,
+      328959,
+      329004
+    ],
+    "market_value": 510108.0,
+    "median_adjusted": 489844.0,
+    "gap": 0.03972492099712218,
+    "comparison": [
+      {
+        "prop_id": 330329,
+        "market_value": 481030.0,
+        "adj_land": 133.0,
+        "adj_size": -210,
+        "adj_age": -2255,
+        "adjusted_value": 478698.0,
+        "gross_pct": 0.5,
+        "flags": [
+          "F2"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 330319,
+        "market_value": 510322.0,
+        "adj_land": -24640.0,
+        "adj_size": -1913,
+        "adj_age": -4601,
+        "adjusted_value": 479168.0,
+        "gross_pct": 6.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 328884,
+        "market_value": 486716.0,
+        "adj_land": 23419.0,
+        "adj_size": -16100,
+        "adj_age": -17815,
+        "adjusted_value": 476220.0,
+        "gross_pct": 11.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 330308,
+        "market_value": 513055.0,
+        "adj_land": -39307.0,
+        "adj_size": 18277,
+        "adj_age": -2181,
+        "adjusted_value": 489844.0,
+        "gross_pct": 11.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 325922,
+        "market_value": 491385.0,
+        "adj_land": 31194.0,
+        "adj_size": 23394,
+        "adj_age": -24025,
+        "adjusted_value": 521948.0,
+        "gross_pct": 16.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 328970,
+        "market_value": 470616.0,
+        "adj_land": 15697.0,
+        "adj_size": 22525,
+        "adj_age": -18454,
+        "adjusted_value": 490384.0,
+        "gross_pct": 12.0,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 330336,
+        "market_value": 508109.0,
+        "adj_land": 542.0,
+        "adj_size": 29325,
+        "adj_age": -5060,
+        "adjusted_value": 532916.0,
+        "gross_pct": 6.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 328959,
+        "market_value": 421001.0,
+        "adj_land": 29194.0,
+        "adj_size": 29178,
+        "adj_age": -19456,
+        "adjusted_value": 459917.0,
+        "gross_pct": 18.5,
+        "flags": [
+          "F2"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 329004,
+        "market_value": 464361.0,
+        "adj_land": 28529.0,
+        "adj_size": 37791,
+        "adj_age": -23725,
+        "adjusted_value": 506956.0,
+        "gross_pct": 19.4,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 330324,
+    "address": "7101  LILAC LN",
+    "hood_cd": "J3100",
+    "overrides": {},
+    "removed": [],
+    "outcome": "abstain",
+    "reason": "A3",
+    "tier": 2,
+    "comps": [
+      330329,
+      330319,
+      328884,
+      330308,
+      325922,
+      328970,
+      330336,
+      328959,
+      329004
+    ],
+    "market_value": 510108.0,
+    "median_adjusted": 489844.0,
+    "gap": 0.03972492099712218,
+    "comparison": [
+      {
+        "prop_id": 330329,
+        "market_value": 481030.0,
+        "adj_land": 133.0,
+        "adj_size": -210,
+        "adj_age": -2255,
+        "adjusted_value": 478698.0,
+        "gross_pct": 0.5,
+        "flags": [
+          "F2"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 330319,
+        "market_value": 510322.0,
+        "adj_land": -24640.0,
+        "adj_size": -1913,
+        "adj_age": -4601,
+        "adjusted_value": 479168.0,
+        "gross_pct": 6.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 328884,
+        "market_value": 486716.0,
+        "adj_land": 23419.0,
+        "adj_size": -16100,
+        "adj_age": -17815,
+        "adjusted_value": 476220.0,
+        "gross_pct": 11.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 330308,
+        "market_value": 513055.0,
+        "adj_land": -39307.0,
+        "adj_size": 18277,
+        "adj_age": -2181,
+        "adjusted_value": 489844.0,
+        "gross_pct": 11.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 325922,
+        "market_value": 491385.0,
+        "adj_land": 31194.0,
+        "adj_size": 23394,
+        "adj_age": -24025,
+        "adjusted_value": 521948.0,
+        "gross_pct": 16.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 328970,
+        "market_value": 470616.0,
+        "adj_land": 15697.0,
+        "adj_size": 22525,
+        "adj_age": -18454,
+        "adjusted_value": 490384.0,
+        "gross_pct": 12.0,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 330336,
+        "market_value": 508109.0,
+        "adj_land": 542.0,
+        "adj_size": 29325,
+        "adj_age": -5060,
+        "adjusted_value": 532916.0,
+        "gross_pct": 6.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 328959,
+        "market_value": 421001.0,
+        "adj_land": 29194.0,
+        "adj_size": 29178,
+        "adj_age": -19456,
+        "adjusted_value": 459917.0,
+        "gross_pct": 18.5,
+        "flags": [
+          "F2"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 329004,
+        "market_value": 464361.0,
+        "adj_land": 28529.0,
+        "adj_size": 37791,
+        "adj_age": -23725,
+        "adjusted_value": 506956.0,
+        "gross_pct": 19.4,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": false,
+  "message_to_homeowner": "I reviewed Comp 5 and the other records. The data show Comp 5 is a standard single-family dwelling with no features that would make it nonstandard, so there isn\u2019t a physical reason to remove it from the set of comparables.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "decline_request",
+      "arguments": {
+        "kind": "not_supported_by_records",
+        "explanation": "Comp 5 (prop_id 325922) is listed as a standard single-family dwelling (class R5) with no second units and no features \u2026"
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 2,
+  "tokens": 7124,
+  "seconds": 12.53
+}

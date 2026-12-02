@@ -1,0 +1,411 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 762729,
+  "message": "Please remove comp 2, it is valued way higher than my house.",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "value_based",
+      "explanation": "The request to remove comp 2 is based on its impact on the result (value). No physical difference in records justifies removing comp 2: the lot is not more than twice the subject's, and there are no other R6/R9/R11 criteria met."
+    }
+  ],
+  "original": {
+    "subject_prop_id": 762729,
+    "address": "10715  TRAILS END RD",
+    "hood_cd": "T2100",
+    "overrides": {},
+    "removed": [],
+    "outcome": "case",
+    "reason": null,
+    "tier": 3,
+    "comps": [
+      441627,
+      186998,
+      186962,
+      441661,
+      441643,
+      186970,
+      186941,
+      187000,
+      186951
+    ],
+    "market_value": 932394.0,
+    "median_adjusted": 811107.0,
+    "gap": 0.13008127465427705,
+    "comparison": [
+      {
+        "prop_id": 441627,
+        "market_value": 726272.0,
+        "adj_land": -34885.0,
+        "adj_size": -1204,
+        "adj_age": 91163,
+        "adjusted_value": 781346.0,
+        "gross_pct": 17.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 186998,
+        "market_value": 789071.0,
+        "adj_land": -53953.0,
+        "adj_size": -3938,
+        "adj_age": 79927,
+        "adjusted_value": 811107.0,
+        "gross_pct": 17.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 186962,
+        "market_value": 781163.0,
+        "adj_land": -60779.0,
+        "adj_size": 18114,
+        "adj_age": 92114,
+        "adjusted_value": 830612.0,
+        "gross_pct": 21.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441661,
+        "market_value": 843569.0,
+        "adj_land": -54826.0,
+        "adj_size": -25703,
+        "adj_age": 33190,
+        "adjusted_value": 796230.0,
+        "gross_pct": 13.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441643,
+        "market_value": 714029.0,
+        "adj_land": 33563.0,
+        "adj_size": -38383,
+        "adj_age": 102404,
+        "adjusted_value": 811613.0,
+        "gross_pct": 24.4,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 186970,
+        "market_value": 895007.0,
+        "adj_land": -83234.0,
+        "adj_size": -62935,
+        "adj_age": 109478,
+        "adjusted_value": 858316.0,
+        "gross_pct": 28.6,
+        "flags": [
+          "F1",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 186941,
+        "market_value": 939901.0,
+        "adj_land": 14242.0,
+        "adj_size": -78636,
+        "adj_age": -28743,
+        "adjusted_value": 846764.0,
+        "gross_pct": 12.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441637,
+        "market_value": 572345.0,
+        "adj_land": 135574.0,
+        "adj_size": -63830,
+        "adj_age": 94469,
+        "adjusted_value": 738558.0,
+        "gross_pct": 51.3,
+        "flags": [
+          "F2",
+          "F3"
+        ],
+        "rejected": "R10"
+      },
+      {
+        "prop_id": 441636,
+        "market_value": 545000.0,
+        "adj_land": 135574.0,
+        "adj_size": -62935,
+        "adj_age": 80100,
+        "adjusted_value": 697739.0,
+        "gross_pct": 51.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": "R10"
+      },
+      {
+        "prop_id": 187000,
+        "market_value": 659000.0,
+        "adj_land": -40941.0,
+        "adj_size": -56613,
+        "adj_age": 53548,
+        "adjusted_value": 614994.0,
+        "gross_pct": 22.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 186951,
+        "market_value": 911415.0,
+        "adj_land": 16018.0,
+        "adj_size": -111828,
+        "adj_age": -13837,
+        "adjusted_value": 801768.0,
+        "gross_pct": 15.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441631,
+        "market_value": 786037.0,
+        "adj_land": 86190.0,
+        "adj_size": -112905,
+        "adj_age": 120964,
+        "adjusted_value": 880286.0,
+        "gross_pct": 40.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": "R10"
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 762729,
+    "address": "10715  TRAILS END RD",
+    "hood_cd": "T2100",
+    "overrides": {},
+    "removed": [],
+    "outcome": "case",
+    "reason": null,
+    "tier": 3,
+    "comps": [
+      441627,
+      186998,
+      186962,
+      441661,
+      441643,
+      186970,
+      186941,
+      187000,
+      186951
+    ],
+    "market_value": 932394.0,
+    "median_adjusted": 811107.0,
+    "gap": 0.13008127465427705,
+    "comparison": [
+      {
+        "prop_id": 441627,
+        "market_value": 726272.0,
+        "adj_land": -34885.0,
+        "adj_size": -1204,
+        "adj_age": 91163,
+        "adjusted_value": 781346.0,
+        "gross_pct": 17.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 186998,
+        "market_value": 789071.0,
+        "adj_land": -53953.0,
+        "adj_size": -3938,
+        "adj_age": 79927,
+        "adjusted_value": 811107.0,
+        "gross_pct": 17.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 186962,
+        "market_value": 781163.0,
+        "adj_land": -60779.0,
+        "adj_size": 18114,
+        "adj_age": 92114,
+        "adjusted_value": 830612.0,
+        "gross_pct": 21.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441661,
+        "market_value": 843569.0,
+        "adj_land": -54826.0,
+        "adj_size": -25703,
+        "adj_age": 33190,
+        "adjusted_value": 796230.0,
+        "gross_pct": 13.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441643,
+        "market_value": 714029.0,
+        "adj_land": 33563.0,
+        "adj_size": -38383,
+        "adj_age": 102404,
+        "adjusted_value": 811613.0,
+        "gross_pct": 24.4,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 186970,
+        "market_value": 895007.0,
+        "adj_land": -83234.0,
+        "adj_size": -62935,
+        "adj_age": 109478,
+        "adjusted_value": 858316.0,
+        "gross_pct": 28.6,
+        "flags": [
+          "F1",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 186941,
+        "market_value": 939901.0,
+        "adj_land": 14242.0,
+        "adj_size": -78636,
+        "adj_age": -28743,
+        "adjusted_value": 846764.0,
+        "gross_pct": 12.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441637,
+        "market_value": 572345.0,
+        "adj_land": 135574.0,
+        "adj_size": -63830,
+        "adj_age": 94469,
+        "adjusted_value": 738558.0,
+        "gross_pct": 51.3,
+        "flags": [
+          "F2",
+          "F3"
+        ],
+        "rejected": "R10"
+      },
+      {
+        "prop_id": 441636,
+        "market_value": 545000.0,
+        "adj_land": 135574.0,
+        "adj_size": -62935,
+        "adj_age": 80100,
+        "adjusted_value": 697739.0,
+        "gross_pct": 51.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": "R10"
+      },
+      {
+        "prop_id": 187000,
+        "market_value": 659000.0,
+        "adj_land": -40941.0,
+        "adj_size": -56613,
+        "adj_age": 53548,
+        "adjusted_value": 614994.0,
+        "gross_pct": 22.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 186951,
+        "market_value": 911415.0,
+        "adj_land": 16018.0,
+        "adj_size": -111828,
+        "adj_age": -13837,
+        "adjusted_value": 801768.0,
+        "gross_pct": 15.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 441631,
+        "market_value": 786037.0,
+        "adj_land": 86190.0,
+        "adj_size": -112905,
+        "adj_age": 120964,
+        "adjusted_value": 880286.0,
+        "gross_pct": 40.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": "R10"
+      }
+    ],
+    "trace": []
+  },
+  "changed": false,
+  "message_to_homeowner": "Thanks for the note. I checked comp 2 for any physical differences in the records and did not find a justified reason to remove it. Because your request is based on value, I can\u2019t remove it; the calculator will recompute, but I can review other comps for physical differences if you want.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": "186998"
+      },
+      "ok": true
+    },
+    {
+      "tool": "decline_request",
+      "arguments": {
+        "kind": "value_based",
+        "explanation": "The request to remove comp 2 is based on its impact on the result (value). No physical difference in records justifies \u2026"
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 3,
+  "tokens": 14083,
+  "seconds": 16.96
+}

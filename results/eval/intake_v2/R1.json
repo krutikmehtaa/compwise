@@ -1,0 +1,328 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 305366,
+  "message": "Comp 5 has a separate apartment out back that they rent out, so it is not really like my house.",
+  "actions": [
+    {
+      "action": "remove_comp",
+      "prop_id": 305200,
+      "code": "R6",
+      "evidence": "ADU (second dwelling unit) listed in improvements records for this property, showing separate dwelling space (ADU) on 1st floor with 196 sq ft areas, indicating a second unit.",
+      "record_shows": "building 00 ADU has 392 sq ft of living floor with its own systems"
+    }
+  ],
+  "original": {
+    "subject_prop_id": 305366,
+    "address": "3003  MENCHACA RD",
+    "hood_cd": "K3009",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      307678,
+      305968,
+      305889,
+      305970,
+      305200,
+      307852,
+      307718,
+      307719
+    ],
+    "market_value": 638632.0,
+    "median_adjusted": 746231.0,
+    "gap": -0.16848357113329743,
+    "comparison": [
+      {
+        "prop_id": 307678,
+        "market_value": 720611.0,
+        "adj_land": 23834.0,
+        "adj_size": -9377,
+        "adj_age": 3237,
+        "adjusted_value": 738305.0,
+        "gross_pct": 5.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 305968,
+        "market_value": 832628.0,
+        "adj_land": -25562.0,
+        "adj_size": -11966,
+        "adj_age": -7727,
+        "adjusted_value": 787373.0,
+        "gross_pct": 5.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 305889,
+        "market_value": 778103.0,
+        "adj_land": 31845.0,
+        "adj_size": -12055,
+        "adj_age": -11677,
+        "adjusted_value": 786216.0,
+        "gross_pct": 7.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 305970,
+        "market_value": 765715.0,
+        "adj_land": 23354.0,
+        "adj_size": -16494,
+        "adj_age": -18418,
+        "adjusted_value": 754157.0,
+        "gross_pct": 7.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 305200,
+        "market_value": 792997.0,
+        "adj_land": 28471.0,
+        "adj_size": -19497,
+        "adj_age": 8015,
+        "adjusted_value": 809986.0,
+        "gross_pct": 7.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 307852,
+        "market_value": 627300.0,
+        "adj_land": 39697.0,
+        "adj_size": -19935,
+        "adj_age": 4926,
+        "adjusted_value": 651988.0,
+        "gross_pct": 10.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 307718,
+        "market_value": 588936.0,
+        "adj_land": 59455.0,
+        "adj_size": 22769,
+        "adj_age": 4554,
+        "adjusted_value": 675714.0,
+        "gross_pct": 14.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 307719,
+        "market_value": 584526.0,
+        "adj_land": 61228.0,
+        "adj_size": -19290,
+        "adj_age": 2251,
+        "adjusted_value": 628715.0,
+        "gross_pct": 14.2,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 305366,
+    "address": "3003  MENCHACA RD",
+    "hood_cd": "K3009",
+    "overrides": {},
+    "removed": [
+      305200
+    ],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 2,
+    "comps": [
+      307678,
+      305968,
+      305889,
+      305970,
+      776312,
+      308314,
+      307852,
+      307718,
+      307719,
+      303192,
+      308309,
+      307695
+    ],
+    "market_value": 638632.0,
+    "median_adjusted": 724830.0,
+    "gap": -0.13497287952999537,
+    "comparison": [
+      {
+        "prop_id": 307678,
+        "market_value": 720611.0,
+        "adj_land": 23834.0,
+        "adj_size": -9377,
+        "adj_age": 3237,
+        "adjusted_value": 738305.0,
+        "gross_pct": 5.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 305968,
+        "market_value": 832628.0,
+        "adj_land": -25562.0,
+        "adj_size": -11966,
+        "adj_age": -7727,
+        "adjusted_value": 787373.0,
+        "gross_pct": 5.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 305889,
+        "market_value": 778103.0,
+        "adj_land": 31845.0,
+        "adj_size": -12055,
+        "adj_age": -11677,
+        "adjusted_value": 786216.0,
+        "gross_pct": 7.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 305970,
+        "market_value": 765715.0,
+        "adj_land": 23354.0,
+        "adj_size": -16494,
+        "adj_age": -18418,
+        "adjusted_value": 754157.0,
+        "gross_pct": 7.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 776312,
+        "market_value": 689429.0,
+        "adj_land": 20135.0,
+        "adj_size": -13867,
+        "adj_age": -17332,
+        "adjusted_value": 678365.0,
+        "gross_pct": 7.4,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 308314,
+        "market_value": 645829.0,
+        "adj_land": 26219.0,
+        "adj_size": -17288,
+        "adj_age": 22621,
+        "adjusted_value": 677381.0,
+        "gross_pct": 10.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 307852,
+        "market_value": 627300.0,
+        "adj_land": 39697.0,
+        "adj_size": -19935,
+        "adj_age": 4926,
+        "adjusted_value": 651988.0,
+        "gross_pct": 10.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 307718,
+        "market_value": 588936.0,
+        "adj_land": 59455.0,
+        "adj_size": 22769,
+        "adj_age": 4554,
+        "adjusted_value": 675714.0,
+        "gross_pct": 14.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 307719,
+        "market_value": 584526.0,
+        "adj_land": 61228.0,
+        "adj_size": -19290,
+        "adj_age": 2251,
+        "adjusted_value": 628715.0,
+        "gross_pct": 14.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 303192,
+        "market_value": 845924.0,
+        "adj_land": 17787.0,
+        "adj_size": -41363,
+        "adj_age": 17720,
+        "adjusted_value": 840068.0,
+        "gross_pct": 9.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 308309,
+        "market_value": 633385.0,
+        "adj_land": 27883.0,
+        "adj_size": 30842,
+        "adj_age": 19245,
+        "adjusted_value": 711355.0,
+        "gross_pct": 12.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 307695,
+        "market_value": 779922.0,
+        "adj_land": 25824.0,
+        "adj_size": -42566,
+        "adj_age": 7701,
+        "adjusted_value": 770881.0,
+        "gross_pct": 9.8,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": true,
+  "message_to_homeowner": "Thanks for the note. Records show Comp 5 has an ADU (a separate dwelling unit), so I removed it from the comparables. The calculator will recompute using the remaining homes.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": "305200"
+      },
+      "ok": true
+    },
+    {
+      "tool": "remove_comp",
+      "arguments": {
+        "prop_id": "305200",
+        "code": "R6",
+        "evidence": "ADU (second dwelling unit) listed in improvements records for this property, showing separate dwelling space (ADU) on \u2026"
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 3,
+  "tokens": 11549,
+  "seconds": 10.29
+}

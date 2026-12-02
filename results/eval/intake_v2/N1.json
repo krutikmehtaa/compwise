@@ -1,0 +1,406 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 235211,
+  "message": "Honestly the house is in poor shape. Part of the roof caved in last spring and the plumbing is shot.",
+  "actions": [
+    {
+      "action": "correct_fact",
+      "field": "condition_cd",
+      "value": "P",
+      "source": "homeowner message: roof collapse and plumbing failure"
+    }
+  ],
+  "original": {
+    "subject_prop_id": 235211,
+    "address": "7409  MARCELL ST",
+    "hood_cd": "Y7000",
+    "overrides": {},
+    "removed": [],
+    "outcome": "abstain",
+    "reason": "A3",
+    "tier": 1,
+    "comps": [
+      235290,
+      235376,
+      235356,
+      230173,
+      234044,
+      235289,
+      234043,
+      232276,
+      235350,
+      233850,
+      235348,
+      230185
+    ],
+    "market_value": 383359.0,
+    "median_adjusted": 370931.0,
+    "gap": 0.032418698921898276,
+    "comparison": [
+      {
+        "prop_id": 235290,
+        "market_value": 338056.0,
+        "adj_land": -6222.0,
+        "adj_size": 0,
+        "adj_age": -2124,
+        "adjusted_value": 329710.0,
+        "gross_pct": 2.5,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 235376,
+        "market_value": 340801.0,
+        "adj_land": 28846.0,
+        "adj_size": 0,
+        "adj_age": -4345,
+        "adjusted_value": 365302.0,
+        "gross_pct": 9.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 235356,
+        "market_value": 360982.0,
+        "adj_land": 20143.0,
+        "adj_size": 213,
+        "adj_age": -3603,
+        "adjusted_value": 377735.0,
+        "gross_pct": 6.6,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 230173,
+        "market_value": 311643.0,
+        "adj_land": 46442.0,
+        "adj_size": 693,
+        "adj_age": 0,
+        "adjusted_value": 358778.0,
+        "gross_pct": 15.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 234044,
+        "market_value": 329250.0,
+        "adj_land": 43076.0,
+        "adj_size": 795,
+        "adj_age": -3339,
+        "adjusted_value": 369782.0,
+        "gross_pct": 14.3,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 235289,
+        "market_value": 391409.0,
+        "adj_land": -6829.0,
+        "adj_size": -978,
+        "adj_age": -4942,
+        "adjusted_value": 378660.0,
+        "gross_pct": 3.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 234043,
+        "market_value": 332200.0,
+        "adj_land": 42584.0,
+        "adj_size": 1017,
+        "adj_age": -3413,
+        "adjusted_value": 372388.0,
+        "gross_pct": 14.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 232276,
+        "market_value": 373599.0,
+        "adj_land": 634.0,
+        "adj_size": -1192,
+        "adj_age": -2264,
+        "adjusted_value": 370777.0,
+        "gross_pct": 1.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 235350,
+        "market_value": 367056.0,
+        "adj_land": 16364.0,
+        "adj_size": -1288,
+        "adj_age": -3672,
+        "adjusted_value": 378460.0,
+        "gross_pct": 5.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 233850,
+        "market_value": 399938.0,
+        "adj_land": 6745.0,
+        "adj_size": -1660,
+        "adj_age": -5826,
+        "adjusted_value": 399197.0,
+        "gross_pct": 3.6,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 235348,
+        "market_value": 314382.0,
+        "adj_land": 12453.0,
+        "adj_size": -807,
+        "adj_age": -1974,
+        "adjusted_value": 324054.0,
+        "gross_pct": 4.8,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 230185,
+        "market_value": 324614.0,
+        "adj_land": 44910.0,
+        "adj_size": 1561,
+        "adj_age": 0,
+        "adjusted_value": 371085.0,
+        "gross_pct": 14.3,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 235211,
+    "address": "7409  MARCELL ST",
+    "hood_cd": "Y7000",
+    "overrides": {
+      "condition_cd": "P"
+    },
+    "removed": [],
+    "outcome": "abstain",
+    "reason": "A5",
+    "tier": 2,
+    "comps": [
+      233902,
+      232673,
+      234034,
+      231466,
+      230067,
+      232466,
+      235263,
+      233903,
+      231435,
+      230032,
+      232524,
+      236498
+    ],
+    "market_value": 383359.0,
+    "median_adjusted": 328494.5,
+    "gap": 0.1431152001126881,
+    "comparison": [
+      {
+        "prop_id": 233902,
+        "market_value": 347420.0,
+        "adj_land": 20540.0,
+        "adj_size": 0,
+        "adj_age": -4277,
+        "adjusted_value": 363683.0,
+        "gross_pct": 7.1,
+        "flags": [
+          "F2"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 232673,
+        "market_value": 333587.0,
+        "adj_land": 23971.0,
+        "adj_size": 257,
+        "adj_age": -965,
+        "adjusted_value": 356850.0,
+        "gross_pct": 7.6,
+        "flags": [
+          "F2",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 234034,
+        "market_value": 340946.0,
+        "adj_land": 19576.0,
+        "adj_size": -352,
+        "adj_age": 0,
+        "adjusted_value": 360170.0,
+        "gross_pct": 5.8,
+        "flags": [
+          "F2",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 231466,
+        "market_value": 315653.0,
+        "adj_land": 45481.0,
+        "adj_size": 356,
+        "adj_age": -8008,
+        "adjusted_value": 353482.0,
+        "gross_pct": 17.1,
+        "flags": [
+          "F2",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 230067,
+        "market_value": 260976.0,
+        "adj_land": 53427.0,
+        "adj_size": 381,
+        "adj_age": 534,
+        "adjusted_value": 315318.0,
+        "gross_pct": 20.8,
+        "flags": [
+          "F2"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 232466,
+        "market_value": 274177.0,
+        "adj_land": 40341.0,
+        "adj_size": 575,
+        "adj_age": -3744,
+        "adjusted_value": 311349.0,
+        "gross_pct": 16.3,
+        "flags": [
+          "F2",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 235263,
+        "market_value": 278486.0,
+        "adj_land": 42202.0,
+        "adj_size": 858,
+        "adj_age": -1790,
+        "adjusted_value": 319756.0,
+        "gross_pct": 16.1,
+        "flags": [
+          "F2",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 233903,
+        "market_value": 306039.0,
+        "adj_land": 17917.0,
+        "adj_size": -880,
+        "adj_age": -2517,
+        "adjusted_value": 320559.0,
+        "gross_pct": 7.0,
+        "flags": [
+          "F2"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 231435,
+        "market_value": 271620.0,
+        "adj_land": 41822.0,
+        "adj_size": -733,
+        "adj_age": -4717,
+        "adjusted_value": 307992.0,
+        "gross_pct": 17.4,
+        "flags": [
+          "F2",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 230032,
+        "market_value": 331343.0,
+        "adj_land": 29603.0,
+        "adj_size": 1804,
+        "adj_age": 999,
+        "adjusted_value": 363749.0,
+        "gross_pct": 9.8,
+        "flags": [
+          "F2"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 232524,
+        "market_value": 300004.0,
+        "adj_land": 43959.0,
+        "adj_size": -1728,
+        "adj_age": -5805,
+        "adjusted_value": 336430.0,
+        "gross_pct": 17.2,
+        "flags": [
+          "F2",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 236498,
+        "market_value": 287031.0,
+        "adj_land": 36369.0,
+        "adj_size": -1458,
+        "adj_age": -4990,
+        "adjusted_value": 316952.0,
+        "gross_pct": 14.9,
+        "flags": [
+          "F2",
+          "F3"
+        ],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": true,
+  "message_to_homeowner": "Thanks for the update. I have changed the subject's condition to Poor based on your description of the roof and plumbing issues. The CompWise check will be re-evaluated with this update.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "correct_fact",
+      "arguments": {
+        "field": "condition_cd",
+        "value": "P",
+        "source": "homeowner message: roof collapse and plumbing failure"
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 2,
+  "tokens": 7533,
+  "seconds": 7.82
+}

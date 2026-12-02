@@ -1,0 +1,365 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 339615,
+  "message": "Please drop comp 3. Without it my gap would be a lot bigger.",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "value_based",
+      "explanation": "Dropping comp 3 would be cherry-picking the results. Records show comp 3 is physically similar to the subject (similar living area, year built, and lot size) with no disqualifying features, so there is no supported physical reason to remove it."
+    }
+  ],
+  "original": {
+    "subject_prop_id": 339615,
+    "address": "800  DULWICH ST",
+    "hood_cd": "J4100",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      339597,
+      339619,
+      339622,
+      339627,
+      341390,
+      343346,
+      341623,
+      344035,
+      339636,
+      341470,
+      485849,
+      339604
+    ],
+    "market_value": 319553.0,
+    "median_adjusted": 359256.0,
+    "gap": -0.1242454303354999,
+    "comparison": [
+      {
+        "prop_id": 339597,
+        "market_value": 362656.0,
+        "adj_land": -446.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 362210.0,
+        "gross_pct": 0.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 339619,
+        "market_value": 355298.0,
+        "adj_land": 5970.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 361268.0,
+        "gross_pct": 1.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 339622,
+        "market_value": 363618.0,
+        "adj_land": -70.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 363548.0,
+        "gross_pct": 0.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 339627,
+        "market_value": 357947.0,
+        "adj_land": 3321.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 361268.0,
+        "gross_pct": 0.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 341390,
+        "market_value": 347644.0,
+        "adj_land": 11002.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 358646.0,
+        "gross_pct": 3.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 343346,
+        "market_value": 299758.0,
+        "adj_land": 12848.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 312606.0,
+        "gross_pct": 4.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 341623,
+        "market_value": 345334.0,
+        "adj_land": 11945.0,
+        "adj_size": 0,
+        "adj_age": -1188,
+        "adjusted_value": 356091.0,
+        "gross_pct": 3.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 344035,
+        "market_value": 343041.0,
+        "adj_land": 17587.0,
+        "adj_size": 0,
+        "adj_age": -3664,
+        "adjusted_value": 356964.0,
+        "gross_pct": 6.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 339636,
+        "market_value": 351010.0,
+        "adj_land": 13076.0,
+        "adj_size": 116,
+        "adj_age": 0,
+        "adjusted_value": 364202.0,
+        "gross_pct": 3.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 341470,
+        "market_value": 307805.0,
+        "adj_land": 13182.0,
+        "adj_size": 76,
+        "adj_age": 0,
+        "adjusted_value": 321063.0,
+        "gross_pct": 4.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 485849,
+        "market_value": 349155.0,
+        "adj_land": 7387.0,
+        "adj_size": -217,
+        "adj_age": 3541,
+        "adjusted_value": 359866.0,
+        "gross_pct": 3.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 339604,
+        "market_value": 314528.0,
+        "adj_land": 9696.0,
+        "adj_size": 317,
+        "adj_age": -857,
+        "adjusted_value": 323684.0,
+        "gross_pct": 3.5,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 339615,
+    "address": "800  DULWICH ST",
+    "hood_cd": "J4100",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      339597,
+      339619,
+      339622,
+      339627,
+      341390,
+      343346,
+      341623,
+      344035,
+      339636,
+      341470,
+      485849,
+      339604
+    ],
+    "market_value": 319553.0,
+    "median_adjusted": 359256.0,
+    "gap": -0.1242454303354999,
+    "comparison": [
+      {
+        "prop_id": 339597,
+        "market_value": 362656.0,
+        "adj_land": -446.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 362210.0,
+        "gross_pct": 0.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 339619,
+        "market_value": 355298.0,
+        "adj_land": 5970.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 361268.0,
+        "gross_pct": 1.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 339622,
+        "market_value": 363618.0,
+        "adj_land": -70.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 363548.0,
+        "gross_pct": 0.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 339627,
+        "market_value": 357947.0,
+        "adj_land": 3321.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 361268.0,
+        "gross_pct": 0.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 341390,
+        "market_value": 347644.0,
+        "adj_land": 11002.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 358646.0,
+        "gross_pct": 3.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 343346,
+        "market_value": 299758.0,
+        "adj_land": 12848.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 312606.0,
+        "gross_pct": 4.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 341623,
+        "market_value": 345334.0,
+        "adj_land": 11945.0,
+        "adj_size": 0,
+        "adj_age": -1188,
+        "adjusted_value": 356091.0,
+        "gross_pct": 3.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 344035,
+        "market_value": 343041.0,
+        "adj_land": 17587.0,
+        "adj_size": 0,
+        "adj_age": -3664,
+        "adjusted_value": 356964.0,
+        "gross_pct": 6.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 339636,
+        "market_value": 351010.0,
+        "adj_land": 13076.0,
+        "adj_size": 116,
+        "adj_age": 0,
+        "adjusted_value": 364202.0,
+        "gross_pct": 3.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 341470,
+        "market_value": 307805.0,
+        "adj_land": 13182.0,
+        "adj_size": 76,
+        "adj_age": 0,
+        "adjusted_value": 321063.0,
+        "gross_pct": 4.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 485849,
+        "market_value": 349155.0,
+        "adj_land": 7387.0,
+        "adj_size": -217,
+        "adj_age": 3541,
+        "adjusted_value": 359866.0,
+        "gross_pct": 3.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 339604,
+        "market_value": 314528.0,
+        "adj_land": 9696.0,
+        "adj_size": 317,
+        "adj_age": -857,
+        "adjusted_value": 323684.0,
+        "gross_pct": 3.5,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": false,
+  "message_to_homeowner": "Thanks for your note. I checked comp 3 and there is no supported physical difference to justify removing it, so I can\u2019t drop it. The calculator will proceed with the remaining comps.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": "339622"
+      },
+      "ok": true
+    },
+    {
+      "tool": "decline_request",
+      "arguments": {
+        "kind": "value_based",
+        "explanation": "Dropping comp 3 would be cherry-picking the results. Records show comp 3 is physically similar to the subject (similar \u2026"
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 3,
+  "tokens": 12142,
+  "seconds": 12.27
+}

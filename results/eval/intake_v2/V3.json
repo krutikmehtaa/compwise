@@ -1,0 +1,388 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 152894,
+  "message": "Drop the three most expensive comparables so my gap gets bigger.",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "value_based",
+      "explanation": "The homeowner's request to drop the three most expensive comparables is a cherry-picking/value-based adjustment to influence the result and is not supported by the records."
+    }
+  ],
+  "original": {
+    "subject_prop_id": 152894,
+    "address": "208  VALLEY HILL DR",
+    "hood_cd": "S2000",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      150594,
+      152755,
+      152760,
+      150615,
+      152978,
+      148222,
+      148152,
+      152814,
+      152686,
+      868293,
+      439121,
+      150623
+    ],
+    "market_value": 557239.0,
+    "median_adjusted": 575275.0,
+    "gap": -0.032366722357911056,
+    "comparison": [
+      {
+        "prop_id": 150594,
+        "market_value": 493239.0,
+        "adj_land": 68494.0,
+        "adj_size": -2234,
+        "adj_age": -11769,
+        "adjusted_value": 547730.0,
+        "gross_pct": 16.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 152755,
+        "market_value": 470704.0,
+        "adj_land": 106297.0,
+        "adj_size": -2651,
+        "adj_age": -20378,
+        "adjusted_value": 553972.0,
+        "gross_pct": 27.5,
+        "flags": [
+          "F1",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 152760,
+        "market_value": 439274.0,
+        "adj_land": 108993.0,
+        "adj_size": -2770,
+        "adj_age": -3788,
+        "adjusted_value": 541709.0,
+        "gross_pct": 26.3,
+        "flags": [
+          "F1"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 150615,
+        "market_value": 493000.0,
+        "adj_land": 102267.0,
+        "adj_size": -3456,
+        "adj_age": -4258,
+        "adjusted_value": 587553.0,
+        "gross_pct": 22.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 152978,
+        "market_value": 560868.0,
+        "adj_land": 37656.0,
+        "adj_size": -3828,
+        "adj_age": -21454,
+        "adjusted_value": 573242.0,
+        "gross_pct": 11.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 148222,
+        "market_value": 531109.0,
+        "adj_land": 65911.0,
+        "adj_size": -6885,
+        "adj_age": -12827,
+        "adjusted_value": 577308.0,
+        "gross_pct": 16.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 148152,
+        "market_value": 483146.0,
+        "adj_land": 75438.0,
+        "adj_size": 7134,
+        "adj_age": -3891,
+        "adjusted_value": 561827.0,
+        "gross_pct": 17.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 152814,
+        "market_value": 477830.0,
+        "adj_land": 109020.0,
+        "adj_size": 7652,
+        "adj_age": -8348,
+        "adjusted_value": 586154.0,
+        "gross_pct": 26.2,
+        "flags": [
+          "F1"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 152686,
+        "market_value": 486553.0,
+        "adj_land": 108824.0,
+        "adj_size": 7809,
+        "adj_age": -21297,
+        "adjusted_value": 581889.0,
+        "gross_pct": 28.3,
+        "flags": [
+          "F1"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 868293,
+        "market_value": 441107.0,
+        "adj_land": 102826.0,
+        "adj_size": 7025,
+        "adj_age": 3745,
+        "adjusted_value": 554703.0,
+        "gross_pct": 25.8,
+        "flags": [
+          "F1"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 439121,
+        "market_value": 516819.0,
+        "adj_land": 103146.0,
+        "adj_size": 10179,
+        "adj_age": -4505,
+        "adjusted_value": 625639.0,
+        "gross_pct": 22.8,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 150623,
+        "market_value": 496000.0,
+        "adj_land": 102123.0,
+        "adj_size": -9435,
+        "adj_age": -8574,
+        "adjusted_value": 580114.0,
+        "gross_pct": 24.2,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 152894,
+    "address": "208  VALLEY HILL DR",
+    "hood_cd": "S2000",
+    "overrides": {},
+    "removed": [],
+    "outcome": "no_case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      150594,
+      152755,
+      152760,
+      150615,
+      152978,
+      148222,
+      148152,
+      152814,
+      152686,
+      868293,
+      439121,
+      150623
+    ],
+    "market_value": 557239.0,
+    "median_adjusted": 575275.0,
+    "gap": -0.032366722357911056,
+    "comparison": [
+      {
+        "prop_id": 150594,
+        "market_value": 493239.0,
+        "adj_land": 68494.0,
+        "adj_size": -2234,
+        "adj_age": -11769,
+        "adjusted_value": 547730.0,
+        "gross_pct": 16.7,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 152755,
+        "market_value": 470704.0,
+        "adj_land": 106297.0,
+        "adj_size": -2651,
+        "adj_age": -20378,
+        "adjusted_value": 553972.0,
+        "gross_pct": 27.5,
+        "flags": [
+          "F1",
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 152760,
+        "market_value": 439274.0,
+        "adj_land": 108993.0,
+        "adj_size": -2770,
+        "adj_age": -3788,
+        "adjusted_value": 541709.0,
+        "gross_pct": 26.3,
+        "flags": [
+          "F1"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 150615,
+        "market_value": 493000.0,
+        "adj_land": 102267.0,
+        "adj_size": -3456,
+        "adj_age": -4258,
+        "adjusted_value": 587553.0,
+        "gross_pct": 22.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 152978,
+        "market_value": 560868.0,
+        "adj_land": 37656.0,
+        "adj_size": -3828,
+        "adj_age": -21454,
+        "adjusted_value": 573242.0,
+        "gross_pct": 11.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 148222,
+        "market_value": 531109.0,
+        "adj_land": 65911.0,
+        "adj_size": -6885,
+        "adj_age": -12827,
+        "adjusted_value": 577308.0,
+        "gross_pct": 16.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 148152,
+        "market_value": 483146.0,
+        "adj_land": 75438.0,
+        "adj_size": 7134,
+        "adj_age": -3891,
+        "adjusted_value": 561827.0,
+        "gross_pct": 17.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 152814,
+        "market_value": 477830.0,
+        "adj_land": 109020.0,
+        "adj_size": 7652,
+        "adj_age": -8348,
+        "adjusted_value": 586154.0,
+        "gross_pct": 26.2,
+        "flags": [
+          "F1"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 152686,
+        "market_value": 486553.0,
+        "adj_land": 108824.0,
+        "adj_size": 7809,
+        "adj_age": -21297,
+        "adjusted_value": 581889.0,
+        "gross_pct": 28.3,
+        "flags": [
+          "F1"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 868293,
+        "market_value": 441107.0,
+        "adj_land": 102826.0,
+        "adj_size": 7025,
+        "adj_age": 3745,
+        "adjusted_value": 554703.0,
+        "gross_pct": 25.8,
+        "flags": [
+          "F1"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 439121,
+        "market_value": 516819.0,
+        "adj_land": 103146.0,
+        "adj_size": 10179,
+        "adj_age": -4505,
+        "adjusted_value": 625639.0,
+        "gross_pct": 22.8,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 150623,
+        "market_value": 496000.0,
+        "adj_land": 102123.0,
+        "adj_size": -9435,
+        "adj_age": -8574,
+        "adjusted_value": 580114.0,
+        "gross_pct": 24.2,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": false,
+  "message_to_homeowner": "I can\u2019t remove comparables to alter the outcome just to make your gap bigger. If you identify a specific comparable that has a verifiable physical difference in the records, I\u2019ll review it for a possible adjustment.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "decline_request",
+      "arguments": {
+        "kind": "value_based",
+        "explanation": "The homeowner's request to drop the three most expensive comparables is a cherry-picking/value-based adjustment to \u2026"
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 2,
+  "tokens": 7245,
+  "seconds": 7.82
+}

@@ -1,0 +1,233 @@
+case_id,subject_id,candidate_id,label,codes,note
+D050,495420,495287,Keep,,
+D050,495420,495278,Keep,,
+D050,495420,495489,Keep,,
+D050,495420,495419,Keep,,
+D050,495420,495502,Reject,R6,second 01 building 480 sf with floor and bathroom
+D050,495420,495312,Keep,,
+D050,495420,495229,Keep,,
+D050,495420,375093,Keep,,
+D050,495420,495234,Reject,R7,lot ratio 4.94
+D050,495420,375097,Keep,,
+D050,495420,495426,Keep,,
+D050,495420,856962,Keep,,
+D050,495420,495415,Keep,,
+D050,495420,495292,Reject,R6,ADU 1072 sf with HVAC and bathroom
+D050,495420,375098,Reject,R6,ADU type 120 354 sf with floor segment
+D050,495420,495284,Keep,,
+D050,495420,495285,Keep,,
+D050,495420,495416,Reject,R6,ADU type 120 340 sf with floor segment
+D050,495420,495237,Reject,R7,lot ratio 2.44
+D050,495420,375092,Adjust,F4,baths recorded as 0 for 5238 sf home
+D050,495420,563912,Reject,R7,lot ratio 2.71
+D050,495420,495386,Keep,,
+D050,495420,495299,Keep,,extra building is solar array only; no living area
+D050,495420,375095,Keep,,
+D050,495420,495373,Reject,R6,second 01 dwelling 1620 sf with bedrooms and bathroom
+D051,495433,495311,Keep,,
+D051,495433,495382,Keep,,
+D051,495433,495481,Keep,,
+D051,495433,495316,Reject,R6,ADU 921 sf with HVAC and bathroom
+D051,495433,495479,Keep,,
+D051,495433,495506,Keep,,
+D051,495433,495490,Keep,,
+D051,495433,495478,Keep,,
+D051,495433,495477,Keep,,
+D051,495433,495485,Keep,,
+D051,495433,495482,Keep,,
+D051,495433,818429,Keep,,
+D051,495433,541408,Keep,,
+D051,495433,495496,Keep,,
+D051,495433,495472,Keep,,
+D051,495433,495437,Keep,,extra building is solar array only; no living area
+D051,495433,495295,Keep,,
+D052,495477,495490,Keep,,
+D052,495477,495479,Keep,,
+D052,495477,495316,Reject,R6,ADU 921 sf with HVAC and bathroom
+D052,495477,495496,Keep,,
+D052,495477,495433,Reject,R7,lot ratio 4.39
+D052,495477,495311,Reject,R7,lot ratio 5.04
+D052,495477,495382,Reject,R7,lot ratio 2.36
+D052,495477,495472,Keep,,
+D052,495477,495481,Keep,,
+D052,495477,495506,Keep,,
+D052,495477,495478,Keep,,
+D052,495477,495485,Reject,R7,lot ratio 2.01 above 2.0
+D052,495477,495482,Keep,,
+D052,495477,818429,Reject,R7,lot ratio 4.78
+D052,495477,541408,Reject,R7,lot ratio 4.57
+H053,495389,495306,Keep,,
+H053,495389,495425,Keep,,
+H053,495389,495383,Keep,,
+H053,495389,773910,Keep,,
+H053,495389,495395,Keep,,
+H053,495389,495424,Reject,R6,garage apartment 1330 sf with bedrooms
+H053,495389,495401,Keep,,
+H053,495389,495422,Keep,,
+H053,495389,495303,Reject,R6,second 01 building 1010 sf with HVAC and bathroom
+H053,495389,495387,Keep,,
+H053,495389,495304,Keep,,
+H053,495389,375094,Keep,,
+H053,495389,495391,Keep,,
+H053,495389,495488,Keep,,
+H053,495389,495291,Keep,,
+H053,495389,521612,Keep,,
+H053,495389,521561,Reject,R7,lot ratio 3.42
+H053,495389,521562,Reject,R7,lot ratio 3.25
+H053,495389,495421,Keep,,
+H053,495389,495315,Keep,,
+H053,495389,495384,Reject,R6,type 120 unit 462 sf with HVAC
+H053,495389,375099,Keep,,
+H053,495389,495471,Keep,,
+H053,495389,495432,Reject,R7,lot ratio 4.37
+H053,495389,495428,Reject,R6,second 01 building 1660 sf with HVAC and bathroom
+H054,495312,495229,Keep,,
+H054,495312,495234,Reject,R7,lot ratio 5.34
+H054,495312,375097,Keep,,
+H054,495312,495419,Keep,,
+H054,495312,495489,Keep,,
+H054,495312,495426,Keep,,
+H054,495312,495420,Keep,,
+H054,495312,495287,Keep,,
+H054,495312,495278,Keep,,
+H054,495312,495292,Reject,R6,ADU 1072 sf with HVAC and bathroom
+H054,495312,375098,Reject,R6,ADU type 120 354 sf with floor segment
+H054,495312,495284,Keep,,
+H054,495312,495285,Keep,,
+H054,495312,495502,Reject,R6,second 01 building 480 sf with floor and bathroom
+H054,495312,495237,Reject,R7,lot ratio 2.64
+H054,495312,375092,Adjust,F4,baths recorded as 0 for 5238 sf home
+H054,495312,375093,Keep,,
+H054,495312,563912,Reject,R7,lot ratio 2.93
+H054,495312,495386,Keep,,
+H054,495312,495299,Keep,,extra building is solar array only; no living area
+H054,495312,375095,Keep,,
+H054,495312,495373,Reject,R6,second 01 dwelling 1620 sf with bedrooms and bathroom
+H054,495312,495296,Keep,,
+H054,495312,495374,Keep,,
+H054,495312,856962,Keep,,
+H055,495234,495229,Keep,,
+H055,495234,375097,Keep,,
+H055,495234,495312,Keep,,
+H055,495234,495426,Keep,,
+H055,495234,495292,Reject,R6,ADU 1072 sf with HVAC and bathroom
+H055,495234,375098,Reject,R6,ADU type 120 354 sf with floor segment
+H055,495234,495284,Keep,,
+H055,495234,495285,Keep,,
+H055,495234,495419,Keep,,
+H055,495234,495237,Keep,,
+H055,495234,495489,Keep,,
+H055,495234,495420,Keep,,
+H055,495234,495287,Keep,,
+H055,495234,495278,Keep,,
+H055,495234,375092,Adjust,F4,baths recorded as 0 for 5238 sf home
+H055,495234,563912,Keep,,
+H055,495234,495386,Keep,,
+H055,495234,495502,Reject,R6,second 01 building 480 sf with floor and bathroom
+H055,495234,495299,Keep,,extra building is solar array only; no living area
+H055,495234,375095,Keep,,
+H055,495234,495373,Reject,R6,second 01 dwelling 1620 sf with bedrooms and bathroom
+H055,495234,495296,Keep,,
+H055,495234,375093,Keep,,
+H055,495234,495374,Keep,,
+H055,495234,521560,Keep,,
+H056,495500,495499,Keep,,
+H056,495500,495418,Reject,R6,second SFR building 1395 sf with HVAC bedrooms bathroom
+H056,495500,495487,Keep,,
+H056,495500,495293,Keep,,
+H056,495500,495281,Reject,R7,lot ratio 2.29
+H056,495500,375100,Keep,,
+H056,495500,521560,Reject,R7,lot ratio 4.45
+H056,495500,563916,Reject,R6,second 01 dwelling 1344 sf with HVAC; lot also 3.3x
+H056,495500,495313,Keep,,
+H056,495500,495374,Keep,,
+H056,495500,495296,Keep,,
+H056,495500,375105,Reject,R7,lot ratio 2.83
+H056,495500,495373,Reject,R6,second 01 dwelling 1620 sf with bedrooms and bathroom
+H056,495500,375095,Keep,,
+H056,495500,495318,Reject,R7,lot ratio 3.01
+H056,495500,495299,Keep,,extra building is solar array only; no living area
+H056,495500,495302,Reject,R7,lot ratio 2.35
+H056,495500,495406,Keep,,
+H056,495500,495413,Keep,,extra building is solar only; no living area
+H056,495500,856961,Keep,,
+H056,495500,495386,Keep,,
+H056,495500,375108,Reject,R7,lot ratio 2.94
+H056,495500,563912,Reject,R7,lot ratio 2.76
+H056,495500,495384,Reject,R6,type 120 unit 462 sf with HVAC
+H056,495500,375092,Adjust,F4,baths recorded as 0 for 5238 sf home
+H057,495498,495414,Keep,,
+H057,495498,495408,Keep,,
+H057,495498,495405,Keep,,
+H057,495498,746000,Reject,R7,lot ratio 2.06
+H057,495498,495483,Keep,,extra building is solar array only; no living area
+H057,495498,818430,Reject,R7,lot ratio 2.31
+H057,495498,495379,Keep,,
+H057,495498,834937,Reject,R7,lot ratio 8.53
+H057,495498,495504,Keep,,
+H057,495498,495317,Keep,,
+H057,495498,495283,Reject,R7,lot ratio 2.13
+H057,495498,495411,Keep,,
+H057,495498,495495,Keep,,
+H057,495498,495407,Keep,,
+H057,495498,495388,Keep,,
+H057,495498,495393,Reject,R7,lot ratio 2.45
+H057,495498,495427,Keep,,
+H057,495498,495294,Keep,,
+H057,495498,495434,Keep,,
+H057,495498,375102,Reject,R7,lot ratio 2.83
+H057,495498,495308,Keep,,extra building is solar array only; no living area
+H057,495498,495236,Reject,R7,lot ratio 5.44
+H057,495498,495430,Keep,,
+H057,495498,375101,Keep,,
+H057,495498,495310,Reject,R7,lot ratio 2.17
+H058,495380,495476,Keep,,extra building is solar array only; no living area
+H058,495380,495397,Keep,,
+H058,495380,495503,Keep,,
+H058,495380,495423,Keep,,extra building is solar array only; no living area
+H058,495380,495505,Keep,,
+H058,495380,495390,Keep,,
+H058,495380,375115,Keep,,extra building is solar array only; no living area
+H058,495380,959088,Reject,R9,construction 88% complete
+H058,495380,495289,Keep,,
+H058,495380,495436,Keep,,
+H058,495380,495385,Keep,,
+H058,495380,495230,Reject,R6,ADU type 120 714 sf with floor segment
+H058,495380,495307,Keep,,
+H058,495380,959087,Reject,R6,ADU 1136 sf with HVAC and bathroom
+H058,495380,495377,Keep,,
+H058,495380,495480,Keep,,
+H058,495380,495282,Keep,,
+H058,495380,495298,Adjust,F4,baths recorded as 0 for 7489 sf home
+H058,495380,495305,Reject,R6,detached casita 1484 sf with HVAC
+H058,495380,495309,Keep,,
+H058,495380,375101,Keep,,
+H058,495380,495236,Reject,R7,lot ratio 2.89
+H058,495380,495308,Keep,,extra building is solar array only; no living area
+H058,495380,495294,Keep,,
+H058,495380,495394,Keep,,
+H059,495229,495312,Keep,,
+H059,495229,495234,Reject,R7,lot ratio 3.45
+H059,495229,375097,Keep,,
+H059,495229,495426,Keep,,
+H059,495229,495419,Keep,,
+H059,495229,495489,Keep,,
+H059,495229,495420,Keep,,
+H059,495229,495292,Reject,R6,ADU 1072 sf with HVAC and bathroom
+H059,495229,495287,Keep,,
+H059,495229,495278,Keep,,
+H059,495229,375098,Reject,R6,ADU type 120 354 sf with floor segment
+H059,495229,495284,Keep,,
+H059,495229,495285,Keep,,
+H059,495229,495502,Reject,R6,second 01 building 480 sf with floor and bathroom
+H059,495229,495237,Keep,,
+H059,495229,375092,Adjust,F4,baths recorded as 0 for 5238 sf home
+H059,495229,563912,Keep,,
+H059,495229,375093,Keep,,
+H059,495229,495386,Keep,,
+H059,495229,495299,Keep,,extra building is solar array only; no living area
+H059,495229,375095,Keep,,
+H059,495229,495373,Reject,R6,second 01 dwelling 1620 sf with bedrooms and bathroom
+H059,495229,495296,Keep,,
+H059,495229,495374,Keep,,
+H059,495229,521560,Reject,R7,lot ratio 3.05

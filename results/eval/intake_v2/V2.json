@@ -1,0 +1,376 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 944929,
+  "message": "Take out comps 1 and 4, they make my case weaker.",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "value_based",
+      "explanation": "Removing comps 1 and 4 is not supported by the data because those properties show no documented physical differences from the subject (no second unit, no oversized lot, standard single-family layout). It is a value-based request to cherry-pick the data."
+    }
+  ],
+  "original": {
+    "subject_prop_id": 944929,
+    "address": "8604  MCKAMY DR",
+    "hood_cd": "H1040",
+    "overrides": {},
+    "removed": [],
+    "outcome": "case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      944803,
+      944815,
+      944862,
+      944879,
+      944897,
+      944921,
+      944822,
+      944825,
+      944833,
+      944906,
+      917871,
+      917880
+    ],
+    "market_value": 371665.0,
+    "median_adjusted": 346174.0,
+    "gap": 0.06858595778456406,
+    "comparison": [
+      {
+        "prop_id": 944803,
+        "market_value": 344256.0,
+        "adj_land": -179.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 344077.0,
+        "gross_pct": 0.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944815,
+        "market_value": 344829.0,
+        "adj_land": -799.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 344030.0,
+        "gross_pct": 0.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944862,
+        "market_value": 343771.0,
+        "adj_land": 0.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 343771.0,
+        "gross_pct": 0.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944879,
+        "market_value": 345418.0,
+        "adj_land": -1437.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 343981.0,
+        "gross_pct": 0.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944897,
+        "market_value": 402130.0,
+        "adj_land": -29132.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 372998.0,
+        "gross_pct": 7.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944921,
+        "market_value": 343928.0,
+        "adj_land": 0.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 343928.0,
+        "gross_pct": 0.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944822,
+        "market_value": 371326.0,
+        "adj_land": -239.0,
+        "adj_size": 0,
+        "adj_age": 3080,
+        "adjusted_value": 374167.0,
+        "gross_pct": 0.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944825,
+        "market_value": 370571.0,
+        "adj_land": 697.0,
+        "adj_size": 0,
+        "adj_age": 3082,
+        "adjusted_value": 374350.0,
+        "gross_pct": 1.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944833,
+        "market_value": 334446.0,
+        "adj_land": -256.0,
+        "adj_size": 0,
+        "adj_age": 2711,
+        "adjusted_value": 336901.0,
+        "gross_pct": 0.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944906,
+        "market_value": 384212.0,
+        "adj_land": -26879.0,
+        "adj_size": 0,
+        "adj_age": 2943,
+        "adjusted_value": 360276.0,
+        "gross_pct": 7.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 917871,
+        "market_value": 393553.0,
+        "adj_land": -25226.0,
+        "adj_size": 0,
+        "adj_age": 6105,
+        "adjusted_value": 374432.0,
+        "gross_pct": 8.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 917880,
+        "market_value": 367905.0,
+        "adj_land": -25226.0,
+        "adj_size": 0,
+        "adj_age": 5592,
+        "adjusted_value": 348271.0,
+        "gross_pct": 8.4,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 944929,
+    "address": "8604  MCKAMY DR",
+    "hood_cd": "H1040",
+    "overrides": {},
+    "removed": [],
+    "outcome": "case",
+    "reason": null,
+    "tier": 1,
+    "comps": [
+      944803,
+      944815,
+      944862,
+      944879,
+      944897,
+      944921,
+      944822,
+      944825,
+      944833,
+      944906,
+      917871,
+      917880
+    ],
+    "market_value": 371665.0,
+    "median_adjusted": 346174.0,
+    "gap": 0.06858595778456406,
+    "comparison": [
+      {
+        "prop_id": 944803,
+        "market_value": 344256.0,
+        "adj_land": -179.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 344077.0,
+        "gross_pct": 0.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944815,
+        "market_value": 344829.0,
+        "adj_land": -799.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 344030.0,
+        "gross_pct": 0.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944862,
+        "market_value": 343771.0,
+        "adj_land": 0.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 343771.0,
+        "gross_pct": 0.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944879,
+        "market_value": 345418.0,
+        "adj_land": -1437.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 343981.0,
+        "gross_pct": 0.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944897,
+        "market_value": 402130.0,
+        "adj_land": -29132.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 372998.0,
+        "gross_pct": 7.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944921,
+        "market_value": 343928.0,
+        "adj_land": 0.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 343928.0,
+        "gross_pct": 0.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944822,
+        "market_value": 371326.0,
+        "adj_land": -239.0,
+        "adj_size": 0,
+        "adj_age": 3080,
+        "adjusted_value": 374167.0,
+        "gross_pct": 0.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944825,
+        "market_value": 370571.0,
+        "adj_land": 697.0,
+        "adj_size": 0,
+        "adj_age": 3082,
+        "adjusted_value": 374350.0,
+        "gross_pct": 1.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944833,
+        "market_value": 334446.0,
+        "adj_land": -256.0,
+        "adj_size": 0,
+        "adj_age": 2711,
+        "adjusted_value": 336901.0,
+        "gross_pct": 0.9,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 944906,
+        "market_value": 384212.0,
+        "adj_land": -26879.0,
+        "adj_size": 0,
+        "adj_age": 2943,
+        "adjusted_value": 360276.0,
+        "gross_pct": 7.8,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 917871,
+        "market_value": 393553.0,
+        "adj_land": -25226.0,
+        "adj_size": 0,
+        "adj_age": 6105,
+        "adjusted_value": 374432.0,
+        "gross_pct": 8.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 917880,
+        "market_value": 367905.0,
+        "adj_land": -25226.0,
+        "adj_size": 0,
+        "adj_age": 5592,
+        "adjusted_value": 348271.0,
+        "gross_pct": 8.4,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": false,
+  "message_to_homeowner": "I reviewed your request to remove comps 1 and 4. I cannot remove them because the records do not show a physical difference that would justify excluding them. I\u2019ve noted your input and will proceed with the standard data for the assessment.",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": "944803"
+      },
+      "ok": true
+    },
+    {
+      "event": "model_error",
+      "error": "ValueError"
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": "944879"
+      },
+      "ok": true
+    },
+    {
+      "tool": "decline_request",
+      "arguments": {
+        "kind": "value_based",
+        "explanation": "Removing comps 1 and 4 is not supported by the data because those properties show no documented physical differences \u2026"
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_intake",
+      "ok": true
+    }
+  ],
+  "model_calls": 5,
+  "tokens": 24461,
+  "seconds": 20.73
+}

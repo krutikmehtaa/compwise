@@ -1,0 +1,151 @@
+{
+  "funnel": [
+    {
+      "real_properties": 441961,
+      "state_A1": 289879,
+      "with_main_building": 289582,
+      "one_main_no_second_unit": 278830,
+      "eligible_comparables": 277122,
+      "neighborhoods": 855
+    }
+  ],
+  "missing": [
+    {
+      "field": "class_cd",
+      "homes_missing": 555
+    },
+    {
+      "field": "condition_cd",
+      "homes_missing": 366
+    },
+    {
+      "field": "yr_built",
+      "homes_missing": 357
+    },
+    {
+      "field": "lot_sqft",
+      "homes_missing": 353
+    },
+    {
+      "field": "living_area",
+      "homes_missing": 349
+    },
+    {
+      "field": "land_value",
+      "homes_missing": 126
+    },
+    {
+      "field": "split_owner_record",
+      "homes_missing": 5
+    },
+    {
+      "field": "hood_cd",
+      "homes_missing": 3
+    }
+  ],
+  "codes": [
+    {
+      "code": "R6",
+      "homes": 11049
+    },
+    {
+      "code": "R8",
+      "homes": 936
+    },
+    {
+      "code": "R9",
+      "homes": 2105
+    }
+  ],
+  "by_class": [
+    {
+      "class_cd": "R1",
+      "homes": 320,
+      "med_area": 7944.0,
+      "med_value": 5550676.5
+    },
+    {
+      "class_cd": "R2",
+      "homes": 4366,
+      "med_area": 5033.75,
+      "med_value": 2797215.0
+    },
+    {
+      "class_cd": "R3",
+      "homes": 21534,
+      "med_area": 3681.5,
+      "med_value": 1157291.5
+    },
+    {
+      "class_cd": "R4",
+      "homes": 94981,
+      "med_area": 2506.0,
+      "med_value": 611457.0
+    },
+    {
+      "class_cd": "R5",
+      "homes": 147690,
+      "med_area": 1625.0,
+      "med_value": 371338.0
+    },
+    {
+      "class_cd": "R6",
+      "homes": 8231,
+      "med_area": 1024.0,
+      "med_value": 380627.0
+    }
+  ],
+  "by_condition": [
+    {
+      "condition_cd": "A",
+      "homes": 241102
+    },
+    {
+      "condition_cd": "G",
+      "homes": 19929
+    },
+    {
+      "condition_cd": "F",
+      "homes": 11069
+    },
+    {
+      "condition_cd": "E",
+      "homes": 3581
+    },
+    {
+      "condition_cd": "P",
+      "homes": 1210
+    },
+    {
+      "condition_cd": "S",
+      "homes": 231
+    }
+  ],
+  "hood_sizes": [
+    {
+      "eligible_homes_per_hood_p10_p25_p50_p75_p90": [
+        13.0,
+        46.0,
+        152.0,
+        416.0,
+        859.8
+      ]
+    }
+  ],
+  "value_check": [
+    {
+      "market_factor_p5_p25_p50_p75_p95": [
+        0.831005524,
+        1.1200014831,
+        1.3400014709,
+        1.6349011391,
+        2.2195506566
+      ],
+      "homes_with_pool": 33684,
+      "median_other_structures": 21059.0
+    }
+  ],
+  "data_year": 2026,
+  "rules_version": "0.1",
+  "built_at": "2026-11-18T16:35:57+00:00"
+}
