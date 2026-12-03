@@ -1,7 +1,7 @@
 import unittest
 
 import compwise_runtime as cw
-from review_text import review_message
+from review_text import reconcile_review, review_message
 
 
 QUESTION = "My appraisal measured my home at 1,290 sq ft, not 1,363."
@@ -51,6 +51,15 @@ class IntakeReviewTests(unittest.TestCase):
         self.assertTrue(record["changed"])
         self.assertEqual(record["revised"]["overrides"]["living_area"], 1290)
 
+    def test_unconfirmed_followup_does_not_bypass_property_check(self):
+        followup = (f"Earlier concern: {QUESTION}\n"
+                    "Homeowner clarification: My appraisal definitely says 1,290 sq ft.")
+        model = CorrectionModel()
+        record = cw.run_intake(305366, followup, model)
+        self.assertFalse(record["changed"])
+        self.assertEqual(record["actions"][0]["action"], "ask_followup")
+        self.assertEqual(model.calls, 0)
+
     def test_missing_model_reply_does_not_say_no_change_after_recalculation(self):
         record = {"changed": True, "actions": [{"action": "correct_fact"}],
                   "message_to_homeowner": ""}
@@ -62,6 +71,27 @@ class IntakeReviewTests(unittest.TestCase):
         self.assertTrue(record["changed"])
         self.assertIn("recalculated", record["message_to_homeowner"].lower())
         self.assertNotIn("no change", record["message_to_homeowner"].lower())
+
+    def test_old_mismatched_review_is_withdrawn_on_display(self):
+        original = cw.matcher_with(305366)
+        stale = {"subject_prop_id": 305366, "message": QUESTION,
+                 "changed": True, "original": original,
+                 "revised": {**original, "median_adjusted": 718314},
+                 "actions": [{"action": "correct_fact", "field": "living_area", "value": 1290}],
+                 "message_to_homeowner": "I updated the home's living area to 1,290 sq ft."}
+        repaired = reconcile_review(stale, cw.get_home(305366))
+        self.assertFalse(repaired["changed"])
+        self.assertEqual(repaired["revised"], original)
+        self.assertEqual(repaired["actions"][0]["action"], "ask_followup")
+        self.assertIn("1,408", review_message(repaired))
+        self.assertEqual(reconcile_review(repaired, cw.get_home(305366)), repaired)
+
+    def test_matching_home_review_is_not_withdrawn(self):
+        original = cw.matcher_with(234009)
+        valid = {"subject_prop_id": 234009, "message": QUESTION,
+                 "changed": True, "original": original,
+                 "revised": {**original, "median_adjusted": 718314}}
+        self.assertIs(reconcile_review(valid, cw.get_home(234009)), valid)
 
 
 if __name__ == "__main__":

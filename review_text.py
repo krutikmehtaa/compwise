@@ -1,5 +1,31 @@
 """Plain-language summaries that agree with the recorded review actions."""
 
+import compwise_runtime as cw
+
+
+def reconcile_review(record, subject):
+    """Withdraw a prior session review that used another home's recorded area."""
+    if not record.get("changed") or record.get("followup_context") or record.get("invalidated_previous_result"):
+        return record
+    mismatch = cw.mismatched_area_reference(subject, record.get("message", ""))
+    if not mismatch:
+        return record
+    stated, actual = mismatch
+    subject_id = int(record["subject_prop_id"])
+    note = (f"An earlier review changed this comparison, but your message cited {stated:,} sq ft "
+            f"as the recorded area. TCAD lists property {subject_id} at {actual:,} sq ft. "
+            "I withdrew that change. Please confirm this is your property before I use your measurement.")
+    repaired = dict(record)
+    repaired["revised"] = record["original"]
+    repaired["changed"] = False
+    repaired["actions"] = [{"action": "ask_followup", "question": note}]
+    repaired["message_to_homeowner"] = note
+    repaired["approval"] = {"status": "pending"}
+    repaired["invalidated_previous_result"] = True
+    repaired["trace"] = list(record.get("trace", [])) + [
+        {"event": "prior_review_withdrawn", "field": "living_area", "stated": stated, "actual": actual}]
+    return repaired
+
 
 def review_message(record):
     note = str(record.get("message_to_homeowner") or "").strip()

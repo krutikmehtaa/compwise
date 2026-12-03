@@ -15,7 +15,7 @@ import streamlit.components.v1 as components
 import app_helpers as ui
 import compwise_runtime as cw
 from map_view import render_interactive_map
-from review_text import review_message
+from review_text import reconcile_review, review_message
 
 
 ROOT = Path(__file__).resolve().parent
@@ -373,6 +373,7 @@ if case is None:
     st.rerun()
 subject_id = case["subject_id"]
 home = cw.get_home(subject_id)
+case["reviews"] = [reconcile_review(entry, home) for entry in case["reviews"]]
 original = case["original"]
 st.markdown(f'<div class="case-head"><div><div class="file-no">Case file / property {subject_id}</div><h2>{escape(home["situs_address"] or "Property " + str(subject_id))}</h2></div><div class="case-stamp">TCAD · 2026</div></div>', unsafe_allow_html=True)
 st.caption(f"TCAD property ID [{subject_id}]({tcad_property_url(subject_id)}) · 2026 certified roll · Rules {cw.RULES.version}")

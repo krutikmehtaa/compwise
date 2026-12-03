@@ -1035,17 +1035,27 @@ def plausible_correction(s, field, value):
         return (v in ('R1', 'R2', 'R3', 'R4', 'R5', 'R6') and abs(int(v[1]) - int(s['class_cd'][1])) <= 1, v)
     raise ValueError(f'{field} cannot be corrected')
 
-def mismatched_area_reference(subject, message):
-    """Catch a quoted source area that belongs to a different selected home."""
-    latest = message.split('\nHomeowner clarification:', 1)[-1] if message.startswith('Earlier concern:') else message
-    if not OWN_HOME.search(latest) or not AREA_WORDS.search(latest):
+def _area_reference_in_text(subject, message):
+    if not OWN_HOME.search(message) or not AREA_WORDS.search(message):
         return None
-    match = QUOTED_OLD_AREA.search(latest) or LISTED_AREA.search(latest)
+    match = QUOTED_OLD_AREA.search(message) or LISTED_AREA.search(message)
     if not match:
         return None
     stated = int(match.group(1).replace(',', ''))
     actual = round(subject['living_area'])
     return (stated, actual) if stated != actual else None
+
+def mismatched_area_reference(subject, message):
+    """Pause when the quoted recorded area differs from the selected home's record."""
+    if message.startswith('Earlier concern:') and '\nHomeowner clarification:' in message:
+        earlier, clarification = message.split('\nHomeowner clarification:', 1)
+        mismatch = _area_reference_in_text(subject, earlier)
+        if mismatch:
+            confirmed = re.match('^\\s*(?:yes\\b|i confirm\\b|confirmed\\b)', clarification, re.I)
+            selected_id = re.search(f"\\b{int(subject['prop_id'])}\\b", clarification)
+            return None if confirmed and selected_id else mismatch
+        return _area_reference_in_text(subject, clarification)
+    return _area_reference_in_text(subject, message)
 
 def run_intake(subject_id, message, model=None, *, max_turns=10, save_path=None):
     """One homeowner reply -> checked actions -> rerun. With no model, nothing changes (that is the fixed matcher)."""
@@ -1059,7 +1069,7 @@ def run_intake(subject_id, message, model=None, *, max_turns=10, save_path=None)
     mismatch = mismatched_area_reference(s, message) if model else None
     if mismatch:
         stated, actual = mismatch
-        note = f'TCAD lists property {subject_id} as {actual:,} sq ft, but your message says the recorded area is {stated:,} sq ft. Please confirm you selected the right home before I use your measurement. I have not changed the comparison.'
+        note = f'TCAD lists property {subject_id} as {actual:,} sq ft, but your message says the recorded area is {stated:,} sq ft. Please confirm that property {subject_id} is your home before I use your measurement. I have not changed the comparison.'
         actions.append(dict(action='ask_followup', question=note))
         trace.append(dict(event='record_reference_mismatch', field='living_area', stated=stated, actual=actual))
     for turn in range(max_turns if model and (not mismatch) else 0):
