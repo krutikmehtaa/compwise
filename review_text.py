@@ -3,6 +3,15 @@
 import compwise_runtime as cw
 
 
+def should_follow_up(previous, message, subject_id, requested=False):
+    """Link a reply only when the homeowner chooses to continue the prior review."""
+    if not previous or previous.get("changed"):
+        return False
+    needs_reply = any(action.get("action") == "ask_followup"
+                      for action in previous.get("actions", []))
+    return bool(needs_reply and (requested or cw.confirms_selected_property(message, subject_id)))
+
+
 def reconcile_review(record, subject):
     """Withdraw a prior session review that used another home's recorded area."""
     if not record.get("changed") or record.get("followup_context") or record.get("invalidated_previous_result"):

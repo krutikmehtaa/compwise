@@ -1045,15 +1045,19 @@ def _area_reference_in_text(subject, message):
     actual = round(subject['living_area'])
     return (stated, actual) if stated != actual else None
 
+def confirms_selected_property(message, subject_id):
+    """Recognize an explicit yes tied to the displayed property ID."""
+    confirmed = re.match('^\\s*(?:yes\\b|i confirm\\b|confirmed\\b)', message, re.I)
+    selected_id = re.search(f'\\b{int(subject_id)}\\b', message)
+    return bool(confirmed and selected_id)
+
 def mismatched_area_reference(subject, message):
     """Pause when the quoted recorded area differs from the selected home's record."""
     if message.startswith('Earlier concern:') and '\nHomeowner clarification:' in message:
         earlier, clarification = message.split('\nHomeowner clarification:', 1)
         mismatch = _area_reference_in_text(subject, earlier)
         if mismatch:
-            confirmed = re.match('^\\s*(?:yes\\b|i confirm\\b|confirmed\\b)', clarification, re.I)
-            selected_id = re.search(f"\\b{int(subject['prop_id'])}\\b", clarification)
-            return None if confirmed and selected_id else mismatch
+            return None if confirms_selected_property(clarification, subject['prop_id']) else mismatch
         return _area_reference_in_text(subject, clarification)
     return _area_reference_in_text(subject, message)
 

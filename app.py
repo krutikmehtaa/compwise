@@ -15,7 +15,7 @@ import streamlit.components.v1 as components
 import app_helpers as ui
 import compwise_runtime as cw
 from map_view import render_interactive_map
-from review_text import reconcile_review, review_message
+from review_text import reconcile_review, review_message, should_follow_up
 
 
 ROOT = Path(__file__).resolve().parent
@@ -383,12 +383,18 @@ show_comps(original, "starting")
 st.divider()
 st.subheader("2 · Ask about this case")
 st.write("Describe a fact that seems wrong or a physical difference in one of the listed homes. The agent checks the records before changing a comparison.")
-st.caption("Each message creates a separate review of this home's starting comparison. Earlier reviews remain below so you can compare them.")
+st.caption("Each new concern starts a separate review of this home's starting comparison. You can also reply to a question from the previous review.")
 key = model_key()
 if not key:
     st.info("Live agent reviews are not enabled on this site yet. You can still compare a home and explore saved reviews. The project owner can enable new questions by adding the course key to Streamlit Cloud Secrets.")
+previous = case["reviews"][-1] if case["reviews"] else None
+can_reply = bool(previous and not previous.get("changed") and any(
+    action.get("action") == "ask_followup" for action in previous.get("actions", [])))
 with st.form(f"ask_{active_id}", clear_on_submit=True):
     message = st.text_area("Your question or correction", placeholder="For example: Comp 5 has a separate apartment out back.", height=95)
+    reply_to_previous = (st.checkbox("This answers CompWise's previous question", value=False,
+                                     help="Leave this unchecked to ask about a different issue.")
+                         if can_reply else False)
     send = st.form_submit_button("Check this concern", type="primary", disabled=not bool(key))
 
 if send:
@@ -400,9 +406,7 @@ if send:
             try:
                 client = OpenAI(api_key=key, base_url="https://api.portkey.ai/v1", timeout=60)
                 model = cw.ReviewModel(client, "@30875-fall26-openai/gpt-5-nano", cw.INTAKE_INSTRUCTIONS)
-                previous = case["reviews"][-1] if case["reviews"] else None
-                following_up = bool(previous and not previous.get("changed") and any(
-                    action.get("action") == "ask_followup" for action in previous.get("actions", [])))
+                following_up = should_follow_up(previous, message, subject_id, reply_to_previous)
                 agent_message = (f"Earlier concern: {previous['message']}\nHomeowner clarification: {message}"
                                  if following_up else message)
                 record = cw.run_intake(subject_id, agent_message, model)

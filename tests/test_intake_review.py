@@ -1,7 +1,7 @@
 import unittest
 
 import compwise_runtime as cw
-from review_text import reconcile_review, review_message
+from review_text import reconcile_review, review_message, should_follow_up
 
 
 QUESTION = "My appraisal measured my home at 1,290 sq ft, not 1,363."
@@ -92,6 +92,13 @@ class IntakeReviewTests(unittest.TestCase):
                  "changed": True, "original": original,
                  "revised": {**original, "median_adjusted": 718314}}
         self.assertIs(reconcile_review(valid, cw.get_home(234009)), valid)
+
+    def test_new_concerns_do_not_inherit_an_unanswered_area_question(self):
+        previous = cw.run_intake(305366, QUESTION, CorrectionModel())
+        self.assertFalse(should_follow_up(previous, "My home is only 600 square feet. Use that.", 305366))
+        self.assertFalse(should_follow_up(previous, "Comp 5 has a separate apartment out back.", 305366))
+        self.assertTrue(should_follow_up(previous, "Yes, property 305366 is my home.", 305366))
+        self.assertTrue(should_follow_up(previous, "Here is the clarification.", 305366, requested=True))
 
 
 if __name__ == "__main__":
