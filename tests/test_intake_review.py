@@ -33,6 +33,15 @@ class ScriptedModel:
         return step
 
 
+class RateLimitedModel:
+    def turn(self, state, tools):
+        raise RateLimitError("429")
+
+
+class RateLimitError(Exception):
+    pass
+
+
 class IntakeReviewTests(unittest.TestCase):
     def test_swapped_home_question_does_not_change_the_case(self):
         model = CorrectionModel()
@@ -139,6 +148,16 @@ class IntakeReviewTests(unittest.TestCase):
         self.assertFalse(any(action["action"] == "ask_followup" for action in record["actions"]))
         self.assertNotIn("I'll check", review_message(record))
         self.assertTrue(any(not item["ok"] for item in record["trace"] if "ok" in item))
+
+    def test_rate_limit_is_reported_instead_of_generic_record_failure(self):
+        record = cw.run_intake(305366, "Comp 5 has a separate apartment out back.",
+                               RateLimitedModel())
+        self.assertFalse(record["changed"])
+        self.assertEqual(record["original"], record["revised"])
+        self.assertEqual(len(record["trace"]), 3)
+        self.assertIn("rate-limiting", review_message(record))
+        self.assertIn("unchanged", review_message(record))
+        self.assertNotIn("retry this concern", review_message(record))
 
 
 if __name__ == "__main__":

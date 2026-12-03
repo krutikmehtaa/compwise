@@ -45,6 +45,13 @@ def review_message(record):
             return ("CompWise recorded the homeowner-claimed change and recalculated the "
                     "comparison. Review the figures and source details below.")
         return note
+    # A failed model call never checked the records. Show the real reason instead of
+    # presenting the generic fallback as a completed review.
+    if any(item.get("event") == "model_error" and item.get("error") == "RateLimitError"
+           for item in record.get("trace", [])):
+        return ("The course model service is rate-limiting this request, so I could not "
+                "check the records. Your comparison is unchanged. Please try again "
+                "later; if it keeps happening, ask the course team to check the model limit.")
     if note:
         return note
     for action in record.get("actions", []):
