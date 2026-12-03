@@ -61,9 +61,9 @@ def review_message(record):
             return ("The model project's spending limit has been reached, so I could "
                     "not check the records. Your comparison is unchanged. The project "
                     "owner needs to restore its available budget before live reviews can resume.")
-        return ("The course model service is rate-limiting this request, so I could not "
+        return ("The model service is rate-limiting this request, so I could not "
                 "check the records. Your comparison is unchanged. Please try again "
-                "later; if it keeps happening, ask the course team to check the model limit.")
+                "later; if it keeps happening, check the API project's limits.")
     if note:
         return note
     for action in record.get("actions", []):

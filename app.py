@@ -433,7 +433,7 @@ st.write("Describe a fact that seems wrong or a physical difference in one of th
 st.caption("Each new concern starts a separate review of this home's starting comparison. You can also reply to a question from the previous review.")
 key = model_key()
 if not key:
-    st.info("Live agent reviews are not enabled on this site yet. You can still compare a home and explore saved reviews. The project owner can enable new questions by adding the course key to Streamlit Cloud Secrets.")
+    st.info("Live agent reviews are not enabled on this site yet. You can still compare a home and explore saved reviews. The project owner can enable new questions by adding an OpenAI API key to Streamlit Cloud Secrets.")
 previous = case["reviews"][-1] if case["reviews"] else None
 can_reply = bool(previous and not previous.get("changed") and any(
     action.get("action") == "ask_followup" for action in previous.get("actions", [])))
@@ -451,8 +451,9 @@ if send:
         from openai import OpenAI
         with st.spinner("Checking the property records…"):
             try:
-                client = OpenAI(api_key=key, base_url="https://api.portkey.ai/v1", timeout=60)
-                model = cw.ReviewModel(client, "@30875-fall26-openai/gpt-5-nano", cw.INTAKE_INSTRUCTIONS)
+                MODEL = os.getenv("OPENAI_MODEL", "gpt-5-nano")
+                client = OpenAI(api_key=key, base_url=None, timeout=60)
+                model = cw.ReviewModel(client, MODEL, cw.INTAKE_INSTRUCTIONS)
                 following_up = should_follow_up(previous, message, subject_id, reply_to_previous)
                 agent_message = (f"Earlier concern: {previous['message']}\nHomeowner clarification: {message}"
                                  if following_up else message)

@@ -16,16 +16,17 @@ streamlit run app.py
 Starting a case and opening saved examples work without a model key. The interactive map uses the [Travis County parcel layer](https://services1.arcgis.com/HGcSYZ5bvjRswoCb/ArcGIS/rest/services/TCAD_Parcels_Dec_2025/FeatureServer/0) to locate the visible homes and [OpenStreetMap tiles](https://www.openstreetmap.org/copyright) for streets. The Leaflet 1.9.4 library is bundled in `static/leaflet` under its BSD license, so the map's controls do not depend on a JavaScript CDN. Map positions are not used in the 2026 comparison. To ask a new question, set `OPENAI_API_KEY` in your environment or in a local `.streamlit/secrets.toml` file:
 
 ```toml
-OPENAI_API_KEY = "your-course-portkey-key"
+OPENAI_API_KEY = "your-openai-api-key"
+OPENAI_MODEL = "gpt-5-nano"  # optional; this is the default
 ```
 
-The key is used through the course Portkey gateway and must never be committed. The app keeps cases in the current browser session; refreshing the server does not provide permanent case storage. A follow-up to a clarification request carries that earlier concern forward. Otherwise, each question reviews the original comparison independently.
+The website calls the OpenAI API directly; leave `OPENAI_BASE_URL` unset. The key must never be committed. The notebook's course evaluation configuration is separate from the website. The app keeps cases in the current browser session; refreshing the server does not provide permanent case storage. A follow-up to a clarification request carries that earlier concern forward. Otherwise, each question reviews the original comparison independently.
 
 ## Deploy on Streamlit Community Cloud
 
 Choose this repository, the `main` branch, and `app.py` at [share.streamlit.io](https://share.streamlit.io/). The root `requirements.txt` and `.streamlit/config.toml` are ready for Cloud. Git LFS stores `data/processed/compwise_2026.duckdb`; Cloud must download that file when building the app.
 
-The hosted app can show saved examples and calculate new starting comparisons without a secret. Only add `OPENAI_API_KEY` in Streamlit's **Advanced settings → Secrets** when access to the hosted app is limited to your intended testers. Otherwise, anyone who can use the app could spend the course key on new model reviews.
+The hosted app can show saved examples and calculate new starting comparisons without a secret. Add your working OpenAI key as `OPENAI_API_KEY` in Streamlit's **Advanced settings → Secrets**, replacing the old course key. You may also set `OPENAI_MODEL`; the default is `gpt-5-nano`. Keep access to the hosted app limited to intended testers because every live review uses the configured key's budget.
 
 ## Project files
 
