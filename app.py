@@ -3,12 +3,14 @@
 from __future__ import annotations
 
 import json
+import math
 import os
 from html import escape
 from pathlib import Path
 from uuid import uuid4
 
 import pandas as pd
+import pydeck as pdk
 import streamlit as st
 
 import app_helpers as ui
@@ -32,7 +34,7 @@ st.markdown("""
   :root { --ink:#111622; --blue:#346ff0; --sky:#d8f1fb; --lime:#c7fa78; --line:#cbd8e1; }
   body, .stApp { background:#f8faf9; color:var(--ink); font-family:Inter, Arial, sans-serif; }
   header[data-testid="stHeader"] { background:#f8faf9; }
-  .block-container { max-width:1200px; padding-top:1.25rem; }
+  .block-container { max-width:1200px; padding-top:3.75rem; }
   section[data-testid="stSidebar"] { background:#f0f7fb; border-right:1px solid #cbdde7; }
   section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"],
   section[data-testid="stSidebar"] label,
@@ -124,7 +126,61 @@ def cached_parcel_points(prop_ids):
     return ui.parcel_points(prop_ids)
 
 
-def show_comps(result, key_prefix):
+def show_parcel_map(subject_id, comp_rows, addresses, key_prefix):
+    """Locate the visible homes; GIS positions never enter the value comparison."""
+    ids = (subject_id,) + tuple(int(r["prop_id"]) for r in comp_rows)
+    try:
+        with st.spinner("Finding parcel locations…"):
+            locations = cached_parcel_points(ids)
+    except (OSError, ValueError, KeyError):
+        locations = {}
+    st.markdown("**Where these homes are**")
+    if not locations:
+        st.info("The parcel map is unavailable right now. The comparison above still uses the saved 2026 TCAD records.")
+        return
+
+    markers = []
+    for index, prop_id in enumerate(ids):
+        if prop_id not in locations:
+            continue
+        lat, lon = locations[prop_id]
+        markers.append({
+            "position": [lon, lat], "label": "⌂" if index == 0 else str(index),
+            "name": "Your home" if index == 0 else f"Comp {index}",
+            "address": addresses.get(prop_id) or "Address unavailable",
+            "prop_id": prop_id,
+            "fill_color": [17, 22, 34, 255] if index == 0 else [52, 111, 240, 245],
+            "radius": 19 if index == 0 else 15,
+        })
+    latitudes = [m["position"][1] for m in markers]
+    longitudes = [m["position"][0] for m in markers]
+    span = max(max(latitudes) - min(latitudes),
+               (max(longitudes) - min(longitudes)) * math.cos(math.radians(sum(latitudes) / len(latitudes))))
+    zoom = max(9, min(16, math.log2(180 / max(span, 0.003))))
+    deck = pdk.Deck(
+        map_style=None,
+        initial_view_state=pdk.ViewState(
+            latitude=(min(latitudes) + max(latitudes)) / 2,
+            longitude=(min(longitudes) + max(longitudes)) / 2,
+            zoom=zoom, pitch=0,
+        ),
+        layers=[
+            pdk.Layer("ScatterplotLayer", data=markers, get_position="position",
+                      get_fill_color="fill_color", get_radius="radius",
+                      radius_units="pixels", stroked=True,
+                      get_line_color=[255, 255, 255, 255], get_line_width=2,
+                      line_width_units="pixels", pickable=True),
+            pdk.Layer("TextLayer", data=markers, get_position="position",
+                      get_text="label", get_color=[255, 255, 255, 255],
+                      get_size=16, size_units="pixels", pickable=False),
+        ],
+        tooltip={"text": "{name} · {address}\nTCAD property ID {prop_id}"},
+    )
+    st.pydeck_chart(deck, height=390, key=f"parcel_map_{key_prefix}_{subject_id}")
+    st.caption(f"Dark house: your home. Blue numbered markers: Comp 1, Comp 2, and so on in the table. {len(markers)} of {len(ids)} parcels shown. Locations come from Travis County's December 2025 GIS layer and are for orientation only; they are not used in the 2026 value calculation.")
+
+
+def show_comps(result, key_prefix, include_map=True):
     comp_rows = [r for r in result.get("comparison", []) if not r.get("rejected")]
     st.subheader("Homes in the comparison")
     st.caption("Homes are chosen using physical characteristics before their values are compared. Each adjusted value estimates the comparable as if it had the subject home's listed land, size, and age.")
@@ -133,9 +189,10 @@ def show_comps(result, key_prefix):
         return
     subject_id = int(result["subject_prop_id"])
     subject = cw.get_home(subject_id)
+    addresses = {subject_id: subject["situs_address"]}
     table_rows = [{
         "Home": "Your home", "Address": subject["situs_address"],
-        "TCAD property ID": f"https://traviscad.org/propertysearch#{subject_id}",
+        "TCAD property ID": f"https://travis.prodigycad.com/property-search#{subject_id}",
         "Area (sq ft)": subject.get("living_area"), "Year built": subject.get("yr_built"),
         "Recorded value": dollars(subject.get("market_value")),
         "Land adjustment": "—", "Size adjustment": "—", "Age adjustment": "—",
@@ -143,9 +200,10 @@ def show_comps(result, key_prefix):
     }]
     for i, row in enumerate(comp_rows, 1):
         home = cw.get_home(row["prop_id"])
+        addresses[int(row["prop_id"])] = home["situs_address"]
         table_rows.append({
             "Home": f"Comp {i}", "Address": home["situs_address"],
-            "TCAD property ID": f"https://traviscad.org/propertysearch#{row['prop_id']}",
+            "TCAD property ID": f"https://travis.prodigycad.com/property-search#{row['prop_id']}",
             "Area (sq ft)": home["living_area"], "Year built": home["yr_built"],
             "Recorded value": dollars(row.get("market_value")),
             "Land adjustment": dollars(row.get("adj_land")),
@@ -162,23 +220,8 @@ def show_comps(result, key_prefix):
     })
     st.caption("Flags call attention to a difference; they do not automatically disqualify a home. F1: total adjustments exceed 25% of its value. F2: condition differs from your home. F3: other structures differ materially. A dash means no flag. Click a property ID to open TCAD's official search, then paste the ID to view its record.")
     st.caption("Source: Travis Central Appraisal District 2026 certified roll. Property IDs identify the records behind the figures.")
-    if st.toggle("Show these homes on a map", key=f"map_{key_prefix}_{subject_id}"):
-        ids = (subject_id,) + tuple(int(r["prop_id"]) for r in comp_rows)
-        try:
-            with st.spinner("Finding parcel locations…"):
-                locations = cached_parcel_points(ids)
-        except (OSError, ValueError, KeyError):
-            locations = {}
-        if not locations:
-            st.info("The parcel map is unavailable right now. The comparison above still uses the saved 2026 TCAD records.")
-        else:
-            points = pd.DataFrame([{
-                "lat": locations[prop_id][0], "lon": locations[prop_id][1],
-                "color": "#111622" if prop_id == subject_id else "#346ff0",
-                "size": 100 if prop_id == subject_id else 55,
-            } for prop_id in ids if prop_id in locations])
-            st.map(points, color="color", size="size")
-            st.caption(f"Dark marker: your home. Blue markers: comparable homes. {len(locations)} of {len(ids)} parcels shown. Locations come from Travis County's December 2025 GIS layer and are for orientation only; they are not used in the 2026 value calculation.")
+    if include_map:
+        show_parcel_map(subject_id, comp_rows, addresses, key_prefix)
 
 
 def show_actions(record):
@@ -411,7 +454,7 @@ if case["reviews"]:
     if not record.get("changed"):
         st.info("The comparison is unchanged. The agent did not find a supported correction or removal.")
     with st.expander("See the revised comparable homes"):
-        show_comps(record["revised"], "revised")
+        show_comps(record["revised"], "revised", include_map=False)
     with st.expander("See the agent's checks and tool calls"):
         st.json(record.get("trace", []), expanded=False)
 

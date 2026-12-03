@@ -1,4 +1,5 @@
 streamlit>=1.40,<2
+pydeck>=0.9,<1
 duckdb>=1.2,<3
 pandas>=2,<3
 numpy>=2,<3
