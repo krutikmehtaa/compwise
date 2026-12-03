@@ -1092,6 +1092,8 @@ def run_intake(subject_id, message, model=None, *, max_turns=10, save_path=None)
         except Exception as exc:
             errors += 1
             trace.append({'event': 'model_error', 'error': type(exc).__name__})
+            if getattr(exc, 'status_code', None) == 429 or type(exc).__name__ == 'RateLimitError':
+                break
             if errors >= 3:
                 break
             continue

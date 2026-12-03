@@ -34,7 +34,11 @@ class ScriptedModel:
 
 
 class RateLimitedModel:
+    def __init__(self):
+        self.calls = 0
+
     def turn(self, state, tools):
+        self.calls += 1
         raise RateLimitError("429")
 
 
@@ -150,11 +154,13 @@ class IntakeReviewTests(unittest.TestCase):
         self.assertTrue(any(not item["ok"] for item in record["trace"] if "ok" in item))
 
     def test_rate_limit_is_reported_instead_of_generic_record_failure(self):
+        model = RateLimitedModel()
         record = cw.run_intake(305366, "Comp 5 has a separate apartment out back.",
-                               RateLimitedModel())
+                               model)
         self.assertFalse(record["changed"])
         self.assertEqual(record["original"], record["revised"])
-        self.assertEqual(len(record["trace"]), 3)
+        self.assertEqual(model.calls, 1)
+        self.assertEqual(len(record["trace"]), 1)
         self.assertIn("rate-limiting", review_message(record))
         self.assertIn("unchanged", review_message(record))
         self.assertNotIn("retry this concern", review_message(record))
