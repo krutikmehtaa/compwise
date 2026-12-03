@@ -46,10 +46,13 @@ st.markdown("""
   h1,h2,h3 { letter-spacing:-.045em; color:var(--ink); }
   h2 { font-size:1.55rem!important; }
   h3 { font-size:1.3rem!important; }
-  .brandbar { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.65rem .2rem 1rem; border-bottom:1px solid #a9bcc8; }
-  .brand { display:flex; align-items:center; gap:.6rem; color:#111622; font-weight:850; font-size:1.2rem; letter-spacing:-.055em; }
-  .brand-mark { display:grid; place-items:center; width:30px; height:30px; background:var(--blue); color:white; border-radius:6px; font-size:1.2rem; transform:rotate(-7deg); }
-  .brand-meta { font-size:.69rem; text-transform:uppercase; letter-spacing:.12em; font-weight:750; color:#465b6b; }
+  .st-key-home_nav button { display:flex; align-items:center; gap:.6rem; padding:.2rem .15rem; border:0!important; background:transparent!important; box-shadow:none!important; color:#111622!important; }
+  .st-key-home_nav button::before { content:"⌂"; display:grid; place-items:center; width:34px; height:34px; border-radius:7px; background:var(--blue); color:white; font-size:1.45rem; line-height:1; transform:rotate(-7deg); }
+  .st-key-home_nav button p { font-size:1.2rem; font-weight:850; letter-spacing:-.055em; }
+  .st-key-home_nav button:hover p { color:#2357bd!important; }
+  .st-key-home_nav button:focus-visible { outline:2px solid var(--blue)!important; outline-offset:3px; }
+  .brand-meta { padding-top:.8rem; text-align:right; font-size:.69rem; text-transform:uppercase; letter-spacing:.12em; font-weight:750; color:#465b6b; }
+  .header-rule { border-bottom:1px solid #a9bcc8; margin:.25rem 0 1rem; }
   .hero { position:relative; display:grid; grid-template-columns:minmax(0,1.25fr) minmax(240px,.75fr); overflow:hidden; min-height:275px; margin:1rem 0 .6rem; border:1px solid #88a9bd; border-radius:8px; background:var(--sky); }
   .hero:before { content:""; position:absolute; inset:0; background-image:linear-gradient(#91c9e333 1px,transparent 1px),linear-gradient(90deg,#91c9e333 1px,transparent 1px); background-size:42px 42px; pointer-events:none; }
   .hero-copy { position:relative; z-index:1; padding:1.5rem 1.8rem; }
@@ -71,13 +74,24 @@ st.markdown("""
   .case-stamp { flex:none; border:1px solid #25344a; padding:.48rem .65rem; font-size:.67rem; font-weight:850; letter-spacing:.1em; transform:rotate(3deg); background:#e7f4fc; }
   .case-intro { margin:.6rem 0 1.35rem; padding:.8rem 1rem; background:#e9f5fc; border-left:4px solid #346ff0; color:#263a49; }
   .landing-note { font-size:1.05rem; color:#354b5d; max-width:700px; }
+  .home-about { margin:1.4rem 0 .6rem; }
+  .home-about h2 { margin:0 0 .35rem; }
+  .home-about p { max-width:760px; color:#354b5d; line-height:1.55; }
+  .home-steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.8rem; margin:1rem 0; }
+  .home-step { background:#fff; border:1px solid #b8cbd8; border-top:3px solid var(--blue); border-radius:5px; padding:1rem 1.1rem; }
+  .home-step strong { display:block; margin:.25rem 0; font-size:1rem; }
+  .home-step p { margin:.2rem 0 0; color:#405464; font-size:.9rem; line-height:1.45; }
+  .step-number { color:#2357bd; font-size:.72rem; font-weight:850; letter-spacing:.12em; }
+  .history-note { color:#526879; font-size:.83rem; line-height:1.45; }
+  [data-testid="stChatMessageAvatarUser"] { background-color:#ed8936!important; color:white!important; }
+  [data-testid="stChatMessageAvatarAssistant"] { background-color:#2e9f6b!important; color:white!important; }
   div[data-testid="stMetric"] { background:#fff; border:1px solid #b8cbd8; border-top:3px solid var(--blue); border-radius:4px; padding:.85rem 1rem; }
   div[data-testid="stMetricValue"] { font-size:1.6rem; font-weight:750; }
   div[data-testid="stExpander"] { border-color:var(--line); background:white; }
   div[data-testid="stDataFrame"] { border:1px solid #b8cbd8; }
   button[kind="primary"] { background:#111622!important; border-color:#111622!important; }
   button[kind="primary"]:hover { background:#346ff0!important; border-color:#346ff0!important; }
-  @media(max-width:850px) { .hero { grid-template-columns:1fr; } .hero-art { min-height:210px; border-left:0; border-top:1px dashed #73add1; } .hero-copy { padding:1.25rem; } .brand-meta { display:none; } }
+  @media(max-width:850px) { .hero { grid-template-columns:1fr; } .hero-art { min-height:210px; border-left:0; border-top:1px dashed #73add1; } .hero-copy { padding:1.25rem; } .brand-meta { display:none; } .home-steps { grid-template-columns:1fr; } }
 </style>
 """, unsafe_allow_html=True)
 
@@ -247,6 +261,8 @@ if "cases" not in st.session_state:
     st.session_state.cases = {}
 if "active_case" not in st.session_state:
     st.session_state.active_case = None
+if "view" not in st.session_state:
+    st.session_state.view = "case" if st.session_state.active_case else "home"
 if "search_results" not in st.session_state:
     st.session_state.search_results = []
 
@@ -264,19 +280,16 @@ def add_case(subject_id, *, saved_record=None, label=None):
         "saved": bool(saved_record),
     }
     st.session_state.active_case = case_id
+    st.session_state.view = "case"
     st.session_state.search_results = []
 
 
 INTRO_HTML = """
-<div class="brandbar">
-  <div class="brand"><span class="brand-mark">⌂</span> COMPWISE</div>
-  <div class="brand-meta">Property evidence · Travis County</div>
-</div>
 <div class="hero">
   <div class="hero-copy">
     <div class="eyebrow">A clearer property tax comparison</div>
     <h1>Your home.<span>Its comparables.</span>Your call.</h1>
-    <p>See the similar homes CompWise selected, how their values were adjusted, and what happens when a record needs a second look.</p>
+    <p>Wondering whether your property tax valuation looks high? CompWise compares your home with similar Travis County homes and shows the evidence behind the result.</p>
   </div>
   <div class="hero-art" aria-hidden="true">
     <div class="parcel">
@@ -299,20 +312,39 @@ INTRO_HTML = """
 <div class="case-strip"><b>01 / COMPARE</b><i></i> 02 / QUESTION A RECORD <i></i> 03 / REVIEW THE RESULT <i></i> HISTORICAL 2026 TCAD DATA</div>
 """
 
-if st.session_state.active_case is None:
-    st.markdown(INTRO_HTML, unsafe_allow_html=True)
-else:
-    st.markdown('<div class="brandbar"><div class="brand"><span class="brand-mark">⌂</span> COMPWISE</div><div class="brand-meta">Property evidence · Travis County</div></div>', unsafe_allow_html=True)
+HOME_DETAILS_HTML = """
+<div class="home-about">
+  <h2>What is CompWise?</h2>
+  <p>When you receive a property valuation, it can be hard to tell whether similar homes were valued differently. CompWise uses public TCAD records to help you explore whether an unequal-appraisal protest is worth considering. It shows the homes it compared, the adjustments it made, and when the evidence is too weak to draw a conclusion.</p>
+</div>
+<div class="home-steps">
+  <div class="home-step"><span class="step-number">01 / START</span><strong>Choose your home</strong><p>Enter a Travis County address or TCAD property ID.</p></div>
+  <div class="home-step"><span class="step-number">02 / COMPARE</span><strong>See similar homes</strong><p>Review the matches, their adjusted values, and the result.</p></div>
+  <div class="home-step"><span class="step-number">03 / QUESTION</span><strong>Ask about a record</strong><p>Point out a possible mistake. CompWise checks the public record before changing the comparison.</p></div>
+</div>
+<p class="history-note">This demo uses historical 2026 data. It helps you review evidence; it does not file a protest or predict a hearing result.</p>
+"""
+
+header_left, header_right = st.columns([2, 1], vertical_alignment="center")
+with header_left:
+    if st.button("COMPWISE", key="home_nav", help="Go to Home", type="tertiary"):
+        st.session_state.view = "home"
+        st.rerun()
+with header_right:
+    st.markdown('<div class="brand-meta">Property evidence · Travis County</div>', unsafe_allow_html=True)
+st.markdown('<div class="header-rule"></div>', unsafe_allow_html=True)
 
 with st.sidebar:
     st.markdown("### Your cases")
-    if st.button("＋ New home", width="stretch"):
+    if st.button("＋ New chat", width="stretch"):
         st.session_state.active_case = None
+        st.session_state.view = "new"
         st.session_state.search_results = []
         st.rerun()
     for case_id, item in list(st.session_state.cases.items())[::-1][:6]:
         if st.button(item["title"], key=f"recent_{case_id}", width="stretch"):
             st.session_state.active_case = case_id
+            st.session_state.view = "case"
             st.rerun()
     st.divider()
     st.markdown("**Saved examples**")
@@ -328,9 +360,18 @@ with st.sidebar:
     st.divider()
     st.caption("Cases stay in this browser session. The 2026 records are historical; CompWise does not file protests.")
 
-active_id = st.session_state.active_case
-if active_id is None:
-    st.subheader("Start with a home")
+if st.session_state.view == "home":
+    st.markdown(INTRO_HTML, unsafe_allow_html=True)
+    if st.button("Start a new chat →", key="home_start", type="primary"):
+        st.session_state.active_case = None
+        st.session_state.view = "new"
+        st.session_state.search_results = []
+        st.rerun()
+    st.markdown(HOME_DETAILS_HTML, unsafe_allow_html=True)
+    st.stop()
+
+if st.session_state.view == "new":
+    st.subheader("Start a new chat")
     st.markdown('<p class="landing-note">Enter a Travis County home address or TCAD property ID. CompWise finds similar homes and calculates the comparison before you ask the agent anything.</p>', unsafe_allow_html=True)
     with st.form("start_case"):
         home_query = st.text_input("Home address or TCAD property ID", placeholder="For example, 3003 Menchaca Rd or 305366")
@@ -367,9 +408,14 @@ if active_id is None:
     st.info("Want to explore first? Open one of the five saved examples in the sidebar.")
     st.stop()
 
+active_id = st.session_state.active_case
+if active_id is None:
+    st.session_state.view = "new"
+    st.rerun()
 case = st.session_state.cases.get(active_id)
 if case is None:
     st.session_state.active_case = None
+    st.session_state.view = "new"
     st.rerun()
 subject_id = case["subject_id"]
 home = cw.get_home(subject_id)
