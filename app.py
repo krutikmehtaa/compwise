@@ -15,6 +15,7 @@ import streamlit.components.v1 as components
 import app_helpers as ui
 import compwise_runtime as cw
 from map_view import render_interactive_map
+from review_text import review_message
 
 
 ROOT = Path(__file__).resolve().parent
@@ -207,19 +208,24 @@ def show_comps(result, key_prefix, include_map=True):
 
 def show_actions(record):
     st.subheader("What CompWise did")
-    st.write(record.get("message_to_homeowner") or "The result has not been changed.")
+    st.write(review_message(record))
     for action in record.get("actions", []):
         kind = action.get("action", "review")
         if kind == "remove_comp":
             st.markdown(f"**Removed property {action.get('prop_id')}** · {action.get('code', '')}")
             st.caption(action.get("record_shows") or action.get("evidence") or "")
         elif kind == "correct_fact":
-            st.markdown(f"**Recorded homeowner correction:** {action.get('field')} → {action.get('value')}")
+            field = action.get("field")
+            value = action.get("value")
+            detail = (f"Living area → {float(value):,.0f} sq ft" if field == "living_area"
+                      else f"{str(field).replace('_', ' ').capitalize()} → {value}")
+            st.markdown(f"**Homeowner-claimed correction:** {detail}")
             st.caption("Shown as a homeowner-claimed scenario; the TCAD source record is unchanged.")
         elif kind == "ask_followup":
             st.info(action.get("question") or action.get("note") or "Please clarify which home and what is different.")
         elif kind == "decline_request":
-            st.warning("No change was made. " + (action.get("note") or action.get("reason") or "The request did not pass the record checks."))
+            st.warning("No change was made. " + (action.get("explanation") or action.get("note")
+                                             or action.get("reason") or "The request did not pass the record checks."))
 
 
 def load_saved(example_name):
@@ -413,7 +419,7 @@ if case["reviews"]:
         with st.chat_message("user"):
             st.write(entry["message"])
         with st.chat_message("assistant"):
-            st.write(entry.get("message_to_homeowner") or "No change was made.")
+            st.write(review_message(entry))
             if number < len(case["reviews"]):
                 st.caption("Earlier review · click the latest review below for its figures")
 
