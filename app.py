@@ -3,18 +3,18 @@
 from __future__ import annotations
 
 import json
-import math
 import os
 from html import escape
 from pathlib import Path
 from uuid import uuid4
 
 import pandas as pd
-import pydeck as pdk
 import streamlit as st
+import streamlit.components.v1 as components
 
 import app_helpers as ui
 import compwise_runtime as cw
+from map_view import build_locator_html
 
 
 ROOT = Path(__file__).resolve().parent
@@ -139,7 +139,7 @@ def show_parcel_map(subject_id, comp_rows, addresses, key_prefix):
     except (OSError, ValueError, KeyError):
         locations = {}
     st.markdown("**Where these homes are**")
-    if not locations:
+    if subject_id not in locations:
         st.info("The parcel map is unavailable right now. The comparison above still uses the saved 2026 TCAD records.")
         return
 
@@ -156,32 +156,8 @@ def show_parcel_map(subject_id, comp_rows, addresses, key_prefix):
             "fill_color": [17, 22, 34, 255] if index == 0 else [52, 111, 240, 245],
             "radius": 19 if index == 0 else 15,
         })
-    latitudes = [m["position"][1] for m in markers]
-    longitudes = [m["position"][0] for m in markers]
-    span = max(max(latitudes) - min(latitudes),
-               (max(longitudes) - min(longitudes)) * math.cos(math.radians(sum(latitudes) / len(latitudes))))
-    zoom = max(9, min(16, math.log2(180 / max(span, 0.003))))
-    deck = pdk.Deck(
-        map_style=None,
-        initial_view_state=pdk.ViewState(
-            latitude=(min(latitudes) + max(latitudes)) / 2,
-            longitude=(min(longitudes) + max(longitudes)) / 2,
-            zoom=zoom, pitch=0,
-        ),
-        layers=[
-            pdk.Layer("ScatterplotLayer", data=markers, get_position="position",
-                      get_fill_color="fill_color", get_radius="radius",
-                      radius_units="pixels", stroked=True,
-                      get_line_color=[255, 255, 255, 255], get_line_width=2,
-                      line_width_units="pixels", pickable=True),
-            pdk.Layer("TextLayer", data=markers, get_position="position",
-                      get_text="label", get_color=[255, 255, 255, 255],
-                      get_size=16, size_units="pixels", pickable=False),
-        ],
-        tooltip={"text": "{name} · {address}\nTCAD property ID {prop_id}"},
-    )
-    st.pydeck_chart(deck, height=390, key=f"parcel_map_{key_prefix}_{subject_id}")
-    st.caption(f"Dark house: your home. Blue numbered markers: Comp 1, Comp 2, and so on in the table. {len(markers)} of {len(ids)} parcels shown. Locations come from Travis County's December 2025 GIS layer and are for orientation only; they are not used in the 2026 value calculation.")
+    components.html(build_locator_html(markers), height=395, scrolling=False)
+    st.caption(f"Dark house: your home. Blue numbered markers: Comp 1, Comp 2, and so on in the table. Hover over a marker for its address. {len(markers)} of {len(ids)} parcels shown. This is a location diagram, not a street map. Positions come from Travis County's December 2025 GIS layer and are for orientation only; they are not used in the 2026 value calculation.")
 
 
 def show_comps(result, key_prefix, include_map=True):
