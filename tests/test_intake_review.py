@@ -22,6 +22,17 @@ class CorrectionModel:
             "message_to_homeowner": "I recorded your claimed floor area for review."}}
 
 
+class ScriptedModel:
+    def __init__(self, steps):
+        self.steps = steps
+        self.calls = 0
+
+    def turn(self, state, tools):
+        step = self.steps[min(self.calls, len(self.steps) - 1)]
+        self.calls += 1
+        return step
+
+
 class IntakeReviewTests(unittest.TestCase):
     def test_swapped_home_question_does_not_change_the_case(self):
         model = CorrectionModel()
@@ -99,6 +110,35 @@ class IntakeReviewTests(unittest.TestCase):
         self.assertFalse(should_follow_up(previous, "Comp 5 has a separate apartment out back.", 305366))
         self.assertTrue(should_follow_up(previous, "Yes, property 305366 is my home.", 305366))
         self.assertTrue(should_follow_up(previous, "Here is the clarification.", 305366, requested=True))
+
+    def test_comp_five_apartment_review_finishes_with_recorded_removal(self):
+        model = ScriptedModel([
+            {"name": "get_improvements", "arguments": {"prop_id": 305200}},
+            {"name": "remove_comp", "arguments": {"prop_id": 305200, "code": "R6",
+                                                "evidence": "Separate ADU with living floor and HVAC."}},
+            {"name": "finish_intake", "arguments": {
+                "message_to_homeowner": "TCAD records show a separate ADU, so I removed Comp 5."}},
+        ])
+        record = cw.run_intake(305366, "Comp 5 has a separate apartment out back.", model)
+        self.assertTrue(record["changed"])
+        self.assertEqual(record["actions"][0]["action"], "remove_comp")
+        self.assertEqual(record["actions"][0]["prop_id"], 305200)
+        self.assertEqual(record["actions"][0]["code"], "R6")
+        self.assertNotIn(305200, record["revised"]["comps"])
+
+    def test_named_comp_cannot_be_deferred_without_a_record_check(self):
+        model = ScriptedModel([
+            {"name": "ask_followup", "arguments": {
+                "question": "I will check Comp 5's improvements and get back to you."}},
+            {"name": "finish_intake", "arguments": {
+                "message_to_homeowner": "I'll check Comp 5's improvements and let you know."}},
+        ])
+        record = cw.run_intake(305366, "Comp 5 has a separate apartment out back.",
+                               model, max_turns=2)
+        self.assertFalse(record["changed"])
+        self.assertFalse(any(action["action"] == "ask_followup" for action in record["actions"]))
+        self.assertNotIn("I'll check", review_message(record))
+        self.assertTrue(any(not item["ok"] for item in record["trace"] if "ok" in item))
 
 
 if __name__ == "__main__":
