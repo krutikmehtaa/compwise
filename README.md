@@ -13,7 +13,7 @@ python -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Starting a case and opening saved examples work without a model key. The map uses the [Travis County parcel layer](https://services1.arcgis.com/HGcSYZ5bvjRswoCb/ArcGIS/rest/services/TCAD_Parcels_Dec_2025/FeatureServer/0) to locate the visible homes, with [OpenStreetMap street tiles](https://www.openstreetmap.org/copyright) as the background. Only visible tiles are requested and cached for seven days. If a street tile cannot load, the parcel markers appear on a location grid. Map positions are not used in the 2026 comparison. To ask a new question, set `OPENAI_API_KEY` in your environment or in a local `.streamlit/secrets.toml` file:
+Starting a case and opening saved examples work without a model key. The interactive map uses the [Travis County parcel layer](https://services1.arcgis.com/HGcSYZ5bvjRswoCb/ArcGIS/rest/services/TCAD_Parcels_Dec_2025/FeatureServer/0) to locate the visible homes and [OpenStreetMap tiles](https://www.openstreetmap.org/copyright) for streets. The Leaflet 1.9.4 library is bundled in `static/leaflet` under its BSD license, so the map's controls do not depend on a JavaScript CDN. Map positions are not used in the 2026 comparison. To ask a new question, set `OPENAI_API_KEY` in your environment or in a local `.streamlit/secrets.toml` file:
 
 ```toml
 OPENAI_API_KEY = "your-course-portkey-key"

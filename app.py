@@ -3,12 +3,9 @@
 from __future__ import annotations
 
 import json
-import logging
 import os
-from concurrent.futures import ThreadPoolExecutor, as_completed
 from html import escape
 from pathlib import Path
-from urllib.request import Request, urlopen
 from uuid import uuid4
 
 import pandas as pd
@@ -17,10 +14,12 @@ import streamlit.components.v1 as components
 
 import app_helpers as ui
 import compwise_runtime as cw
-from map_view import build_locator_html, plan_tiles
+from map_view import render_interactive_map
 
 
 ROOT = Path(__file__).resolve().parent
+LEAFLET_CSS = (ROOT / "static" / "leaflet" / "leaflet.css").read_text(encoding="utf-8")
+LEAFLET_JS = (ROOT / "static" / "leaflet" / "leaflet.js").read_text(encoding="utf-8")
 SAVED = ROOT / "results" / "eval" / "intake_v2"
 EXAMPLES = {
     "A second apartment": ("R1", "A comparable has a separate living unit."),
@@ -133,37 +132,6 @@ def cached_parcel_points(prop_ids):
     return ui.parcel_points(prop_ids)
 
 
-@st.cache_data(ttl=7 * 24 * 3600, show_spinner=False)
-def cached_street_tile(zoom, x, y):
-    """Cache each visible OpenStreetMap tile for seven days."""
-    url = f"https://tile.openstreetmap.org/{zoom}/{x}/{y}.png"
-    request = Request(url, headers={
-        "User-Agent": "CompWise/1.0 (+https://github.com/krutikmehtaa/compwise)",
-    })
-    with urlopen(request, timeout=4) as response:
-        if response.headers.get_content_type() != "image/png":
-            raise ValueError("Street tile service did not return a PNG")
-        return response.read()
-
-
-def visible_street_tiles(markers):
-    """Fetch only the street tiles in the current view; keep parcel dots if a tile fails."""
-    keys = [key for key, _, _ in plan_tiles(markers)]
-    tiles = {}
-    failures = []
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        requests = {pool.submit(cached_street_tile, *key): key for key in keys}
-        for future in as_completed(requests):
-            try:
-                tiles[requests[future]] = future.result()
-            except Exception as exc:
-                failures.append(str(exc))
-    if failures:
-        logging.warning("Street map: %s of %s tile requests failed: %s",
-                        len(failures), len(keys), failures[0])
-    return tiles
-
-
 def show_parcel_map(subject_id, comp_rows, addresses, key_prefix):
     """Locate the visible homes; GIS positions never enter the value comparison."""
     ids = (subject_id,) + tuple(int(r["prop_id"]) for r in comp_rows)
@@ -187,16 +155,10 @@ def show_parcel_map(subject_id, comp_rows, addresses, key_prefix):
             "name": "Your home" if index == 0 else f"Comp {index}",
             "address": addresses.get(prop_id) or "Address unavailable",
             "prop_id": prop_id,
-            "fill_color": [17, 22, 34, 255] if index == 0 else [52, 111, 240, 245],
-            "radius": 19 if index == 0 else 15,
         })
-    with st.spinner("Loading neighborhood map…"):
-        street_tiles = visible_street_tiles(markers)
-    components.html(build_locator_html(markers, street_tiles), height=395, scrolling=False)
-    background_note = ("Street background: OpenStreetMap contributors. "
-                       if len(street_tiles) == len(plan_tiles(markers))
-                       else "Street background unavailable; parcel locations are shown on a grid. ")
-    st.caption(f"Dark house: your home. Blue numbered markers: Comp 1, Comp 2, and so on in the table. Hover over a marker for its address. Crowded labels are shifted slightly; a line connects each one to its actual parcel dot. {len(markers)} of {len(ids)} parcels shown. {background_note}Parcel positions come from Travis County's December 2025 GIS layer and are for orientation only; they are not used in the 2026 value calculation.")
+    components.html(render_interactive_map(markers, LEAFLET_CSS, LEAFLET_JS, cw.DATA_YEAR),
+                    height=445, scrolling=False)
+    st.caption(f"Dark house: your home. Blue numbered markers: Comp 1, Comp 2, and so on in the table. Dotted lines connect each comparable to your home. Drag or scroll to explore; click a marker for its address and TCAD link. {len(markers)} of {len(ids)} parcels shown. Street map: OpenStreetMap. Markers show parcel centers from Travis County's December 2025 GIS layer, not building entrances. Locations are for orientation only and are not used in the 2026 value calculation.")
 
 
 def show_comps(result, key_prefix, include_map=True):
