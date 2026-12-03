@@ -178,7 +178,7 @@ def show_parcel_map(subject_id, comp_rows, addresses, key_prefix):
 
 def show_comps(result, key_prefix, include_map=True):
     comp_rows = [r for r in result.get("comparison", []) if not r.get("rejected")]
-    st.subheader("Homes in the comparison")
+    st.subheader("Homes in the comparison" if key_prefix == "starting" else "Homes in the revised comparison")
     st.caption("Homes are chosen using physical characteristics before their values are compared. Each adjusted value estimates the comparable as if it had the subject home's listed land, size, and age.")
     if not comp_rows:
         st.info("No comparable table is available for this result.")
@@ -208,8 +208,9 @@ def show_comps(result, key_prefix, include_map=True):
             "Adjusted value": dollars(row.get("adjusted_value")),
             "Flags": ", ".join(row.get("flags") or []) or "—",
         })
+    st.caption(f"Showing all {len(comp_rows)} comparable homes plus your home ({len(table_rows)} rows). Scroll inside the table to see remaining rows and columns.")
     data = pd.DataFrame(table_rows)
-    st.dataframe(data, hide_index=True, width="stretch", column_config={
+    st.dataframe(data, hide_index=True, width="stretch", height=480, column_config={
         "TCAD property ID": st.column_config.LinkColumn(
             "TCAD property ID", display_text=r"/property-detail/(\d+)/2026$",
             help="Opens this property's 2026 record in TCAD's public portal."),
@@ -491,6 +492,8 @@ if case["reviews"]:
         st.caption(result_title(record["revised"]))
     if not record.get("changed"):
         st.info("The comparison is unchanged. The agent did not find a supported correction or removal.")
+    elif record["revised"].get("tier", 0) > record["original"].get("tier", 0):
+        st.info("The review left too few matches in the original search tier, so CompWise widened the search. This can add replacement homes even after one is removed.")
     with st.expander("See the revised comparable homes"):
         show_comps(record["revised"], "revised", include_map=False)
     with st.expander("See the agent's checks and tool calls"):
