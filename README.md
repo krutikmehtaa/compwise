@@ -1,6 +1,6 @@
 # CompWise
 
-CompWise is a research demo for Travis County homeowners who want to understand whether similar homes were appraised for less. Enter a TCAD property ID to see a 2026 comparison, then describe a concern about one of the selected homes. The agent checks the property records before accepting a correction. Five saved cases show completed reviews without a model key.
+CompWise is a research demo for Travis County homeowners who want to understand whether similar homes were appraised for less. Enter a street address or TCAD property ID to see a 2026 comparison, then describe a concern about one of the selected homes. The agent checks the property records before accepting a correction. Five saved cases show completed reviews without a model key.
 
 The demo uses **historical 2026 certified appraisal data**. Its comparisons and downloadable draft are for review; the app does not file a protest or promise a tax reduction.
 
@@ -13,7 +13,7 @@ python -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Starting a case and opening saved examples work without a model key. To ask a new question, set `OPENAI_API_KEY` in your environment or in a local `.streamlit/secrets.toml` file:
+Starting a case and opening saved examples work without a model key. The optional map uses the [Travis County parcel layer](https://services1.arcgis.com/HGcSYZ5bvjRswoCb/ArcGIS/rest/services/TCAD_Parcels_Dec_2025/FeatureServer/0) to locate the visible homes. Map positions are not used in the 2026 comparison. To ask a new question, set `OPENAI_API_KEY` in your environment or in a local `.streamlit/secrets.toml` file:
 
 ```toml
 OPENAI_API_KEY = "your-course-portkey-key"

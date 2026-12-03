@@ -11,6 +11,7 @@ from uuid import uuid4
 import pandas as pd
 import streamlit as st
 
+import app_helpers as ui
 import compwise_runtime as cw
 
 
@@ -24,12 +25,13 @@ EXAMPLES = {
     "An implausible correction": ("I1", "A claimed change the records do not support."),
 }
 
-st.set_page_config(page_title="CompWise | Property comparison", page_icon="⌂", layout="wide")
+st.set_page_config(page_title="CompWise | Property comparison", page_icon="⌂", layout="wide",
+                   initial_sidebar_state="expanded")
 st.markdown("""
 <style>
   :root { --ink:#111622; --blue:#346ff0; --sky:#d8f1fb; --lime:#c7fa78; --line:#cbd8e1; }
   body, .stApp { background:#f8faf9; color:var(--ink); font-family:Inter, Arial, sans-serif; }
-  header[data-testid="stHeader"], div[data-testid="stToolbar"], #MainMenu { display:none!important; }
+  header[data-testid="stHeader"] { background:#f8faf9; }
   .block-container { max-width:1200px; padding-top:1.25rem; }
   section[data-testid="stSidebar"] { background:#f0f7fb; border-right:1px solid #cbdde7; }
   section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"],
@@ -92,9 +94,17 @@ def result_title(result):
     return "More evidence is needed"
 
 
+def result_guidance(result):
+    if result.get("outcome") == "case":
+        return "These 2026 records suggest your home may be valued above similar homes. Review the matches and their records before deciding whether a protest is warranted."
+    if result.get("outcome") == "no_case":
+        return "These comparable homes do not support an unequal-appraisal case in this 2026 comparison. Other evidence or protest grounds are outside this check."
+    return "CompWise could not make a dependable comparison from these records. Check the property facts or gather more evidence before drawing a conclusion."
+
+
 def show_result(result, heading):
     st.subheader(heading)
-    st.markdown(f"**{result_title(result)}**")
+    st.info(f"**{result_title(result)}.** {result_guidance(result)}")
     if result.get("reason"):
         st.caption(f"Reason code: {result['reason']}")
     cols = st.columns(3)
@@ -109,24 +119,66 @@ def show_result(result, heading):
         st.info("The result changes when reasonable comparison choices change, so CompWise does not call it a case.")
 
 
-def show_comps(result):
+@st.cache_data(ttl=86400, show_spinner=False)
+def cached_parcel_points(prop_ids):
+    return ui.parcel_points(prop_ids)
+
+
+def show_comps(result, key_prefix):
     comp_rows = [r for r in result.get("comparison", []) if not r.get("rejected")]
     st.subheader("Homes in the comparison")
     st.caption("Homes are chosen using physical characteristics before their values are compared. Each adjusted value estimates the comparable as if it had the subject home's listed land, size, and age.")
     if not comp_rows:
         st.info("No comparable table is available for this result.")
         return
-    data = pd.DataFrame([{
-        "#": i, "TCAD property ID": row["prop_id"],
-        "Recorded value": dollars(row.get("market_value")),
-        "Land adjustment": dollars(row.get("adj_land")),
-        "Size adjustment": dollars(row.get("adj_size")),
-        "Age adjustment": dollars(row.get("adj_age")),
-        "Adjusted value": dollars(row.get("adjusted_value")),
-        "Flags": ", ".join(row.get("flags") or []) or "—",
-    } for i, row in enumerate(comp_rows, 1)])
-    st.dataframe(data, hide_index=True, width="stretch")
+    subject_id = int(result["subject_prop_id"])
+    subject = cw.get_home(subject_id)
+    table_rows = [{
+        "Home": "Your home", "Address": subject["situs_address"],
+        "TCAD property ID": f"https://traviscad.org/propertysearch#{subject_id}",
+        "Area (sq ft)": subject.get("living_area"), "Year built": subject.get("yr_built"),
+        "Recorded value": dollars(subject.get("market_value")),
+        "Land adjustment": "—", "Size adjustment": "—", "Age adjustment": "—",
+        "Adjusted value": "—", "Flags": "—",
+    }]
+    for i, row in enumerate(comp_rows, 1):
+        home = cw.get_home(row["prop_id"])
+        table_rows.append({
+            "Home": f"Comp {i}", "Address": home["situs_address"],
+            "TCAD property ID": f"https://traviscad.org/propertysearch#{row['prop_id']}",
+            "Area (sq ft)": home["living_area"], "Year built": home["yr_built"],
+            "Recorded value": dollars(row.get("market_value")),
+            "Land adjustment": dollars(row.get("adj_land")),
+            "Size adjustment": dollars(row.get("adj_size")),
+            "Age adjustment": dollars(row.get("adj_age")),
+            "Adjusted value": dollars(row.get("adjusted_value")),
+            "Flags": ", ".join(row.get("flags") or []) or "—",
+        })
+    data = pd.DataFrame(table_rows)
+    st.dataframe(data, hide_index=True, width="stretch", column_config={
+        "TCAD property ID": st.column_config.LinkColumn(
+            "TCAD property ID", display_text=r"#(\d+)$",
+            help="Opens TCAD's official property search. Paste this ID into its search box to see the record."),
+    })
+    st.caption("Flags call attention to a difference; they do not automatically disqualify a home. F1: total adjustments exceed 25% of its value. F2: condition differs from your home. F3: other structures differ materially. A dash means no flag. Click a property ID to open TCAD's official search, then paste the ID to view its record.")
     st.caption("Source: Travis Central Appraisal District 2026 certified roll. Property IDs identify the records behind the figures.")
+    if st.toggle("Show these homes on a map", key=f"map_{key_prefix}_{subject_id}"):
+        ids = (subject_id,) + tuple(int(r["prop_id"]) for r in comp_rows)
+        try:
+            with st.spinner("Finding parcel locations…"):
+                locations = cached_parcel_points(ids)
+        except (OSError, ValueError, KeyError):
+            locations = {}
+        if not locations:
+            st.info("The parcel map is unavailable right now. The comparison above still uses the saved 2026 TCAD records.")
+        else:
+            points = pd.DataFrame([{
+                "lat": locations[prop_id][0], "lon": locations[prop_id][1],
+                "color": "#111622" if prop_id == subject_id else "#346ff0",
+                "size": 100 if prop_id == subject_id else 55,
+            } for prop_id in ids if prop_id in locations])
+            st.map(points, color="color", size="size")
+            st.caption(f"Dark marker: your home. Blue markers: comparable homes. {len(locations)} of {len(ids)} parcels shown. Locations come from Travis County's December 2025 GIS layer and are for orientation only; they are not used in the 2026 value calculation.")
 
 
 def show_actions(record):
@@ -151,10 +203,22 @@ def load_saved(example_name):
     return json.loads((SAVED / f"{file_id}.json").read_text(encoding="utf-8"))
 
 
+def model_key():
+    key = os.environ.get("OPENAI_API_KEY", "")
+    if key:
+        return key
+    try:
+        return st.secrets.get("OPENAI_API_KEY", "")
+    except (FileNotFoundError, KeyError):
+        return ""
+
+
 if "cases" not in st.session_state:
     st.session_state.cases = {}
 if "active_case" not in st.session_state:
     st.session_state.active_case = None
+if "search_results" not in st.session_state:
+    st.session_state.search_results = []
 
 
 def add_case(subject_id, *, saved_record=None, label=None):
@@ -170,6 +234,7 @@ def add_case(subject_id, *, saved_record=None, label=None):
         "saved": bool(saved_record),
     }
     st.session_state.active_case = case_id
+    st.session_state.search_results = []
 
 
 INTRO_HTML = """
@@ -213,6 +278,7 @@ with st.sidebar:
     st.markdown("### Your cases")
     if st.button("＋ New home", width="stretch"):
         st.session_state.active_case = None
+        st.session_state.search_results = []
         st.rerun()
     for case_id, item in list(st.session_state.cases.items())[::-1][:6]:
         if st.button(item["title"], key=f"recent_{case_id}", width="stretch"):
@@ -235,17 +301,39 @@ with st.sidebar:
 active_id = st.session_state.active_case
 if active_id is None:
     st.subheader("Start with a home")
-    st.markdown('<p class="landing-note">Enter a TCAD property ID to build a new comparison. CompWise finds similar homes and calculates the result before you ask the agent anything.</p>', unsafe_allow_html=True)
+    st.markdown('<p class="landing-note">Enter a Travis County home address or TCAD property ID. CompWise finds similar homes and calculates the comparison before you ask the agent anything.</p>', unsafe_allow_html=True)
     with st.form("start_case"):
-        property_id_text = st.text_input("TCAD property ID", placeholder="For example, 305366")
+        home_query = st.text_input("Home address or TCAD property ID", placeholder="For example, 3003 Menchaca Rd or 305366")
         start = st.form_submit_button("Compare this home", type="primary")
     if start:
         try:
-            property_id = int(property_id_text.strip())
-            add_case(property_id)
-            st.rerun()
+            query = home_query.strip()
+            if not query:
+                st.warning("Enter a street address or TCAD property ID.")
+            elif query.isdecimal():
+                add_case(int(query))
+                st.rerun()
+            else:
+                matches = ui.find_address_matches(cw.CON, query)
+                st.session_state.search_results = matches
+                if len(matches) == 1:
+                    add_case(matches[0]["prop_id"])
+                    st.rerun()
+                elif not matches:
+                    st.warning("No single-family home matched that address in the 2026 roll. Try the street number and name, or use the TCAD property ID.")
         except (ValueError, cw.ToolError) as exc:
-            st.error(f"Enter a valid single-family property ID from the 2026 roll. {exc}")
+            st.error(f"Could not start that case: {exc}")
+    matches = st.session_state.search_results
+    if len(matches) > 1:
+        if len(matches) > 20:
+            st.info("More than 20 homes match. Enter more of the street address to narrow the list.")
+        else:
+            st.write("Choose the correct property from the 2026 records:")
+            choices = {f"{m['address']} · {m['city'] or 'Travis County'} {m['zip'] or ''} · ID {m['prop_id']}": m["prop_id"] for m in matches}
+            selected = st.selectbox("Matching homes", list(choices))
+            if st.button("Use this home", type="primary"):
+                add_case(choices[selected])
+                st.rerun()
     st.info("Want to explore first? Open one of the five saved examples in the sidebar.")
     st.stop()
 
@@ -259,26 +347,21 @@ original = case["original"]
 st.markdown(f'<div class="case-head"><div><div class="file-no">Case file / property {subject_id}</div><h2>{escape(home["situs_address"] or "Property " + str(subject_id))}</h2></div><div class="case-stamp">TCAD · 2026</div></div>', unsafe_allow_html=True)
 st.caption(f"TCAD property ID {subject_id} · 2026 certified roll · Rules {cw.RULES.version}")
 show_result(original, "1 · Starting comparison")
-show_comps(original)
+show_comps(original, "starting")
 
 st.divider()
 st.subheader("2 · Ask about this case")
 st.write("Describe a fact that seems wrong or a physical difference in one of the listed homes. The agent checks the records before changing a comparison.")
 st.caption("Each message creates a separate review of this home's starting comparison. Earlier reviews remain below so you can compare them.")
+key = model_key()
+if not key:
+    st.info("Live agent reviews are not enabled on this site yet. You can still compare a home and explore saved reviews. The project owner can enable new questions by adding the course key to Streamlit Cloud Secrets.")
 with st.form(f"ask_{active_id}", clear_on_submit=True):
     message = st.text_area("Your question or correction", placeholder="For example: Comp 5 has a separate apartment out back.", height=95)
-    send = st.form_submit_button("Check this concern", type="primary")
+    send = st.form_submit_button("Check this concern", type="primary", disabled=not bool(key))
 
 if send:
-    key = os.environ.get("OPENAI_API_KEY", "")
-    if not key:
-        try:
-            key = st.secrets.get("OPENAI_API_KEY", "")
-        except Exception:
-            key = ""
-    if not key:
-        st.error("Add your course API key to .streamlit/secrets.toml to check a new message. Saved examples work without a key.")
-    elif not message.strip():
+    if not message.strip():
         st.error("Write a concern before checking it.")
     else:
         from openai import OpenAI
@@ -328,7 +411,7 @@ if case["reviews"]:
     if not record.get("changed"):
         st.info("The comparison is unchanged. The agent did not find a supported correction or removal.")
     with st.expander("See the revised comparable homes"):
-        show_comps(record["revised"])
+        show_comps(record["revised"], "revised")
     with st.expander("See the agent's checks and tool calls"):
         st.json(record.get("trace", []), expanded=False)
 
