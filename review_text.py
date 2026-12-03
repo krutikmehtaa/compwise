@@ -56,6 +56,11 @@ def review_message(record):
             and any(item.get("event") == "model_error"
                     and item.get("error") == "RateLimitError"
                     for item in record.get("trace", []))):
+        if any(item.get("code") == "project_spend_limit_exceeded"
+               for item in record.get("trace", [])):
+            return ("The model project's spending limit has been reached, so I could "
+                    "not check the records. Your comparison is unchanged. The project "
+                    "owner needs to restore its available budget before live reviews can resume.")
         return ("The course model service is rate-limiting this request, so I could not "
                 "check the records. Your comparison is unchanged. Please try again "
                 "later; if it keeps happening, ask the course team to check the model limit.")

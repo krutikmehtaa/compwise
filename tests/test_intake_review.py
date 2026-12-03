@@ -186,6 +186,16 @@ class IntakeReviewTests(unittest.TestCase):
                             {"tool": "finish_intake", "ok": True}]}
         self.assertEqual(review_message(record), record["message_to_homeowner"])
 
+    def test_project_spend_limit_is_not_described_as_temporary_throttling(self):
+        record = {"changed": False, "actions": [],
+                  "message_to_homeowner": "I could not complete the record check. The comparison is unchanged; please retry this concern.",
+                  "trace": [{"event": "model_error", "error": "RateLimitError",
+                             "code": "project_spend_limit_exceeded"}]}
+        message = review_message(record)
+        self.assertIn("spending limit", message)
+        self.assertIn("project owner", message)
+        self.assertNotIn("try again later", message)
+
     def test_partial_change_is_marked_provisional(self):
         record = {"system": "intake_agent", "changed": True,
                   "actions": [{"action": "correct_fact"}],

@@ -496,7 +496,7 @@ if case["reviews"]:
         if record.get("changed"):
             st.warning("The record check stopped before it finished. These revised figures are provisional and cannot be approved.")
         else:
-            st.warning("The record check did not finish. The comparison is unchanged; retry when the model service is available.")
+            st.warning("The record check did not finish. The comparison is unchanged and cannot be approved.")
     elif not record.get("changed"):
         st.info("The comparison is unchanged. The agent did not find a supported correction or removal.")
     elif record["revised"].get("tier", 0) > record["original"].get("tier", 0):
