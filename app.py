@@ -249,13 +249,13 @@ def load_saved(example_name):
 
 
 def model_key():
-    key = os.environ.get("OPENAI_API_KEY", "")
-    if key:
-        return key
     try:
-        return st.secrets.get("OPENAI_API_KEY", "")
+        key = st.secrets.get("OPENAI_API_KEY", "")
+        if key:
+            return str(key).strip()
     except (FileNotFoundError, KeyError):
-        return ""
+        pass
+    return os.environ.get("OPENAI_API_KEY", "").strip()
 
 
 if "cases" not in st.session_state:
@@ -476,6 +476,8 @@ if case["reviews"]:
                 st.caption("Earlier review · click the latest review below for its figures")
 
     record = case["reviews"][-1]
+    needs_followup = any(a.get("action") == "ask_followup" for a in record.get("actions", [])) and not record.get("changed")
+    review_complete = cw.intake_finished(record)
     st.divider()
     show_actions(record)
     st.subheader("3 · Compare the results from this review")
@@ -490,7 +492,12 @@ if case["reviews"]:
         st.metric("Adjusted comparable median", dollars(record["revised"].get("median_adjusted")))
         st.metric("Difference", percent(record["revised"].get("gap")))
         st.caption(result_title(record["revised"]))
-    if not record.get("changed"):
+    if not review_complete and not needs_followup:
+        if record.get("changed"):
+            st.warning("The record check stopped before it finished. These revised figures are provisional and cannot be approved.")
+        else:
+            st.warning("The record check did not finish. The comparison is unchanged; retry when the model service is available.")
+    elif not record.get("changed"):
         st.info("The comparison is unchanged. The agent did not find a supported correction or removal.")
     elif record["revised"].get("tier", 0) > record["original"].get("tier", 0):
         st.info("The review left too few matches in the original search tier, so CompWise widened the search. This can add replacement homes even after one is removed.")
@@ -500,11 +507,10 @@ if case["reviews"]:
         st.json(record.get("trace", []), expanded=False)
 
     st.subheader("4 · Review the draft")
-    needs_followup = any(a.get("action") == "ask_followup" for a in record.get("actions", [])) and not record.get("changed")
     if needs_followup:
         st.info("The agent needs a more specific concern before this review can be approved. Use the message box above to check a clearer version.")
     approved = record.get("approval", {}).get("status") == "approved"
-    if st.button("Approve for download", disabled=needs_followup or approved):
+    if st.button("Approve for download", disabled=needs_followup or not review_complete or approved):
         try:
             cw.approve_intake(record)
             approved = True

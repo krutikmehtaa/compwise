@@ -38,6 +38,10 @@ def reconcile_review(record, subject):
 
 def review_message(record):
     note = str(record.get("message_to_homeowner") or "").strip()
+    if (record.get("changed") and record.get("system") == "intake_agent"
+            and not cw.intake_finished(record)):
+        return ("The record check stopped before it finished. A provisional comparison "
+                "is shown below, but it is not ready for approval.")
     if record.get("changed"):
         contradictory = ("no change was made", "result has not been changed",
                          "comparison is unchanged")

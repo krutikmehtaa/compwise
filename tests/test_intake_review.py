@@ -1,4 +1,5 @@
 import unittest
+from types import SimpleNamespace
 
 import compwise_runtime as cw
 from review_text import reconcile_review, review_message, should_follow_up
@@ -43,7 +44,12 @@ class RateLimitedModel:
 
 
 class RateLimitError(Exception):
-    pass
+    def __init__(self, message):
+        super().__init__(message)
+        self.status_code = 429
+        self.body = {"error": {"code": "rate_limit_exceeded", "type": "rate_limit_error"}}
+        self.request_id = "req_test123"
+        self.response = SimpleNamespace(headers={"retry-after": "60"})
 
 
 class IntakeReviewTests(unittest.TestCase):
@@ -138,6 +144,8 @@ class IntakeReviewTests(unittest.TestCase):
         self.assertEqual(record["actions"][0]["prop_id"], 305200)
         self.assertEqual(record["actions"][0]["code"], "R6")
         self.assertNotIn(305200, record["revised"]["comps"])
+        self.assertTrue(cw.intake_finished(record))
+        self.assertEqual(cw.approve_intake(record)["approval"]["status"], "approved")
 
     def test_named_comp_cannot_be_deferred_without_a_record_check(self):
         model = ScriptedModel([
@@ -161,6 +169,12 @@ class IntakeReviewTests(unittest.TestCase):
         self.assertEqual(record["original"], record["revised"])
         self.assertEqual(model.calls, 1)
         self.assertEqual(len(record["trace"]), 1)
+        self.assertEqual(record["trace"][0]["code"], "rate_limit_exceeded")
+        self.assertEqual(record["trace"][0]["request_id"], "req_test123")
+        self.assertEqual(record["trace"][0]["retry_after"], "60")
+        self.assertFalse(cw.intake_finished(record))
+        with self.assertRaisesRegex(ValueError, "did not finish"):
+            cw.approve_intake(record)
         self.assertIn("rate-limiting", review_message(record))
         self.assertIn("unchanged", review_message(record))
         self.assertNotIn("retry this concern", review_message(record))
@@ -171,6 +185,15 @@ class IntakeReviewTests(unittest.TestCase):
                   "trace": [{"event": "model_error", "error": "RateLimitError"},
                             {"tool": "finish_intake", "ok": True}]}
         self.assertEqual(review_message(record), record["message_to_homeowner"])
+
+    def test_partial_change_is_marked_provisional(self):
+        record = {"system": "intake_agent", "changed": True,
+                  "actions": [{"action": "correct_fact"}],
+                  "message_to_homeowner": "I updated the comparison.",
+                  "trace": [{"tool": "correct_fact", "ok": True}]}
+        self.assertIn("provisional", review_message(record))
+        with self.assertRaisesRegex(ValueError, "did not finish"):
+            cw.approve_intake(record)
 
 
 if __name__ == "__main__":

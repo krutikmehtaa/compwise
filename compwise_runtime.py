@@ -1091,7 +1091,22 @@ def run_intake(subject_id, message, model=None, *, max_turns=10, save_path=None)
             action = model.turn(state, INTAKE_TOOLS)
         except Exception as exc:
             errors += 1
-            trace.append({'event': 'model_error', 'error': type(exc).__name__})
+            error_event = {'event': 'model_error', 'error': type(exc).__name__}
+            body = getattr(exc, 'body', None)
+            detail = body.get('error', body) if isinstance(body, dict) else None
+            if isinstance(detail, dict):
+                for field in ('code', 'type'):
+                    value = detail.get(field)
+                    if isinstance(value, str) and re.fullmatch('[A-Za-z0-9_-]{1,64}', value):
+                        error_event[field] = value
+            request_id = getattr(exc, 'request_id', None)
+            if isinstance(request_id, str) and re.fullmatch('[A-Za-z0-9_-]{1,100}', request_id):
+                error_event['request_id'] = request_id
+            headers = getattr(getattr(exc, 'response', None), 'headers', {})
+            retry_after = headers.get('retry-after') if hasattr(headers, 'get') else None
+            if isinstance(retry_after, str) and re.fullmatch('[0-9]{1,5}', retry_after):
+                error_event['retry_after'] = retry_after
+            trace.append(error_event)
             if getattr(exc, 'status_code', None) == 429 or type(exc).__name__ == 'RateLimitError':
                 break
             if errors >= 3:
@@ -1199,10 +1214,18 @@ def keyword_intake(subject_id, message):
         actions.append(dict(action='ask_followup', question='Which comparable home, and what is different about it?'))
     return dict(system='keyword_baseline', subject_prop_id=int(subject_id), message=message, actions=actions)
 
+def intake_finished(rec):
+    """Only a completed model review can be approved as checked evidence."""
+    if rec.get('system') != 'intake_agent':
+        return True
+    return any((t.get('tool') == 'finish_intake' and t.get('ok') for t in rec.get('trace', [])))
+
 def approve_intake(rec, who='homeowner'):
     """Human-in-the-loop step: the homeowner approves the revised result; nothing is filed."""
     if any((a['action'] == 'ask_followup' for a in rec['actions'])) and (not rec['changed']):
         raise ValueError('answer the follow-up question before approving')
+    if not intake_finished(rec):
+        raise ValueError('the record check did not finish; retry before approving')
     rec['approval'] = {'status': 'approved', 'by': who, 'at': datetime.now(timezone.utc).isoformat()}
     return rec
 
