@@ -192,7 +192,7 @@ def show_comps(result, key_prefix, include_map=True):
     addresses = {subject_id: subject["situs_address"]}
     table_rows = [{
         "Home": "Your home", "Address": subject["situs_address"],
-        "TCAD property ID": f"https://travis.prodigycad.com/property-search#{subject_id}",
+        "TCAD property ID": ui.tcad_property_url(subject_id, cw.DATA_YEAR),
         "Area (sq ft)": subject.get("living_area"), "Year built": subject.get("yr_built"),
         "Recorded value": dollars(subject.get("market_value")),
         "Land adjustment": "—", "Size adjustment": "—", "Age adjustment": "—",
@@ -203,7 +203,7 @@ def show_comps(result, key_prefix, include_map=True):
         addresses[int(row["prop_id"])] = home["situs_address"]
         table_rows.append({
             "Home": f"Comp {i}", "Address": home["situs_address"],
-            "TCAD property ID": f"https://travis.prodigycad.com/property-search#{row['prop_id']}",
+            "TCAD property ID": ui.tcad_property_url(row["prop_id"], cw.DATA_YEAR),
             "Area (sq ft)": home["living_area"], "Year built": home["yr_built"],
             "Recorded value": dollars(row.get("market_value")),
             "Land adjustment": dollars(row.get("adj_land")),
@@ -215,10 +215,10 @@ def show_comps(result, key_prefix, include_map=True):
     data = pd.DataFrame(table_rows)
     st.dataframe(data, hide_index=True, width="stretch", column_config={
         "TCAD property ID": st.column_config.LinkColumn(
-            "TCAD property ID", display_text=r"#(\d+)$",
-            help="Opens TCAD's official property search. Paste this ID into its search box to see the record."),
+            "TCAD property ID", display_text=r"/property-detail/(\d+)/2026$",
+            help="Opens this property's 2026 record in TCAD's public portal."),
     })
-    st.caption("Flags call attention to a difference; they do not automatically disqualify a home. F1: total adjustments exceed 25% of its value. F2: condition differs from your home. F3: other structures differ materially. A dash means no flag. Click a property ID to open TCAD's official search, then paste the ID to view its record.")
+    st.caption("Flags call attention to a difference; they do not automatically disqualify a home. F1: total adjustments exceed 25% of its value. F2: condition differs from your home. F3: other structures differ materially. A dash means no flag. Click a property ID to open that home's 2026 TCAD record.")
     st.caption("Source: Travis Central Appraisal District 2026 certified roll. Property IDs identify the records behind the figures.")
     if include_map:
         show_parcel_map(subject_id, comp_rows, addresses, key_prefix)
@@ -388,7 +388,7 @@ subject_id = case["subject_id"]
 home = cw.get_home(subject_id)
 original = case["original"]
 st.markdown(f'<div class="case-head"><div><div class="file-no">Case file / property {subject_id}</div><h2>{escape(home["situs_address"] or "Property " + str(subject_id))}</h2></div><div class="case-stamp">TCAD · 2026</div></div>', unsafe_allow_html=True)
-st.caption(f"TCAD property ID {subject_id} · 2026 certified roll · Rules {cw.RULES.version}")
+st.caption(f"TCAD property ID [{subject_id}]({ui.tcad_property_url(subject_id, cw.DATA_YEAR)}) · 2026 certified roll · Rules {cw.RULES.version}")
 show_result(original, "1 · Starting comparison")
 show_comps(original, "starting")
 

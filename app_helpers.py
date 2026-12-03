@@ -20,6 +20,11 @@ STREET_SUFFIXES = {
 }
 
 
+def tcad_property_url(prop_id: int, year: int = 2026) -> str:
+    """Link to the selected property and appraisal year in TCAD's public portal."""
+    return f"https://travis.prodigycad.com/property-detail/{int(prop_id)}/{int(year)}"
+
+
 def normalize_address(text: str) -> str:
     """Use the street portion and TCAD-style suffixes for a predictable lookup."""
     street = text.split(",", 1)[0].upper()
