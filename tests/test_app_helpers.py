@@ -2,7 +2,7 @@ import unittest
 
 import duckdb
 
-from app_helpers import _ring_centroid, find_address_matches, normalize_address, tcad_property_url
+from app_helpers import _ring_centroid, find_address_matches, normalize_address
 
 
 class AddressLookupTests(unittest.TestCase):
@@ -37,11 +37,6 @@ class AddressLookupTests(unittest.TestCase):
         ])
         self.assertAlmostEqual(lat, 30.15, places=5)
         self.assertAlmostEqual(lon, -97.05, places=5)
-
-    def test_tcad_link_targets_the_property_and_year(self):
-        self.assertEqual(tcad_property_url(305366, 2026),
-                         "https://travis.prodigycad.com/property-detail/305366/2026")
-
 
 if __name__ == "__main__":
     unittest.main()

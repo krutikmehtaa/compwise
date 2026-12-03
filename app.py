@@ -87,6 +87,10 @@ def percent(value):
     return "—" if value is None else f"{value * 100:+.1f}%"
 
 
+def tcad_property_url(prop_id):
+    return f"https://travis.prodigycad.com/property-detail/{int(prop_id)}/{cw.DATA_YEAR}"
+
+
 def result_title(result):
     outcome = result.get("outcome")
     if outcome == "case":
@@ -192,7 +196,7 @@ def show_comps(result, key_prefix, include_map=True):
     addresses = {subject_id: subject["situs_address"]}
     table_rows = [{
         "Home": "Your home", "Address": subject["situs_address"],
-        "TCAD property ID": ui.tcad_property_url(subject_id, cw.DATA_YEAR),
+        "TCAD property ID": tcad_property_url(subject_id),
         "Area (sq ft)": subject.get("living_area"), "Year built": subject.get("yr_built"),
         "Recorded value": dollars(subject.get("market_value")),
         "Land adjustment": "—", "Size adjustment": "—", "Age adjustment": "—",
@@ -203,7 +207,7 @@ def show_comps(result, key_prefix, include_map=True):
         addresses[int(row["prop_id"])] = home["situs_address"]
         table_rows.append({
             "Home": f"Comp {i}", "Address": home["situs_address"],
-            "TCAD property ID": ui.tcad_property_url(row["prop_id"], cw.DATA_YEAR),
+            "TCAD property ID": tcad_property_url(row["prop_id"]),
             "Area (sq ft)": home["living_area"], "Year built": home["yr_built"],
             "Recorded value": dollars(row.get("market_value")),
             "Land adjustment": dollars(row.get("adj_land")),
@@ -388,7 +392,7 @@ subject_id = case["subject_id"]
 home = cw.get_home(subject_id)
 original = case["original"]
 st.markdown(f'<div class="case-head"><div><div class="file-no">Case file / property {subject_id}</div><h2>{escape(home["situs_address"] or "Property " + str(subject_id))}</h2></div><div class="case-stamp">TCAD · 2026</div></div>', unsafe_allow_html=True)
-st.caption(f"TCAD property ID [{subject_id}]({ui.tcad_property_url(subject_id, cw.DATA_YEAR)}) · 2026 certified roll · Rules {cw.RULES.version}")
+st.caption(f"TCAD property ID [{subject_id}]({tcad_property_url(subject_id)}) · 2026 certified roll · Rules {cw.RULES.version}")
 show_result(original, "1 · Starting comparison")
 show_comps(original, "starting")
 
