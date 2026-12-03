@@ -47,8 +47,11 @@ def review_message(record):
         return note
     # A failed model call never checked the records. Show the real reason instead of
     # presenting the generic fallback as a completed review.
-    if any(item.get("event") == "model_error" and item.get("error") == "RateLimitError"
-           for item in record.get("trace", [])):
+    if (note.startswith("I could not complete the record check")
+            and not record.get("actions")
+            and any(item.get("event") == "model_error"
+                    and item.get("error") == "RateLimitError"
+                    for item in record.get("trace", []))):
         return ("The course model service is rate-limiting this request, so I could not "
                 "check the records. Your comparison is unchanged. Please try again "
                 "later; if it keeps happening, ask the course team to check the model limit.")

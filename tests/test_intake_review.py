@@ -165,6 +165,13 @@ class IntakeReviewTests(unittest.TestCase):
         self.assertIn("unchanged", review_message(record))
         self.assertNotIn("retry this concern", review_message(record))
 
+    def test_earlier_rate_limit_does_not_hide_a_completed_answer(self):
+        record = {"changed": False, "actions": [{"action": "decline_request"}],
+                  "message_to_homeowner": "The records do not support removing this home.",
+                  "trace": [{"event": "model_error", "error": "RateLimitError"},
+                            {"tool": "finish_intake", "ok": True}]}
+        self.assertEqual(review_message(record), record["message_to_homeowner"])
+
 
 if __name__ == "__main__":
     unittest.main()
