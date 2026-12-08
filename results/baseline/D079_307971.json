@@ -1,0 +1,178 @@
+{
+  "subject_prop_id": 307971,
+  "address": "2702  CARNARVON LN",
+  "hood_cd": "K5000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 2,
+  "comps": [
+    287390,
+    307946,
+    287401,
+    286622,
+    286694,
+    307102,
+    286598,
+    307949,
+    307080,
+    286586,
+    307113,
+    286689
+  ],
+  "market_value": 460353.0,
+  "median_adjusted": 475666.0,
+  "gap": -0.03326360423414206,
+  "comparison": [
+    {
+      "prop_id": 287390,
+      "market_value": 415993.0,
+      "adj_land": 7437.0,
+      "adj_size": 2355,
+      "adj_age": 8615,
+      "adjusted_value": 434400.0,
+      "gross_pct": 4.4,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 307946,
+      "market_value": 441446.0,
+      "adj_land": 3216.0,
+      "adj_size": 3558,
+      "adj_age": 5772,
+      "adjusted_value": 453992.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 287401,
+      "market_value": 550699.0,
+      "adj_land": 1245.0,
+      "adj_size": -8557,
+      "adj_age": 15095,
+      "adjusted_value": 558482.0,
+      "gross_pct": 4.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 286622,
+      "market_value": 567253.0,
+      "adj_land": -74697.0,
+      "adj_size": -6748,
+      "adj_age": 11532,
+      "adjusted_value": 497340.0,
+      "gross_pct": 16.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 286694,
+      "market_value": 516920.0,
+      "adj_land": 414.0,
+      "adj_size": 8193,
+      "adj_age": 17358,
+      "adjusted_value": 542885.0,
+      "gross_pct": 5.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 307102,
+      "market_value": 492752.0,
+      "adj_land": 3419.0,
+      "adj_size": 8388,
+      "adj_age": 7832,
+      "adjusted_value": 512391.0,
+      "gross_pct": 4.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 286598,
+      "market_value": 518573.0,
+      "adj_land": -7340.0,
+      "adj_size": 9034,
+      "adj_age": 14761,
+      "adjusted_value": 535028.0,
+      "gross_pct": 6.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 307949,
+      "market_value": 427906.0,
+      "adj_land": 4257.0,
+      "adj_size": 5899,
+      "adj_age": 5272,
+      "adjusted_value": 443334.0,
+      "gross_pct": 3.6,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 307080,
+      "market_value": 522190.0,
+      "adj_land": 1748.0,
+      "adj_size": 12175,
+      "adj_age": 8943,
+      "adjusted_value": 545056.0,
+      "gross_pct": 4.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 286586,
+      "market_value": 424938.0,
+      "adj_land": 9521.0,
+      "adj_size": 7478,
+      "adj_age": 9387,
+      "adjusted_value": 451324.0,
+      "gross_pct": 6.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 307113,
+      "market_value": 429765.0,
+      "adj_land": 2722.0,
+      "adj_size": 7541,
+      "adj_age": 7928,
+      "adjusted_value": 447956.0,
+      "gross_pct": 4.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 286689,
+      "market_value": 423938.0,
+      "adj_land": 9470.0,
+      "adj_size": 8031,
+      "adj_age": 9313,
+      "adjusted_value": 450752.0,
+      "gross_pct": 6.3,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 5,
+      "usable": 5
+    },
+    {
+      "tier": 2,
+      "found": 27,
+      "usable": 26
+    }
+  ],
+  "seconds": 0.09
+}

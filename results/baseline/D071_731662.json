@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 731662,
+  "address": "8905  MILTON LEASE DR",
+  "hood_cd": "H0910",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    587481,
+    587484,
+    587488,
+    587499,
+    731554,
+    731580,
+    731587,
+    731590,
+    731597,
+    731626,
+    731657,
+    731659
+  ],
+  "market_value": 309504.0,
+  "median_adjusted": 299357.0,
+  "gap": 0.03278471360628619,
+  "comparison": [
+    {
+      "prop_id": 587481,
+      "market_value": 284843.0,
+      "adj_land": 1987.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 286830.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 587484,
+      "market_value": 284843.0,
+      "adj_land": 1987.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 286830.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 587488,
+      "market_value": 298309.0,
+      "adj_land": 1032.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 299341.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 587499,
+      "market_value": 285023.0,
+      "adj_land": -1383.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 283640.0,
+      "gross_pct": 0.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 731554,
+      "market_value": 312984.0,
+      "adj_land": -3353.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 309631.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 731580,
+      "market_value": 314610.0,
+      "adj_land": -498.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 314112.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 731587,
+      "market_value": 289683.0,
+      "adj_land": 1974.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 291657.0,
+      "gross_pct": 0.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 731590,
+      "market_value": 297398.0,
+      "adj_land": 1975.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 299373.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 731597,
+      "market_value": 307714.0,
+      "adj_land": 1916.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 309630.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 731626,
+      "market_value": 308968.0,
+      "adj_land": 708.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 309676.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 731657,
+      "market_value": 311120.0,
+      "adj_land": -1062.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 310058.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 731659,
+      "market_value": 286757.0,
+      "adj_land": -612.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 286145.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 277,
+      "usable": 273
+    }
+  ],
+  "seconds": 0.11
+}

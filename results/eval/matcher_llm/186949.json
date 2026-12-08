@@ -1,0 +1,206 @@
+{
+  "subject_prop_id": 186949,
+  "address": "18904  WHITE RIM TRL",
+  "hood_cd": "T2100",
+  "outcome": "case",
+  "reason": null,
+  "tier": 3,
+  "comps": [
+    186997,
+    186994,
+    459362,
+    182130,
+    186980
+  ],
+  "market_value": 644294.0,
+  "median_adjusted": 606566.0,
+  "gap": 0.058557118334176636,
+  "comparison": [
+    {
+      "prop_id": 186997,
+      "market_value": 614749.0,
+      "adj_land": -76636.0,
+      "adj_size": -2868,
+      "adj_age": 63254,
+      "adjusted_value": 598499.0,
+      "gross_pct": 23.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186994,
+      "market_value": 661752.0,
+      "adj_land": -25196.0,
+      "adj_size": -27816,
+      "adj_age": 8294,
+      "adjusted_value": 617034.0,
+      "gross_pct": 9.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 459362,
+      "market_value": 673647.0,
+      "adj_land": -101778.0,
+      "adj_size": -28959,
+      "adj_age": 31502,
+      "adjusted_value": 574412.0,
+      "gross_pct": 24.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 182130,
+      "market_value": 585915.0,
+      "adj_land": 47293.0,
+      "adj_size": -39606,
+      "adj_age": 20568,
+      "adjusted_value": 614170.0,
+      "gross_pct": 18.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186980,
+      "market_value": 849784.0,
+      "adj_land": -186021.0,
+      "adj_size": -48359,
+      "adj_age": -8838,
+      "adjusted_value": 606566.0,
+      "gross_pct": 28.6,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 499177,
+      "market_value": 427696.0,
+      "adj_land": 121844.0,
+      "adj_size": 65231,
+      "adj_age": 13108,
+      "adjusted_value": 627879.0,
+      "gross_pct": 46.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": "R10"
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 1,
+      "usable": 1
+    },
+    {
+      "tier": 2,
+      "found": 4,
+      "usable": 4
+    },
+    {
+      "tier": 3,
+      "found": 6,
+      "usable": 6
+    },
+    {
+      "sensitivity": 0.857,
+      "stands": true
+    }
+  ],
+  "seconds": 15.73,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 186949,
+    "address": "18904  WHITE RIM TRL",
+    "neighborhood": "T2100",
+    "living_area_sqft": 1530.0,
+    "year_built": 2012,
+    "tcad_market_value": 644294.0,
+    "outcome": "case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 3,
+    "median_adjusted_value": 606566.0,
+    "gap_pct": 5.9,
+    "comparables": [
+      {
+        "prop_id": 186997,
+        "market_value": 614749.0,
+        "adj_land": -76636.0,
+        "adj_size": -2868,
+        "adj_age": 63254,
+        "adjusted_value": 598499.0,
+        "gross_pct": 23.2,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 186994,
+        "market_value": 661752.0,
+        "adj_land": -25196.0,
+        "adj_size": -27816,
+        "adj_age": 8294,
+        "adjusted_value": 617034.0,
+        "gross_pct": 9.3,
+        "flags": []
+      },
+      {
+        "prop_id": 459362,
+        "market_value": 673647.0,
+        "adj_land": -101778.0,
+        "adj_size": -28959,
+        "adj_age": 31502,
+        "adjusted_value": 574412.0,
+        "gross_pct": 24.1,
+        "flags": []
+      },
+      {
+        "prop_id": 182130,
+        "market_value": 585915.0,
+        "adj_land": 47293.0,
+        "adj_size": -39606,
+        "adj_age": 20568,
+        "adjusted_value": 614170.0,
+        "gross_pct": 18.3,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 186980,
+        "market_value": 849784.0,
+        "adj_land": -186021.0,
+        "adj_size": -48359,
+        "adj_age": -8838,
+        "adjusted_value": 606566.0,
+        "gross_pct": 28.6,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      }
+    ],
+    "sensitivity": {
+      "reruns": 7,
+      "pct_keeping_5pct_gap": 86,
+      "lowest_gap_pct": 2.1
+    }
+  },
+  "summary": "Based on a finished CompWise unequal-appraisal comparison using 2026 TCAD records, the subject property (ID 186949) at 18904 WHITE RIM TRL in neighborhood T2100 has a TCAD market value of 644294.0. The median adjusted value is 606566.0, and the reported gap is 5.9%. The subject's value is out of line with similar homes, yielding a \"case\" outcome. Comparables show adjusted values such as prop_id 186997 with adjusted value 598499.0, prop_id 186994 with adjusted value 617034.0, and prop_id 182130 with adjusted value 614170.0. Another relevant comparable, prop_id 459362, has adjusted value 574412.0, and prop_id 186980 has adjusted value 606566.0. Overall, the range of adjusted values among these comparables supports that the subject's 644294.0 market value is not aligned with typical adjusted values for similar homes. These figures come from 2026 TCAD records.",
+  "summary_outcome": "case",
+  "model_calls": 1,
+  "input_tokens": 706,
+  "output_tokens": 2945
+}

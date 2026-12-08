@@ -1,0 +1,223 @@
+{
+  "subject_id": 307708,
+  "rules_version": "1.0",
+  "data_year": 2026,
+  "subject_profile": {
+    "prop_id": 307708,
+    "hood_cd": "K3009",
+    "class_cd": "R4",
+    "condition_cd": "A",
+    "living_area": 3589.0,
+    "yr_built": 2022,
+    "lot_sqft": 9805.0,
+    "baths": 4.0,
+    "has_pool": false,
+    "n_main_buildings": 1,
+    "n_second_units": 0,
+    "pct_complete": 100.0,
+    "ineligible_codes": []
+  },
+  "subject_value_context": {
+    "market_value": 1421491.0,
+    "appraised_value": 1421491.0
+  },
+  "limits": {
+    "max_model_turns": 24,
+    "max_tool_calls": 32,
+    "max_seconds": 120,
+    "max_errors": 3
+  },
+  "status": "awaiting_homeowner_review",
+  "outcome": "abstain",
+  "reason": "A1",
+  "model_turns": 4,
+  "tool_calls": 4,
+  "errors_in_row": 0,
+  "searched": {
+    "1": {
+      "found": 1,
+      "usable": 1,
+      "ranked_ids": [
+        956547
+      ]
+    }
+  },
+  "seen": {
+    "956547": {
+      "prop_id": 956547,
+      "hood_cd": "K3009",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3844.0,
+      "yr_built": 2023,
+      "lot_sqft": 10569.0,
+      "baths": 0.0,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    }
+  },
+  "inspected": [],
+  "decisions": {
+    "956547": {
+      "decision": "keep",
+      "code": "",
+      "note": "Ordinary keep; close match on living area, lot size, hood, and year built; has pool; pct_complete equal 100%. Baths differ (4 vs 0) but still within acceptable field variance for Tier 1."
+    }
+  },
+  "comparison": {
+    "rows": [
+      {
+        "prop_id": 956547,
+        "market_value": 1517613.0,
+        "adj_land": -7166.0,
+        "adj_size": -72956,
+        "adj_age": -10998,
+        "adjusted_value": 1426493.0,
+        "gross_pct": 6.0,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      }
+    ],
+    "kept": [
+      956547
+    ],
+    "indicated_value": 1426493.0,
+    "gap": -0.0035188404288173476,
+    "subject_prop_id": 307708,
+    "subject_market_value": 1421491.0,
+    "outcome": "abstain",
+    "reason": "A1",
+    "source": "every figure comes from homes.<column> for the prop_id on its row"
+  },
+  "sensitivity": null,
+  "review_variant": null,
+  "approved_at": null,
+  "corrections": [],
+  "prior_result": null,
+  "model_usage": {
+    "calls": 4,
+    "input_tokens": 8833,
+    "output_tokens": 2324
+  },
+  "elapsed_seconds": 15.462,
+  "trace": [
+    {
+      "tool": "search_roll",
+      "arguments": {
+        "subject_prop_id": 307708,
+        "tier": 1
+      },
+      "ok": true,
+      "result": {
+        "subject_prop_id": 307708,
+        "filters": {
+          "tier": 1,
+          "hood_cd": "K3009",
+          "class_cd": "R4",
+          "conditions": [
+            "A"
+          ],
+          "area_min": 3230,
+          "area_max": 3948,
+          "year_min": 2017,
+          "year_max": 2027
+        },
+        "n_found": 1,
+        "candidates": [
+          {
+            "prop_id": 956547,
+            "hood_cd": "K3009",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3844.0,
+            "yr_built": 2023,
+            "lot_sqft": 10569.0,
+            "baths": 0.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          }
+        ],
+        "n_usable": 1
+      }
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 956547,
+            "decision": "keep",
+            "code": "",
+            "note": "Ordinary keep; close match on living area, lot size, hood, and year built; has pool; pct_complete equal 100%. Baths differ (4 vs 0) but still within acceptable field variance for Tier 1."
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 956547,
+            "decision": "keep",
+            "code": "",
+            "note": "Ordinary keep; close match on living area, lot size, hood, and year built; has pool; pct_complete equal 100%. Baths differ (4 vs 0) but still within acceptable field variance for Tier 1."
+          }
+        ]
+      }
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 307708,
+        "comp_prop_ids": [
+          956547
+        ]
+      },
+      "ok": true,
+      "result": {
+        "rows": [
+          {
+            "prop_id": 956547,
+            "market_value": 1517613.0,
+            "adj_land": -7166.0,
+            "adj_size": -72956,
+            "adj_age": -10998,
+            "adjusted_value": 1426493.0,
+            "gross_pct": 6.0,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          }
+        ],
+        "kept": [
+          956547
+        ],
+        "indicated_value": 1426493.0,
+        "gap": -0.0035188404288173476,
+        "subject_prop_id": 307708,
+        "subject_market_value": 1421491.0,
+        "outcome": "abstain",
+        "reason": "A1",
+        "source": "every figure comes from homes.<column> for the prop_id on its row"
+      }
+    },
+    {
+      "tool": "finish_case",
+      "arguments": {},
+      "ok": true,
+      "result": {
+        "outcome": "abstain",
+        "reason": "A1",
+        "status": "awaiting_homeowner_review"
+      }
+    }
+  ]
+}

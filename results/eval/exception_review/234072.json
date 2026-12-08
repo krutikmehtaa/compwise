@@ -1,0 +1,227 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 234072,
+  "address": "7501  CARRIAGE DR",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    }
+  ],
+  "queue": [
+    235372
+  ],
+  "decisions": {
+    "235372": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Candidate 235372 has an ADU (second living unit) on the property: main dwelling ~1193 sf plus an ADU of ~384 sf (1st floor) built 2017, plus attached garage ~192 sf. This is a second living unit with kitchen/bath/HVAC that would affect comparability to the subject (single-family).",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 235372
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 235372
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 235372,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Candidate 235372 has an ADU (second living unit) on the property: main dwelling ~1193 sf plus an ADU of ~384 sf (1st floor) built 2017, plus attached garage ~192 sf. This is a second living unit with kitchen/bath/HVAC that would affect comparability to the subject (single-family)."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    233869,
+    231468,
+    230137,
+    235381,
+    233898,
+    233901,
+    233904,
+    230176,
+    231460,
+    231432,
+    232553,
+    232375
+  ],
+  "comparison": [
+    {
+      "prop_id": 233869,
+      "market_value": 366198.0,
+      "adj_land": 1669.0,
+      "adj_size": 0,
+      "adj_age": 2401,
+      "adjusted_value": 370268.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 231468,
+      "market_value": 338657.0,
+      "adj_land": 32399.0,
+      "adj_size": -308,
+      "adj_age": -4929,
+      "adjusted_value": 365819.0,
+      "gross_pct": 11.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230137,
+      "market_value": 352768.0,
+      "adj_land": 6805.0,
+      "adj_size": -372,
+      "adj_age": 0,
+      "adjusted_value": 359201.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235381,
+      "market_value": 314681.0,
+      "adj_land": 114.0,
+      "adj_size": -223,
+      "adj_age": 0,
+      "adjusted_value": 314572.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233898,
+      "market_value": 344707.0,
+      "adj_land": -15813.0,
+      "adj_size": 272,
+      "adj_age": 811,
+      "adjusted_value": 329977.0,
+      "gross_pct": 4.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233901,
+      "market_value": 354082.0,
+      "adj_land": 6201.0,
+      "adj_size": -375,
+      "adj_age": 1125,
+      "adjusted_value": 361033.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233904,
+      "market_value": 367333.0,
+      "adj_land": 12008.0,
+      "adj_size": -438,
+      "adj_age": 1315,
+      "adjusted_value": 380218.0,
+      "gross_pct": 3.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 230176,
+      "market_value": 325207.0,
+      "adj_land": 34591.0,
+      "adj_size": 376,
+      "adj_age": 4479,
+      "adjusted_value": 364653.0,
+      "gross_pct": 12.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 231460,
+      "market_value": 346002.0,
+      "adj_land": 29598.0,
+      "adj_size": 536,
+      "adj_age": -2556,
+      "adjusted_value": 373580.0,
+      "gross_pct": 9.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 231432,
+      "market_value": 338183.0,
+      "adj_land": 30136.0,
+      "adj_size": 506,
+      "adj_age": -4820,
+      "adjusted_value": 364005.0,
+      "gross_pct": 10.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232553,
+      "market_value": 309251.0,
+      "adj_land": 11976.0,
+      "adj_size": -366,
+      "adj_age": -1468,
+      "adjusted_value": 319393.0,
+      "gross_pct": 4.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232375,
+      "market_value": 366208.0,
+      "adj_land": 6088.0,
+      "adj_size": -724,
+      "adj_age": -2489,
+      "adjusted_value": 369083.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 364329.0,
+  "gap": -0.0032438297016943365,
+  "market_value": 363151.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 4,
+  "input_tokens": 9843,
+  "output_tokens": 1870,
+  "seconds": 11.46
+}

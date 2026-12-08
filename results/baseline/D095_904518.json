@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 904518,
+  "address": "4008  GILDAS PATH",
+  "hood_cd": "A7200",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    904511,
+    914422,
+    914425,
+    843712,
+    874462,
+    874719,
+    844765,
+    844768,
+    844779,
+    844783,
+    860334,
+    874678
+  ],
+  "market_value": 408006.0,
+  "median_adjusted": 392058.0,
+  "gap": 0.039087660475581244,
+  "comparison": [
+    {
+      "prop_id": 904511,
+      "market_value": 409214.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 409214.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 914422,
+      "market_value": 405691.0,
+      "adj_land": -3260.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 402431.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 914425,
+      "market_value": 401380.0,
+      "adj_land": -3260.0,
+      "adj_size": 0,
+      "adj_age": 3226,
+      "adjusted_value": 401346.0,
+      "gross_pct": 1.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 843712,
+      "market_value": 352786.0,
+      "adj_land": 2250.0,
+      "adj_size": 1425,
+      "adj_age": 13977,
+      "adjusted_value": 370438.0,
+      "gross_pct": 5.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 874462,
+      "market_value": 399891.0,
+      "adj_land": -486.0,
+      "adj_size": 2149,
+      "adj_age": 12956,
+      "adjusted_value": 414510.0,
+      "gross_pct": 3.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 874719,
+      "market_value": 344131.0,
+      "adj_land": 6000.0,
+      "adj_size": 2956,
+      "adj_age": 8239,
+      "adjusted_value": 361326.0,
+      "gross_pct": 5.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 844765,
+      "market_value": 371942.0,
+      "adj_land": -696.0,
+      "adj_size": -3263,
+      "adj_age": 14787,
+      "adjusted_value": 382770.0,
+      "gross_pct": 5.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 844768,
+      "market_value": 386482.0,
+      "adj_land": 3312.0,
+      "adj_size": -3468,
+      "adj_age": 15715,
+      "adjusted_value": 402041.0,
+      "gross_pct": 5.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 844779,
+      "market_value": 371942.0,
+      "adj_land": -696.0,
+      "adj_size": -3263,
+      "adj_age": 14787,
+      "adjusted_value": 382770.0,
+      "gross_pct": 5.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 844783,
+      "market_value": 354154.0,
+      "adj_land": 1452.0,
+      "adj_size": -3090,
+      "adj_age": 14005,
+      "adjusted_value": 366521.0,
+      "gross_pct": 5.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 860334,
+      "market_value": 385079.0,
+      "adj_land": 6000.0,
+      "adj_size": 3888,
+      "adj_age": 12623,
+      "adjusted_value": 407590.0,
+      "gross_pct": 5.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 874678,
+      "market_value": 354926.0,
+      "adj_land": -1026.0,
+      "adj_size": 3430,
+      "adj_age": 11136,
+      "adjusted_value": 368466.0,
+      "gross_pct": 4.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 171,
+      "usable": 171
+    }
+  ],
+  "seconds": 0.07
+}

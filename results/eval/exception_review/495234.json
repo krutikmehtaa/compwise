@@ -1,0 +1,273 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 495234,
+  "address": "120  RIVER HILLS RD #4",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "case",
+      "reason": null,
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "case",
+      "reason": null,
+      "tier": 1
+    }
+  ],
+  "queue": [
+    495292,
+    375098
+  ],
+  "decisions": {
+    "495292": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Contains ADU (second living unit) per improvements: ADU 1st floor 606 sq ft and 2nd floor 466 sq ft with separate bathroom and HVAC; subject has no second units; not a standard single-family comparable.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    },
+    "375098": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "ADU present (second dwelling) per improvements: 1st-floor ADU 354 sq ft with its own porch; not a standard single-family comparable.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 495292,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Second living unit present (n_second_units: 1) with floor area around 5,061 sq ft and separate kitchen/bath/HVAC; not a standard single-family comparable."
+      },
+      "ok": false,
+      "error": "inspect 495292 with get_improvements or get_land before deciding"
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 495292
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 495292
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 495292,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Contains ADU (second living unit) per improvements: ADU 1st floor 606 sq ft and 2nd floor 466 sq ft with separate bathroom and HVAC; subject has no second units; not a standard single-family comparable."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 375098
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 375098
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 375098,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "ADU present (second dwelling) per improvements: 1st-floor ADU 354 sq ft with its own porch; not a standard single-family comparable."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    495229,
+    375097,
+    495426,
+    495284,
+    495285,
+    495237,
+    495287,
+    495278,
+    375092,
+    495386,
+    495299,
+    375095
+  ],
+  "comparison": [
+    {
+      "prop_id": 495229,
+      "market_value": 2516052.0,
+      "adj_land": 15667.0,
+      "adj_size": 14989,
+      "adj_age": 0,
+      "adjusted_value": 2546708.0,
+      "gross_pct": 1.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 375097,
+      "market_value": 2325000.0,
+      "adj_land": 38137.0,
+      "adj_size": -14501,
+      "adj_age": 35277,
+      "adjusted_value": 2383913.0,
+      "gross_pct": 3.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495426,
+      "market_value": 2354437.0,
+      "adj_land": 205332.0,
+      "adj_size": -25128,
+      "adj_age": 10786,
+      "adjusted_value": 2545427.0,
+      "gross_pct": 10.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495284,
+      "market_value": 2275650.0,
+      "adj_land": 53458.0,
+      "adj_size": -27432,
+      "adj_age": 33916,
+      "adjusted_value": 2335592.0,
+      "gross_pct": 5.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495285,
+      "market_value": 2855375.0,
+      "adj_land": 56295.0,
+      "adj_size": -64337,
+      "adj_age": 42914,
+      "adjusted_value": 2890247.0,
+      "gross_pct": 5.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495237,
+      "market_value": 2475600.0,
+      "adj_land": -121136.0,
+      "adj_size": -47635,
+      "adj_age": 34930,
+      "adjusted_value": 2341759.0,
+      "gross_pct": 8.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495287,
+      "market_value": 2425772.0,
+      "adj_land": 41655.0,
+      "adj_size": 63337,
+      "adj_age": 9862,
+      "adjusted_value": 2540626.0,
+      "gross_pct": 4.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495278,
+      "market_value": 2777704.0,
+      "adj_land": 39839.0,
+      "adj_size": 85976,
+      "adj_age": -13363,
+      "adjusted_value": 2890156.0,
+      "gross_pct": 5.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 375092,
+      "market_value": 2366045.0,
+      "adj_land": 67643.0,
+      "adj_size": -60552,
+      "adj_age": 47624,
+      "adjusted_value": 2420760.0,
+      "gross_pct": 7.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 495386,
+      "market_value": 2325000.0,
+      "adj_land": 78878.0,
+      "adj_size": -68362,
+      "adj_age": 18453,
+      "adjusted_value": 2353969.0,
+      "gross_pct": 7.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495299,
+      "market_value": 2573606.0,
+      "adj_land": 75020.0,
+      "adj_size": -101486,
+      "adj_age": -58371,
+      "adjusted_value": 2488769.0,
+      "gross_pct": 9.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 375095,
+      "market_value": 2239909.0,
+      "adj_land": 381566.0,
+      "adj_size": -100287,
+      "adj_age": 34208,
+      "adjusted_value": 2555396.0,
+      "gross_pct": 23.0,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 2514697.5,
+  "gap": 0.0651682156133829,
+  "market_value": 2690000.0,
+  "sensitivity_ran": true,
+  "overrides": [],
+  "model_calls": 8,
+  "input_tokens": 30967,
+  "output_tokens": 2214,
+  "seconds": 18.94
+}

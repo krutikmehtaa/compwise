@@ -1,0 +1,449 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 495389,
+  "address": "609  BRANDON WAY",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "case",
+      "reason": null,
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "case",
+      "reason": null,
+      "tier": 1
+    }
+  ],
+  "queue": [
+    495424,
+    495303,
+    521561,
+    495384,
+    495432,
+    495428,
+    375108,
+    495286
+  ],
+  "decisions": {
+    "495424": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Second living unit present in property 495424: GARAGE APARTMENT with 2nd floor of 1330 sq ft (plus 1,320 sq ft 1st floor garage). Includes 1 bedroom, 1 bathroom, stairs, outdoor kitchen HVAC; built 2015; not a single-family dwelling; not usable as ordinary comparable to subject (495389) which has 1 main building and no second unit.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    },
+    "495428": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Unusual second living unit detected: DETACHED structure (imprv_id 8190296) with 1660 sq ft living area, 3 bedrooms, 2 baths, built 2013, and attached structure (imprv_id 8190295) as main dwelling; indicates a second unit on property, not a single-family comparable to subject 495389.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    },
+    "375108": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 136,953 sq ft (3.14 acres) for 375108, more than 2x subject lot (subject 43,691 sq ft). This makes it not comparable as a standard single-family unit for 495389.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "495303": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Second living unit present: detached structure (imprv_id 8190188) 1st floor 1010 sq ft (R4) built 2007, with 344 sq ft porch, 251 bathroom, 612 terrace uncovered, 095 HVAC; indicates a second dwelling unit not a single-family home, not comparable to subject 495389.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    },
+    "495432": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 191,098 sq ft (4.39 acres) for 495432, more than 2x subject lot (subject 43,691 sq ft). Not a comparable single-family lot size.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "495286": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 116,959 sq ft (2.68 acres) for 495286, more than 2x subject lot (subject 43,691 sq ft). Not a typical single-family comparable.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "495384": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Second living unit detected on property 495384: Main dwelling plus a second unit (n_second_units: 1). Improvements show additional 2nd floor living space (1525 sq ft) and related amenities; not a single-family comparable to subject 495389.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    },
+    "521561": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 149,498 sq ft (3.43 acres) for 521561, more than 2x subject lot (subject 43,691 sq ft). Not a typical single-family comparables due to oversized lot.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 495424
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 495424,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Second living unit present in property 495424: GARAGE APARTMENT with 2nd floor of 1330 sq ft (plus 1,320 sq ft 1st floor garage). Includes 1 bedroom, 1 bathroom, stairs, outdoor kitchen HVAC; built 2015; not a single-family dwelling; not usable as ordinary comparable to subject (495389) which has 1 main building and no second unit."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 495428
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 495428,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Unusual second living unit detected: DETACHED structure (imprv_id 8190296) with 1660 sq ft living area, 3 bedrooms, 2 baths, built 2013, and attached structure (imprv_id 8190295) as main dwelling; indicates a second unit on property, not a single-family comparable to subject 495389."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 375108
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 375108
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 375108,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 136,953 sq ft (3.14 acres) for 375108, more than 2x subject lot (subject 43,691 sq ft). This makes it not comparable as a standard single-family unit for 495389."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 495303
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 495303,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Second living unit present: detached structure (imprv_id 8190188) 1st floor 1010 sq ft (R4) built 2007, with 344 sq ft porch, 251 bathroom, 612 terrace uncovered, 095 HVAC; indicates a second dwelling unit not a single-family home, not comparable to subject 495389."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 495432
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 495432
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 495432,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 191,098 sq ft (4.39 acres) for 495432, more than 2x subject lot (subject 43,691 sq ft). Not a comparable single-family lot size."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 495286
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 495286
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 495286,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 116,959 sq ft (2.68 acres) for 495286, more than 2x subject lot (subject 43,691 sq ft). Not a typical single-family comparable."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 495384
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 495384
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 495384,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Second living unit detected on property 495384: Main dwelling plus a second unit (n_second_units: 1). Improvements show additional 2nd floor living space (1525 sq ft) and related amenities; not a single-family comparable to subject 495389."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 521561
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 521561
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 521561,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 149,498 sq ft (3.43 acres) for 521561, more than 2x subject lot (subject 43,691 sq ft). Not a typical single-family comparables due to oversized lot."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    495306,
+    495383,
+    773910,
+    495401,
+    495387,
+    495304,
+    495391,
+    521612,
+    495315,
+    375099,
+    856961,
+    495376
+  ],
+  "comparison": [
+    {
+      "prop_id": 495306,
+      "market_value": 3073117.0,
+      "adj_land": -34386.0,
+      "adj_size": 16466,
+      "adj_age": 0,
+      "adjusted_value": 3055197.0,
+      "gross_pct": 1.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495383,
+      "market_value": 2550000.0,
+      "adj_land": -46188.0,
+      "adj_size": 16897,
+      "adj_age": 0,
+      "adjusted_value": 2520709.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 773910,
+      "market_value": 2581910.0,
+      "adj_land": 125340.0,
+      "adj_size": -25699,
+      "adj_age": 0,
+      "adjusted_value": 2681551.0,
+      "gross_pct": 5.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495401,
+      "market_value": 2975000.0,
+      "adj_land": -128867.0,
+      "adj_size": -35084,
+      "adj_age": -57743,
+      "adjusted_value": 2753306.0,
+      "gross_pct": 7.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495387,
+      "market_value": 2560250.0,
+      "adj_land": -12937.0,
+      "adj_size": -31698,
+      "adj_age": -22895,
+      "adjusted_value": 2492720.0,
+      "gross_pct": 2.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495304,
+      "market_value": 3072116.0,
+      "adj_land": -38358.0,
+      "adj_size": -47087,
+      "adj_age": 0,
+      "adjusted_value": 2986671.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495391,
+      "market_value": 3007808.0,
+      "adj_land": -28371.0,
+      "adj_size": -46999,
+      "adj_age": 0,
+      "adjusted_value": 2932438.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 521612,
+      "market_value": 3189333.0,
+      "adj_land": -117498.0,
+      "adj_size": -61024,
+      "adj_age": 0,
+      "adjusted_value": 3010811.0,
+      "gross_pct": 5.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495315,
+      "market_value": 2823952.0,
+      "adj_land": 119768.0,
+      "adj_size": -68240,
+      "adj_age": -30823,
+      "adjusted_value": 2844657.0,
+      "gross_pct": 7.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 375099,
+      "market_value": 2629168.0,
+      "adj_land": 227.0,
+      "adj_size": -55716,
+      "adj_age": 24537,
+      "adjusted_value": 2598216.0,
+      "gross_pct": 3.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 856961,
+      "market_value": 2420000.0,
+      "adj_land": -102023.0,
+      "adj_size": 57516,
+      "adj_age": -18308,
+      "adjusted_value": 2357185.0,
+      "gross_pct": 7.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495376,
+      "market_value": 3201212.0,
+      "adj_land": -340.0,
+      "adj_size": -139772,
+      "adj_age": -17983,
+      "adjusted_value": 3043117.0,
+      "gross_pct": 4.9,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 2798981.5,
+  "gap": 0.07769567380724075,
+  "market_value": 3034770.0,
+  "sensitivity_ran": true,
+  "overrides": [],
+  "model_calls": 22,
+  "input_tokens": 294937,
+  "output_tokens": 5706,
+  "seconds": 48.49
+}

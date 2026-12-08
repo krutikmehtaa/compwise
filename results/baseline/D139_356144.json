@@ -1,0 +1,146 @@
+{
+  "subject_prop_id": 356144,
+  "address": "3220  VERDE KNOLL CV",
+  "hood_cd": "Q5000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    360106,
+    355562,
+    130899,
+    360105,
+    130921,
+    130898,
+    958843,
+    130919,
+    130936
+  ],
+  "market_value": 1295634.0,
+  "median_adjusted": 1380351.0,
+  "gap": -0.0653865211934852,
+  "comparison": [
+    {
+      "prop_id": 360106,
+      "market_value": 1180919.0,
+      "adj_land": 98319.0,
+      "adj_size": 13327,
+      "adj_age": 0,
+      "adjusted_value": 1292565.0,
+      "gross_pct": 9.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 355562,
+      "market_value": 1323863.0,
+      "adj_land": 49831.0,
+      "adj_size": 15894,
+      "adj_age": -9237,
+      "adjusted_value": 1380351.0,
+      "gross_pct": 5.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 130899,
+      "market_value": 1230000.0,
+      "adj_land": 110169.0,
+      "adj_size": 25342,
+      "adj_age": 0,
+      "adjusted_value": 1365511.0,
+      "gross_pct": 11.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 360105,
+      "market_value": 1519476.0,
+      "adj_land": -90483.0,
+      "adj_size": 53772,
+      "adj_age": 0,
+      "adjusted_value": 1482765.0,
+      "gross_pct": 9.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 130921,
+      "market_value": 1476969.0,
+      "adj_land": 85318.0,
+      "adj_size": 75963,
+      "adj_age": -22246,
+      "adjusted_value": 1616004.0,
+      "gross_pct": 12.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 130898,
+      "market_value": 1131418.0,
+      "adj_land": 114865.0,
+      "adj_size": 54582,
+      "adj_age": -7963,
+      "adjusted_value": 1292902.0,
+      "gross_pct": 15.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 958843,
+      "market_value": 1506870.0,
+      "adj_land": -119661.0,
+      "adj_size": 74693,
+      "adj_age": 9372,
+      "adjusted_value": 1471274.0,
+      "gross_pct": 13.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 130919,
+      "market_value": 1159489.0,
+      "adj_land": 188859.0,
+      "adj_size": 83002,
+      "adj_age": -35935,
+      "adjusted_value": 1395415.0,
+      "gross_pct": 26.5,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 130936,
+      "market_value": 1428931.0,
+      "adj_land": -154815.0,
+      "adj_size": 80267,
+      "adj_age": 8241,
+      "adjusted_value": 1362624.0,
+      "gross_pct": 17.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 11,
+      "usable": 9
+    }
+  ],
+  "seconds": 0.06
+}

@@ -1,0 +1,256 @@
+{
+  "subject_prop_id": 441688,
+  "address": "18202  NORTH RIM DR",
+  "hood_cd": "T2100",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    441692,
+    186365,
+    441667,
+    441682,
+    441607,
+    441614,
+    441684
+  ],
+  "market_value": 1132726.0,
+  "median_adjusted": 1135669.0,
+  "gap": -0.0025981570123754555,
+  "comparison": [
+    {
+      "prop_id": 441650,
+      "market_value": 765841.0,
+      "adj_land": 317876.0,
+      "adj_size": 3060,
+      "adj_age": 6017,
+      "adjusted_value": 1092794.0,
+      "gross_pct": 42.7,
+      "flags": [],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 441692,
+      "market_value": 808000.0,
+      "adj_land": 117804.0,
+      "adj_size": -9964,
+      "adj_age": -22191,
+      "adjusted_value": 893649.0,
+      "gross_pct": 18.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186365,
+      "market_value": 1408719.0,
+      "adj_land": -90815.0,
+      "adj_size": 52936,
+      "adj_age": 0,
+      "adjusted_value": 1370840.0,
+      "gross_pct": 10.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441667,
+      "market_value": 983827.0,
+      "adj_land": 98952.0,
+      "adj_size": 38841,
+      "adj_age": 6008,
+      "adjusted_value": 1127628.0,
+      "gross_pct": 14.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441682,
+      "market_value": 1190423.0,
+      "adj_land": 108859.0,
+      "adj_size": -56007,
+      "adj_age": 0,
+      "adjusted_value": 1243275.0,
+      "gross_pct": 13.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186376,
+      "market_value": 654000.0,
+      "adj_land": 279285.0,
+      "adj_size": -31793,
+      "adj_age": 4513,
+      "adjusted_value": 906005.0,
+      "gross_pct": 48.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 441607,
+      "market_value": 1031449.0,
+      "adj_land": 206388.0,
+      "adj_size": 62775,
+      "adj_age": -30234,
+      "adjusted_value": 1270378.0,
+      "gross_pct": 29.0,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441614,
+      "market_value": 841974.0,
+      "adj_land": 234248.0,
+      "adj_size": 53723,
+      "adj_age": -23769,
+      "adjusted_value": 1106176.0,
+      "gross_pct": 37.0,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441684,
+      "market_value": 1076248.0,
+      "adj_land": 135139.0,
+      "adj_size": -61130,
+      "adj_age": -14588,
+      "adjusted_value": 1135669.0,
+      "gross_pct": 19.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 11,
+      "usable": 9
+    }
+  ],
+  "seconds": 17.41,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 441688,
+    "address": "18202  NORTH RIM DR",
+    "neighborhood": "T2100",
+    "living_area_sqft": 2569.0,
+    "year_built": 1985,
+    "tcad_market_value": 1132726.0,
+    "outcome": "no_case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 1135669.0,
+    "gap_pct": -0.3,
+    "comparables": [
+      {
+        "prop_id": 441692,
+        "market_value": 808000.0,
+        "adj_land": 117804.0,
+        "adj_size": -9964,
+        "adj_age": -22191,
+        "adjusted_value": 893649.0,
+        "gross_pct": 18.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 186365,
+        "market_value": 1408719.0,
+        "adj_land": -90815.0,
+        "adj_size": 52936,
+        "adj_age": 0,
+        "adjusted_value": 1370840.0,
+        "gross_pct": 10.2,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441667,
+        "market_value": 983827.0,
+        "adj_land": 98952.0,
+        "adj_size": 38841,
+        "adj_age": 6008,
+        "adjusted_value": 1127628.0,
+        "gross_pct": 14.6,
+        "flags": []
+      },
+      {
+        "prop_id": 441682,
+        "market_value": 1190423.0,
+        "adj_land": 108859.0,
+        "adj_size": -56007,
+        "adj_age": 0,
+        "adjusted_value": 1243275.0,
+        "gross_pct": 13.8,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441607,
+        "market_value": 1031449.0,
+        "adj_land": 206388.0,
+        "adj_size": 62775,
+        "adj_age": -30234,
+        "adjusted_value": 1270378.0,
+        "gross_pct": 29.0,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441614,
+        "market_value": 841974.0,
+        "adj_land": 234248.0,
+        "adj_size": 53723,
+        "adj_age": -23769,
+        "adjusted_value": 1106176.0,
+        "gross_pct": 37.0,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441684,
+        "market_value": 1076248.0,
+        "adj_land": 135139.0,
+        "adj_size": -61130,
+        "adj_age": -14588,
+        "adjusted_value": 1135669.0,
+        "gross_pct": 19.6,
+        "flags": [
+          "F3"
+        ]
+      }
+    ]
+  },
+  "summary": "Based on 2026 TCAD records, the home at 18202 NORTH RIM DR (property ID 441688) has tcad_market_value of 1,132,726.0. The median_adjusted_value is 1,135,669.0, and the gap_pct is -0.3%, indicating the subject value is about 0.3% below the median adjusted value. The comparison uses several comparables; two or three notable ones are property IDs 441692 with adjusted_value 893649.0, 441682 with adjusted_value 1243275.0, and 441607 with adjusted_value 1270378.0. Additional comparables include 441667 (adjusted_value 1127628.0), 441614 (adjusted_value 1106176.0), and 441684 (adjusted_value 1135669.0). Overall, the subject value aligns with similar homes in the area and is not out of line. Figures come from 2026 TCAD records.",
+  "summary_outcome": "no_case",
+  "model_calls": 1,
+  "input_tokens": 835,
+  "output_tokens": 2866
+}

@@ -30,10 +30,15 @@ The hosted app can show saved examples and calculate new starting comparisons wi
 
 ## Project files
 
-- `CompWise.ipynb`: course notebook, baseline, agent workflow, and evaluation code. Outputs were cleared for publishing; evaluation files remain under `data/answer_key/`.
+- `CompWise.ipynb`: course notebook with the final evaluation outputs, including the December 3 homeowner-intake run. Its `RUN_*` switches default to off, so a normal Colab run reads the saved model results without making new model calls.
 - `compwise_runtime.py`: exported functions used by the app. Run `python export_runtime.py` after changing the notebook workflow.
 - `data/processed/compwise_2026.duckdb`: processed TCAD roll, tracked through Git LFS. The database excludes owner names, email, and phone fields.
 - `data/processed/source_manifest.json`: original data URLs and checksums.
-- `results/eval/intake_v2/`: saved homeowner-review examples used in the app.
+- `data/answer_key/human_check/`: Nathan's and Akshat's completed value-blind labeling sheets for the 10-home audit reported in the technical report.
+- `results/eval/`: saved per-case runs and summary CSVs for the LLM summary, exception review, and three homeowner-intake versions. The app's five saved examples use `intake_v2`; the final report scores `intake_v3`.
+- `results/agent_cases/`: saved first-run and fixed-gateway full-agent traces used in the report.
+- `results/baseline/`: saved baseline case results.
+
+The notebook evaluation can be reviewed without an API key: open it in Colab with the Project 2 folder in My Drive and leave every `RUN_*` switch off. To repeat a model evaluation instead of reading its saved run, set the course model key in Colab Secrets and enable only that run's switch. The website uses its separate OpenAI configuration above.
 
 The review rules and adjustments are research choices that require human inspection. The application should abstain when the evidence is weak or a record conflict cannot be resolved.

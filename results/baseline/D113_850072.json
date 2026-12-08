@@ -1,0 +1,171 @@
+{
+  "subject_prop_id": 850072,
+  "address": "3132  HONEY PEACH WAY",
+  "hood_cd": "A9600",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    850066,
+    850077,
+    850105,
+    835098,
+    858732,
+    858737,
+    858772,
+    812046,
+    717938,
+    858766,
+    817458,
+    717997
+  ],
+  "market_value": 457537.0,
+  "median_adjusted": 471396.5,
+  "gap": -0.03029153926349126,
+  "comparison": [
+    {
+      "prop_id": 850066,
+      "market_value": 476869.0,
+      "adj_land": -8243.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 468626.0,
+      "gross_pct": 1.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 850077,
+      "market_value": 419345.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 419345.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 850105,
+      "market_value": 482024.0,
+      "adj_land": -943.0,
+      "adj_size": 0,
+      "adj_age": -3969,
+      "adjusted_value": 477112.0,
+      "gross_pct": 1.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 835098,
+      "market_value": 495410.0,
+      "adj_land": -16266.0,
+      "adj_size": 596,
+      "adj_age": -7900,
+      "adjusted_value": 471840.0,
+      "gross_pct": 5.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 858732,
+      "market_value": 461161.0,
+      "adj_land": -27533.0,
+      "adj_size": 527,
+      "adj_age": -6989,
+      "adjusted_value": 427166.0,
+      "gross_pct": 7.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 858737,
+      "market_value": 521756.0,
+      "adj_land": -21213.0,
+      "adj_size": 628,
+      "adj_age": -8328,
+      "adjusted_value": 492843.0,
+      "gross_pct": 5.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 858772,
+      "market_value": 450419.0,
+      "adj_land": -14866.0,
+      "adj_size": 530,
+      "adj_age": -7028,
+      "adjusted_value": 429055.0,
+      "gross_pct": 5.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 812046,
+      "market_value": 503990.0,
+      "adj_land": -32329.0,
+      "adj_size": 1097,
+      "adj_age": 11625,
+      "adjusted_value": 484383.0,
+      "gross_pct": 8.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 717938,
+      "market_value": 464651.0,
+      "adj_land": -7363.0,
+      "adj_size": -1260,
+      "adj_age": 14925,
+      "adjusted_value": 470953.0,
+      "gross_pct": 5.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 858766,
+      "market_value": 503946.0,
+      "adj_land": -14932.0,
+      "adj_size": 1607,
+      "adj_age": -4048,
+      "adjusted_value": 486573.0,
+      "gross_pct": 4.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 817458,
+      "market_value": 463017.0,
+      "adj_land": -1733.0,
+      "adj_size": 1712,
+      "adj_age": 3771,
+      "adjusted_value": 466767.0,
+      "gross_pct": 1.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 717997,
+      "market_value": 481562.0,
+      "adj_land": -6473.0,
+      "adj_size": -2268,
+      "adj_age": 7818,
+      "adjusted_value": 480639.0,
+      "gross_pct": 3.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 297,
+      "usable": 294
+    }
+  ],
+  "seconds": 0.08
+}

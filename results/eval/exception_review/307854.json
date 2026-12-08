@@ -1,0 +1,116 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 307854,
+  "address": "3300  SOUTH OAK DR",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "abstain",
+      "reason": "A1",
+      "tier": 3
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "abstain",
+      "reason": "A1",
+      "tier": 3
+    },
+    {
+      "stage": "after A1 recheck",
+      "outcome": "abstain",
+      "reason": "A1",
+      "tier": 3
+    }
+  ],
+  "queue": [
+    307715
+  ],
+  "decisions": {
+    "307715": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Second living unit present: improvr_type 120 detail_type 1ST area 200.0 (year built 1962); classified as R6. This second unit exists in addition to the main dwelling, affecting comparability.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 307715
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 307715,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Second living unit present: improvr_type 120 detail_type 1ST area 200.0 (year built 1962); classified as R6. This second unit exists in addition to the main dwelling, affecting comparability."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "abstain",
+  "reason": "A1",
+  "tier": 3,
+  "comps": [
+    305230,
+    307701,
+    305231
+  ],
+  "comparison": [
+    {
+      "prop_id": 305230,
+      "market_value": 575183.0,
+      "adj_land": 30572.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 605755.0,
+      "gross_pct": 5.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 307701,
+      "market_value": 553159.0,
+      "adj_land": -7230.0,
+      "adj_size": -18506,
+      "adj_age": -1666,
+      "adjusted_value": 525757.0,
+      "gross_pct": 5.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 305231,
+      "market_value": 511198.0,
+      "adj_land": 35389.0,
+      "adj_size": -22740,
+      "adj_age": 0,
+      "adjusted_value": 523847.0,
+      "gross_pct": 11.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 525757.0,
+  "gap": 0.14202184775761847,
+  "market_value": 612786.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 3,
+  "input_tokens": 7234,
+  "output_tokens": 2386,
+  "seconds": 15.89
+}

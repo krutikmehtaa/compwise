@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 984662,
+  "address": "12403  SILVERSMITH LN",
+  "hood_cd": "G0900",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    984575,
+    984580,
+    984591,
+    984601,
+    984621,
+    984626,
+    984652,
+    984668,
+    984675,
+    984681,
+    984688,
+    984697
+  ],
+  "market_value": 269744.0,
+  "median_adjusted": 269744.0,
+  "gap": 0.0,
+  "comparison": [
+    {
+      "prop_id": 984575,
+      "market_value": 270654.0,
+      "adj_land": -910.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 269744.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 984580,
+      "market_value": 260692.0,
+      "adj_land": -980.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 259712.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 984591,
+      "market_value": 270302.0,
+      "adj_land": -558.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 269744.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 984601,
+      "market_value": 269137.0,
+      "adj_land": 607.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 269744.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 984621,
+      "market_value": 274071.0,
+      "adj_land": -4327.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 269744.0,
+      "gross_pct": 1.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 984626,
+      "market_value": 269744.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 269744.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 984652,
+      "market_value": 240238.0,
+      "adj_land": -658.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 239580.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 984668,
+      "market_value": 269744.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 269744.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 984675,
+      "market_value": 269744.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 269744.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 984681,
+      "market_value": 269744.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 269744.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 984688,
+      "market_value": 269639.0,
+      "adj_land": 105.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 269744.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 984697,
+      "market_value": 269137.0,
+      "adj_land": 607.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 269744.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 72,
+      "usable": 57
+    }
+  ],
+  "seconds": 0.06
+}

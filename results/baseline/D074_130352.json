@@ -1,0 +1,173 @@
+{
+  "subject_prop_id": 130352,
+  "address": "5808  TRAILRIDGE CIR",
+  "hood_cd": "X5000",
+  "outcome": "abstain",
+  "reason": "A2",
+  "tier": 1,
+  "comps": [
+    131486,
+    134105,
+    128027,
+    131546,
+    128091,
+    130350,
+    130370,
+    128055,
+    128060,
+    128095,
+    130372,
+    131547
+  ],
+  "market_value": 762671.0,
+  "median_adjusted": 718117.5,
+  "gap": 0.058417718780443995,
+  "comparison": [
+    {
+      "prop_id": 131486,
+      "market_value": 768668.0,
+      "adj_land": -53409.0,
+      "adj_size": 2901,
+      "adj_age": -12526,
+      "adjusted_value": 705634.0,
+      "gross_pct": 9.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 134105,
+      "market_value": 668700.0,
+      "adj_land": -39184.0,
+      "adj_size": -2141,
+      "adj_age": -8239,
+      "adjusted_value": 619136.0,
+      "gross_pct": 7.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 128027,
+      "market_value": 807081.0,
+      "adj_land": -40128.0,
+      "adj_size": -4264,
+      "adj_age": 0,
+      "adjusted_value": 762689.0,
+      "gross_pct": 5.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 131546,
+      "market_value": 732709.0,
+      "adj_land": -36436.0,
+      "adj_size": -3524,
+      "adj_age": -9261,
+      "adjusted_value": 683488.0,
+      "gross_pct": 6.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 128091,
+      "market_value": 711064.0,
+      "adj_land": -39479.0,
+      "adj_size": -3721,
+      "adj_age": 0,
+      "adjusted_value": 667864.0,
+      "gross_pct": 6.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 130350,
+      "market_value": 690376.0,
+      "adj_land": -6178.0,
+      "adj_size": -4310,
+      "adj_age": -2195,
+      "adjusted_value": 677693.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 130370,
+      "market_value": 695100.0,
+      "adj_land": -40484.0,
+      "adj_size": -4561,
+      "adj_age": 0,
+      "adjusted_value": 650055.0,
+      "gross_pct": 6.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 128055,
+      "market_value": 835319.0,
+      "adj_land": -21668.0,
+      "adj_size": 10492,
+      "adj_age": 0,
+      "adjusted_value": 824143.0,
+      "gross_pct": 3.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 128060,
+      "market_value": 769861.0,
+      "adj_land": -47021.0,
+      "adj_size": 7761,
+      "adj_age": 0,
+      "adjusted_value": 730601.0,
+      "gross_pct": 7.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 128095,
+      "market_value": 764544.0,
+      "adj_land": -9684.0,
+      "adj_size": 10140,
+      "adj_age": -11605,
+      "adjusted_value": 753395.0,
+      "gross_pct": 4.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 130372,
+      "market_value": 830297.0,
+      "adj_land": -50022.0,
+      "adj_size": -10814,
+      "adj_age": 0,
+      "adjusted_value": 769461.0,
+      "gross_pct": 7.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 131547,
+      "market_value": 817357.0,
+      "adj_land": -40733.0,
+      "adj_size": -13330,
+      "adj_age": -15594,
+      "adjusted_value": 747700.0,
+      "gross_pct": 8.5,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 21,
+      "usable": 21
+    },
+    {
+      "sensitivity": 0.571,
+      "stands": false
+    }
+  ],
+  "seconds": 0.1
+}

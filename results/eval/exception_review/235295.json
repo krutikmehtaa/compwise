@@ -1,0 +1,134 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 235295,
+  "address": "416  NORTHWAY DR",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    }
+  ],
+  "queue": [],
+  "decisions": {},
+  "trace": [],
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    233884,
+    228951,
+    232549,
+    236491,
+    236489,
+    236472,
+    235427,
+    232471
+  ],
+  "comparison": [
+    {
+      "prop_id": 233884,
+      "market_value": 373940.0,
+      "adj_land": 2201.0,
+      "adj_size": 2234,
+      "adj_age": -1444,
+      "adjusted_value": 376931.0,
+      "gross_pct": 1.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 228951,
+      "market_value": 388302.0,
+      "adj_land": -23829.0,
+      "adj_size": 3694,
+      "adj_age": 5311,
+      "adjusted_value": 373478.0,
+      "gross_pct": 8.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232549,
+      "market_value": 397999.0,
+      "adj_land": -19800.0,
+      "adj_size": -4330,
+      "adj_age": -7325,
+      "adjusted_value": 366544.0,
+      "gross_pct": 7.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 236491,
+      "market_value": 344556.0,
+      "adj_land": -28698.0,
+      "adj_size": 3717,
+      "adj_age": -3366,
+      "adjusted_value": 316209.0,
+      "gross_pct": 10.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 236489,
+      "market_value": 403025.0,
+      "adj_land": -31979.0,
+      "adj_size": -6088,
+      "adj_age": -5574,
+      "adjusted_value": 359384.0,
+      "gross_pct": 10.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 236472,
+      "market_value": 377559.0,
+      "adj_land": -17306.0,
+      "adj_size": -6928,
+      "adj_age": -5142,
+      "adjusted_value": 348183.0,
+      "gross_pct": 7.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235427,
+      "market_value": 340871.0,
+      "adj_land": -8378.0,
+      "adj_size": -5888,
+      "adj_age": -5039,
+      "adjusted_value": 321566.0,
+      "gross_pct": 5.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232471,
+      "market_value": 353864.0,
+      "adj_land": 12678.0,
+      "adj_size": 9614,
+      "adj_age": -4045,
+      "adjusted_value": 372111.0,
+      "gross_pct": 7.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 362964.0,
+  "gap": -0.1473567084350146,
+  "market_value": 316348.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.21
+}

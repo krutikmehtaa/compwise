@@ -1,0 +1,293 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 307708,
+  "address": "1414  VALLEYRIDGE DR",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 3
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 3
+    }
+  ],
+  "queue": [
+    306022,
+    998798,
+    308329,
+    308332
+  ],
+  "decisions": {
+    "306022": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Unusual building: two main buildings on the lot with a separate garage apartment (garage apt on 2nd floor and 1st floor) indicating a second living unit. This R6 flag is supported by get_improvements showing a 1st/2nd floor SFR plus GARAGE APARTMENT (2nd floor) and HVAC, etc; land 12,894 sq ft.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    },
+    "998798": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size of 30,013 sq ft (>2x subject's 9,805), presenting an oversized lot compared with subject; improvements show 1 FAM DWELLING (2002) with attached garage.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "308329": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Unusual building: Accessory Dwelling Unit (ADU) on same property (1st Floor 415 sq ft) with garage and pool present; get_improvements show ADU (120) and GARAGE ATT 1ST F; R6 applies for second living unit.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    },
+    "308332": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Two distinct SFR units on same lot (two main buildings), indicating a second living unit on property; get_improvements show two SFR segments (1st/2nd floors for each) on one parcel.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 306022
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 306022
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 998798
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 998798
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 308329
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 308329
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 308332
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 308332
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 306022,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Unusual building: two main buildings on the lot with a separate garage apartment (garage apt on 2nd floor and 1st floor) indicating a second living unit. This R6 flag is supported by get_improvements showing a 1st/2nd floor SFR plus GARAGE APARTMENT (2nd floor) and HVAC, etc; land 12,894 sq ft."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 998798,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size of 30,013 sq ft (>2x subject's 9,805), presenting an oversized lot compared with subject; improvements show 1 FAM DWELLING (2002) with attached garage."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 308329,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Unusual building: Accessory Dwelling Unit (ADU) on same property (1st Floor 415 sq ft) with garage and pool present; get_improvements show ADU (120) and GARAGE ATT 1ST F; R6 applies for second living unit."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 308332,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Two distinct SFR units on same lot (two main buildings), indicating a second living unit on property; get_improvements show two SFR segments (1st/2nd floors for each) on one parcel."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 3,
+  "comps": [
+    956547,
+    715837,
+    307709,
+    307714,
+    956548,
+    552995,
+    587516
+  ],
+  "comparison": [
+    {
+      "prop_id": 956547,
+      "market_value": 1517613.0,
+      "adj_land": -7166.0,
+      "adj_size": -72956,
+      "adj_age": -10998,
+      "adjusted_value": 1426493.0,
+      "gross_pct": 6.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 715837,
+      "market_value": 934954.0,
+      "adj_land": 24836.0,
+      "adj_size": 55789,
+      "adj_age": 87859,
+      "adjusted_value": 1103438.0,
+      "gross_pct": 18.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 307709,
+      "market_value": 1463219.0,
+      "adj_land": 15952.0,
+      "adj_size": 125041,
+      "adj_age": 0,
+      "adjusted_value": 1604212.0,
+      "gross_pct": 9.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 307714,
+      "market_value": 1603982.0,
+      "adj_land": 29337.0,
+      "adj_size": -153427,
+      "adj_age": -12226,
+      "adjusted_value": 1467666.0,
+      "gross_pct": 12.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 956548,
+      "market_value": 1187991.0,
+      "adj_land": -10531.0,
+      "adj_size": 194443,
+      "adj_age": 0,
+      "adjusted_value": 1371903.0,
+      "gross_pct": 17.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552995,
+      "market_value": 1359011.0,
+      "adj_land": 20975.0,
+      "adj_size": 260838,
+      "adj_age": 9693,
+      "adjusted_value": 1650517.0,
+      "gross_pct": 21.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 553112,
+      "market_value": 778545.0,
+      "adj_land": 134498.0,
+      "adj_size": 141102,
+      "adj_age": 75356,
+      "adjusted_value": 1129501.0,
+      "gross_pct": 45.1,
+      "flags": [],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 587516,
+      "market_value": 1279040.0,
+      "adj_land": 21737.0,
+      "adj_size": 266936,
+      "adj_age": 0,
+      "adjusted_value": 1567713.0,
+      "gross_pct": 22.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 1467666.0,
+  "gap": -0.032483497960943825,
+  "market_value": 1421491.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 13,
+  "input_tokens": 118718,
+  "output_tokens": 5005,
+  "seconds": 34.65
+}

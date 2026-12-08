@@ -1,0 +1,173 @@
+{
+  "subject_prop_id": 251143,
+  "address": "8336  SUMMERWOOD DR",
+  "hood_cd": "X9740",
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    251147,
+    251148,
+    251196,
+    251120,
+    251203,
+    251177,
+    251213,
+    251188,
+    251162,
+    251250,
+    251251,
+    251253
+  ],
+  "market_value": 522633.0,
+  "median_adjusted": 465024.0,
+  "gap": 0.11022840119165839,
+  "comparison": [
+    {
+      "prop_id": 251147,
+      "market_value": 522633.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 522633.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 251148,
+      "market_value": 522633.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 522633.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 251196,
+      "market_value": 454810.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 1048,
+      "adjusted_value": 455858.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 251120,
+      "market_value": 466903.0,
+      "adj_land": 0.0,
+      "adj_size": -282,
+      "adj_age": 0,
+      "adjusted_value": 466621.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 251203,
+      "market_value": 521242.0,
+      "adj_land": 0.0,
+      "adj_size": 727,
+      "adj_age": -1712,
+      "adjusted_value": 520257.0,
+      "gross_pct": 0.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 251177,
+      "market_value": 522652.0,
+      "adj_land": 0.0,
+      "adj_size": 838,
+      "adj_age": -1727,
+      "adjusted_value": 521763.0,
+      "gross_pct": 0.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 251213,
+      "market_value": 522829.0,
+      "adj_land": 0.0,
+      "adj_size": -1346,
+      "adj_age": -3457,
+      "adjusted_value": 518026.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 251188,
+      "market_value": 449212.0,
+      "adj_land": 0.0,
+      "adj_size": 907,
+      "adj_age": 992,
+      "adjusted_value": 451111.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 251162,
+      "market_value": 454304.0,
+      "adj_land": 0.0,
+      "adj_size": -1060,
+      "adj_age": -2086,
+      "adjusted_value": 451158.0,
+      "gross_pct": 0.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 251250,
+      "market_value": 468245.0,
+      "adj_land": 0.0,
+      "adj_size": -1271,
+      "adj_age": -3547,
+      "adjusted_value": 463427.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 251251,
+      "market_value": 457003.0,
+      "adj_land": 0.0,
+      "adj_size": -1151,
+      "adj_age": -3210,
+      "adjusted_value": 452642.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 251253,
+      "market_value": 456655.0,
+      "adj_land": 0.0,
+      "adj_size": -1147,
+      "adj_age": -3200,
+      "adjusted_value": 452308.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 86,
+      "usable": 86
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 0.15
+}

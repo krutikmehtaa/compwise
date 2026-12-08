@@ -1,0 +1,371 @@
+{
+  "subject_prop_id": 339992,
+  "address": "2804  CHENEY CV",
+  "hood_cd": "J3100",
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    339812,
+    339814,
+    575210,
+    333975,
+    339650,
+    339810,
+    339998,
+    340023,
+    575231,
+    575119,
+    340019,
+    575162
+  ],
+  "market_value": 487116.0,
+  "median_adjusted": 444735.0,
+  "gap": 0.08700391693149065,
+  "comparison": [
+    {
+      "prop_id": 339812,
+      "market_value": 380549.0,
+      "adj_land": 13866.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 394415.0,
+      "gross_pct": 3.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 339814,
+      "market_value": 425372.0,
+      "adj_land": 15183.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 440555.0,
+      "gross_pct": 3.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 575210,
+      "market_value": 438866.0,
+      "adj_land": 10388.0,
+      "adj_size": 0,
+      "adj_age": -10600,
+      "adjusted_value": 438654.0,
+      "gross_pct": 4.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 333975,
+      "market_value": 442847.0,
+      "adj_land": 11250.0,
+      "adj_size": 770,
+      "adj_age": -10842,
+      "adjusted_value": 444025.0,
+      "gross_pct": 5.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 339650,
+      "market_value": 431444.0,
+      "adj_land": 10679.0,
+      "adj_size": 1093,
+      "adj_age": 2049,
+      "adjusted_value": 445265.0,
+      "gross_pct": 3.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 339810,
+      "market_value": 384355.0,
+      "adj_land": 243.0,
+      "adj_size": 786,
+      "adj_age": 1473,
+      "adjusted_value": 386857.0,
+      "gross_pct": 0.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 339998,
+      "market_value": 427578.0,
+      "adj_land": 14024.0,
+      "adj_size": 1090,
+      "adj_age": 2043,
+      "adjusted_value": 444735.0,
+      "gross_pct": 4.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 340023,
+      "market_value": 428120.0,
+      "adj_land": 13482.0,
+      "adj_size": 1090,
+      "adj_age": 2043,
+      "adjusted_value": 444735.0,
+      "gross_pct": 3.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 575231,
+      "market_value": 484721.0,
+      "adj_land": -19365.0,
+      "adj_size": 1353,
+      "adj_age": 11405,
+      "adjusted_value": 478114.0,
+      "gross_pct": 6.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 575119,
+      "market_value": 454920.0,
+      "adj_land": -442.0,
+      "adj_size": 1418,
+      "adj_age": 10861,
+      "adjusted_value": 466757.0,
+      "gross_pct": 2.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 340019,
+      "market_value": 453136.0,
+      "adj_land": -1591.0,
+      "adj_size": -1630,
+      "adj_age": 2143,
+      "adjusted_value": 452058.0,
+      "gross_pct": 1.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 575162,
+      "market_value": 431934.0,
+      "adj_land": 16993.0,
+      "adj_size": -1733,
+      "adj_age": 10584,
+      "adjusted_value": 457778.0,
+      "gross_pct": 6.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 76,
+      "usable": 74
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 16.2,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 339992,
+    "address": "2804  CHENEY CV",
+    "neighborhood": "J3100",
+    "living_area_sqft": 1696.0,
+    "year_built": 1989,
+    "tcad_market_value": 487116.0,
+    "outcome": "case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 444735.0,
+    "gap_pct": 8.7,
+    "comparables": [
+      {
+        "prop_id": 339812,
+        "market_value": 380549.0,
+        "adj_land": 13866.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 394415.0,
+        "gross_pct": 3.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 339814,
+        "market_value": 425372.0,
+        "adj_land": 15183.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 440555.0,
+        "gross_pct": 3.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 575210,
+        "market_value": 438866.0,
+        "adj_land": 10388.0,
+        "adj_size": 0,
+        "adj_age": -10600,
+        "adjusted_value": 438654.0,
+        "gross_pct": 4.8,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 333975,
+        "market_value": 442847.0,
+        "adj_land": 11250.0,
+        "adj_size": 770,
+        "adj_age": -10842,
+        "adjusted_value": 444025.0,
+        "gross_pct": 5.2,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 339650,
+        "market_value": 431444.0,
+        "adj_land": 10679.0,
+        "adj_size": 1093,
+        "adj_age": 2049,
+        "adjusted_value": 445265.0,
+        "gross_pct": 3.2,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 339810,
+        "market_value": 384355.0,
+        "adj_land": 243.0,
+        "adj_size": 786,
+        "adj_age": 1473,
+        "adjusted_value": 386857.0,
+        "gross_pct": 0.7,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 339998,
+        "market_value": 427578.0,
+        "adj_land": 14024.0,
+        "adj_size": 1090,
+        "adj_age": 2043,
+        "adjusted_value": 444735.0,
+        "gross_pct": 4.0,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 340023,
+        "market_value": 428120.0,
+        "adj_land": 13482.0,
+        "adj_size": 1090,
+        "adj_age": 2043,
+        "adjusted_value": 444735.0,
+        "gross_pct": 3.9,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 575231,
+        "market_value": 484721.0,
+        "adj_land": -19365.0,
+        "adj_size": 1353,
+        "adj_age": 11405,
+        "adjusted_value": 478114.0,
+        "gross_pct": 6.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 575119,
+        "market_value": 454920.0,
+        "adj_land": -442.0,
+        "adj_size": 1418,
+        "adj_age": 10861,
+        "adjusted_value": 466757.0,
+        "gross_pct": 2.8,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 340019,
+        "market_value": 453136.0,
+        "adj_land": -1591.0,
+        "adj_size": -1630,
+        "adj_age": 2143,
+        "adjusted_value": 452058.0,
+        "gross_pct": 1.2,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 575162,
+        "market_value": 431934.0,
+        "adj_land": 16993.0,
+        "adj_size": -1733,
+        "adj_age": 10584,
+        "adjusted_value": 457778.0,
+        "gross_pct": 6.8,
+        "flags": [
+          "F3"
+        ]
+      }
+    ],
+    "sensitivity": {
+      "reruns": 14,
+      "pct_keeping_5pct_gap": 100,
+      "lowest_gap_pct": 8.6
+    }
+  },
+  "summary": "Based on 2026 TCAD records for the home at 2804 CHENEY CV (property ID 339992), the case outcome is case because the tcad_market_value of 487116.0 is out of line with similar homes. The median_adjusted_value is 444735.0, and the gap_pct is 8.7%, which exceeds the case_gap_pct threshold of 5. The CompWise analysis uses at least five comparables; here several nearby properties show adjusted_values in the mid- to upper-440k range, supporting the higher subject value. For example, the following comparables have adjusted_value: prop_id 339812 394415.0; prop_id 339814 440555.0; prop_id 575210 438654.0. Additional comps include 333975 444025.0 and 339650 445265.0, illustrating that many similar homes cluster around the 440k range. The sensitivity settings show reruns (14) and a sensitivity_agreement_pct of 80, consistent with the case classification. All figures come from 2026 TCAD records.",
+  "summary_outcome": "case",
+  "model_calls": 1,
+  "input_tokens": 1202,
+  "output_tokens": 3177
+}

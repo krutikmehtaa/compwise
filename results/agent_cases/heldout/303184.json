@@ -1,0 +1,526 @@
+{
+  "subject_id": 303184,
+  "rules_version": "1.0",
+  "data_year": 2026,
+  "subject_profile": {
+    "prop_id": 303184,
+    "hood_cd": "K3009",
+    "class_cd": "R4",
+    "condition_cd": "A",
+    "living_area": 2044.0,
+    "yr_built": 2014,
+    "lot_sqft": 7226.0,
+    "baths": 2.0,
+    "has_pool": true,
+    "n_main_buildings": 1,
+    "n_second_units": 0,
+    "pct_complete": 100.0,
+    "ineligible_codes": []
+  },
+  "subject_value_context": {
+    "market_value": 949777.0,
+    "appraised_value": 949777.0
+  },
+  "limits": {
+    "max_model_turns": 24,
+    "max_tool_calls": 32,
+    "max_seconds": 120,
+    "max_errors": 3
+  },
+  "status": "awaiting_homeowner_review",
+  "outcome": "abstain",
+  "reason": "A1",
+  "model_turns": 5,
+  "tool_calls": 5,
+  "errors_in_row": 0,
+  "searched": {
+    "1": {
+      "found": 5,
+      "usable": 4,
+      "ranked_ids": [
+        894022,
+        812749,
+        812747,
+        894023,
+        812748
+      ]
+    }
+  },
+  "seen": {
+    "894022": {
+      "prop_id": 894022,
+      "hood_cd": "K3009",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2080.0,
+      "yr_built": 2018,
+      "lot_sqft": 13761.0,
+      "baths": 2.5,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "812749": {
+      "prop_id": 812749,
+      "hood_cd": "K3009",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2129.0,
+      "yr_built": 2012,
+      "lot_sqft": 7986.0,
+      "baths": 2.5,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "812747": {
+      "prop_id": 812747,
+      "hood_cd": "K3009",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2163.0,
+      "yr_built": 2012,
+      "lot_sqft": 8035.0,
+      "baths": 2.5,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "894023": {
+      "prop_id": 894023,
+      "hood_cd": "K3009",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2194.0,
+      "yr_built": 2018,
+      "lot_sqft": 14685.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "812748": {
+      "prop_id": 812748,
+      "hood_cd": "K3009",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2244.0,
+      "yr_built": 2012,
+      "lot_sqft": 5975.0,
+      "baths": 2.5,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    }
+  },
+  "inspected": [
+    894023
+  ],
+  "decisions": {
+    "894022": {
+      "decision": "keep",
+      "code": "",
+      "note": "First-ranked usable candidate: 2080 sqft, built 2018, 2.5 baths, no pool, lot 13,761 sqft; 100% complete; matches subject's size and age range."
+    },
+    "812749": {
+      "decision": "keep",
+      "code": "",
+      "note": "Second candidate: 2129 sqft, built 2012, 2.5 baths, lot 7,986 sqft; no pool; 100% complete."
+    },
+    "812747": {
+      "decision": "keep",
+      "code": "",
+      "note": "Third candidate: 2163 sqft, built 2012, 2.5 baths, lot 8,035 sqft; no pool; 100% complete."
+    },
+    "894023": {
+      "decision": "reject",
+      "code": "R7",
+      "note": "R7 warning flagged on property; rejected based on warning evidence; 2194 sqft, built 2018, with pool; lot 14,685 sqft."
+    },
+    "812748": {
+      "decision": "keep",
+      "code": "",
+      "note": "Fifth candidate: 2244 sqft, built 2012, 2.5 baths, lot 5,975 sqft; no pool; 100% complete."
+    }
+  },
+  "comparison": {
+    "rows": [
+      {
+        "prop_id": 894022,
+        "market_value": 910217.0,
+        "adj_land": -60459.0,
+        "adj_size": -8004,
+        "adj_age": -18498,
+        "adjusted_value": 823256.0,
+        "gross_pct": 9.6,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 812749,
+        "market_value": 720000.0,
+        "adj_land": -6333.0,
+        "adj_size": -13030,
+        "adj_age": 6527,
+        "adjusted_value": 707164.0,
+        "gross_pct": 3.6,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 812747,
+        "market_value": 858849.0,
+        "adj_land": -6778.0,
+        "adj_size": -25570,
+        "adj_age": 9295,
+        "adjusted_value": 835796.0,
+        "gross_pct": 4.8,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 812748,
+        "market_value": 725000.0,
+        "adj_land": 10425.0,
+        "adj_size": -31027,
+        "adj_age": 6962,
+        "adjusted_value": 711360.0,
+        "gross_pct": 6.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      }
+    ],
+    "kept": [
+      894022,
+      812749,
+      812747,
+      812748
+    ],
+    "indicated_value": 767308.0,
+    "gap": 0.192117728687892,
+    "subject_prop_id": 303184,
+    "subject_market_value": 949777.0,
+    "outcome": "abstain",
+    "reason": "A1",
+    "source": "every figure comes from homes.<column> for the prop_id on its row"
+  },
+  "sensitivity": null,
+  "review_variant": null,
+  "approved_at": null,
+  "corrections": [],
+  "prior_result": null,
+  "model_usage": {
+    "calls": 5,
+    "input_tokens": 16108,
+    "output_tokens": 3228
+  },
+  "elapsed_seconds": 19.774,
+  "trace": [
+    {
+      "tool": "search_roll",
+      "arguments": {
+        "subject_prop_id": 303184,
+        "tier": 1
+      },
+      "ok": true,
+      "result": {
+        "subject_prop_id": 303184,
+        "filters": {
+          "tier": 1,
+          "hood_cd": "K3009",
+          "class_cd": "R4",
+          "conditions": [
+            "A"
+          ],
+          "area_min": 1840,
+          "area_max": 2248,
+          "year_min": 2009,
+          "year_max": 2019
+        },
+        "n_found": 5,
+        "candidates": [
+          {
+            "prop_id": 894022,
+            "hood_cd": "K3009",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2080.0,
+            "yr_built": 2018,
+            "lot_sqft": 13761.0,
+            "baths": 2.5,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 812749,
+            "hood_cd": "K3009",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2129.0,
+            "yr_built": 2012,
+            "lot_sqft": 7986.0,
+            "baths": 2.5,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 812747,
+            "hood_cd": "K3009",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2163.0,
+            "yr_built": 2012,
+            "lot_sqft": 8035.0,
+            "baths": 2.5,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 894023,
+            "hood_cd": "K3009",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2194.0,
+            "yr_built": 2018,
+            "lot_sqft": 14685.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 812748,
+            "hood_cd": "K3009",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2244.0,
+            "yr_built": 2012,
+            "lot_sqft": 5975.0,
+            "baths": 2.5,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          }
+        ],
+        "n_usable": 4
+      }
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 894023
+      },
+      "ok": true,
+      "result": {
+        "prop_id": 894023,
+        "lot_sqft": 14685.0,
+        "segments": [
+          {
+            "land_type_desc": "Land",
+            "size_acres": 0.3371,
+            "size_sqft": 14685
+          }
+        ]
+      }
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 894022,
+            "decision": "keep",
+            "code": "",
+            "note": "First-ranked usable candidate: 2080 sqft, built 2018, 2.5 baths, no pool, lot 13,761 sqft; 100% complete; matches subject's size and age range."
+          },
+          {
+            "prop_id": 812749,
+            "decision": "keep",
+            "code": "",
+            "note": "Second candidate: 2129 sqft, built 2012, 2.5 baths, lot 7,986 sqft; no pool; 100% complete."
+          },
+          {
+            "prop_id": 812747,
+            "decision": "keep",
+            "code": "",
+            "note": "Third candidate: 2163 sqft, built 2012, 2.5 baths, lot 8,035 sqft; no pool; 100% complete."
+          },
+          {
+            "prop_id": 894023,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning flagged on property; rejected based on warning evidence; 2194 sqft, built 2018, with pool; lot 14,685 sqft."
+          },
+          {
+            "prop_id": 812748,
+            "decision": "keep",
+            "code": "",
+            "note": "Fifth candidate: 2244 sqft, built 2012, 2.5 baths, lot 5,975 sqft; no pool; 100% complete."
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 894022,
+            "decision": "keep",
+            "code": "",
+            "note": "First-ranked usable candidate: 2080 sqft, built 2018, 2.5 baths, no pool, lot 13,761 sqft; 100% complete; matches subject's size and age range."
+          },
+          {
+            "prop_id": 812749,
+            "decision": "keep",
+            "code": "",
+            "note": "Second candidate: 2129 sqft, built 2012, 2.5 baths, lot 7,986 sqft; no pool; 100% complete."
+          },
+          {
+            "prop_id": 812747,
+            "decision": "keep",
+            "code": "",
+            "note": "Third candidate: 2163 sqft, built 2012, 2.5 baths, lot 8,035 sqft; no pool; 100% complete."
+          },
+          {
+            "prop_id": 894023,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning flagged on property; rejected based on warning evidence; 2194 sqft, built 2018, with pool; lot 14,685 sqft."
+          },
+          {
+            "prop_id": 812748,
+            "decision": "keep",
+            "code": "",
+            "note": "Fifth candidate: 2244 sqft, built 2012, 2.5 baths, lot 5,975 sqft; no pool; 100% complete."
+          }
+        ]
+      }
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 303184,
+        "comp_prop_ids": [
+          894022,
+          812749,
+          812747,
+          812748
+        ]
+      },
+      "ok": true,
+      "result": {
+        "rows": [
+          {
+            "prop_id": 894022,
+            "market_value": 910217.0,
+            "adj_land": -60459.0,
+            "adj_size": -8004,
+            "adj_age": -18498,
+            "adjusted_value": 823256.0,
+            "gross_pct": 9.6,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 812749,
+            "market_value": 720000.0,
+            "adj_land": -6333.0,
+            "adj_size": -13030,
+            "adj_age": 6527,
+            "adjusted_value": 707164.0,
+            "gross_pct": 3.6,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 812747,
+            "market_value": 858849.0,
+            "adj_land": -6778.0,
+            "adj_size": -25570,
+            "adj_age": 9295,
+            "adjusted_value": 835796.0,
+            "gross_pct": 4.8,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 812748,
+            "market_value": 725000.0,
+            "adj_land": 10425.0,
+            "adj_size": -31027,
+            "adj_age": 6962,
+            "adjusted_value": 711360.0,
+            "gross_pct": 6.7,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          }
+        ],
+        "kept": [
+          894022,
+          812749,
+          812747,
+          812748
+        ],
+        "indicated_value": 767308.0,
+        "gap": 0.192117728687892,
+        "subject_prop_id": 303184,
+        "subject_market_value": 949777.0,
+        "outcome": "abstain",
+        "reason": "A1",
+        "source": "every figure comes from homes.<column> for the prop_id on its row"
+      }
+    },
+    {
+      "tool": "finish_case",
+      "arguments": {},
+      "ok": true,
+      "result": {
+        "outcome": "abstain",
+        "reason": "A1",
+        "status": "awaiting_homeowner_review"
+      }
+    }
+  ]
+}

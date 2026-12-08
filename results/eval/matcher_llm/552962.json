@@ -1,0 +1,362 @@
+{
+  "subject_prop_id": 552962,
+  "address": "1815  VILLAGE OAK CT",
+  "hood_cd": "K3009",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    552965,
+    552971,
+    552975,
+    553028,
+    553030,
+    553083,
+    553019,
+    553021,
+    553025,
+    552961,
+    552976,
+    552958
+  ],
+  "market_value": 668451.0,
+  "median_adjusted": 660355.5,
+  "gap": 0.0121108353491879,
+  "comparison": [
+    {
+      "prop_id": 552965,
+      "market_value": 625000.0,
+      "adj_land": 784.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 625784.0,
+      "gross_pct": 0.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552971,
+      "market_value": 717907.0,
+      "adj_land": -66399.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 651508.0,
+      "gross_pct": 9.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552975,
+      "market_value": 635567.0,
+      "adj_land": -696.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 634871.0,
+      "gross_pct": 0.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 553028,
+      "market_value": 619744.0,
+      "adj_land": 2264.0,
+      "adj_size": -708,
+      "adj_age": 10656,
+      "adjusted_value": 631956.0,
+      "gross_pct": 2.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 553030,
+      "market_value": 647791.0,
+      "adj_land": 2003.0,
+      "adj_size": -764,
+      "adj_age": 11490,
+      "adjusted_value": 660520.0,
+      "gross_pct": 2.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 553083,
+      "market_value": 645178.0,
+      "adj_land": 4296.0,
+      "adj_size": -763,
+      "adj_age": 11480,
+      "adjusted_value": 660191.0,
+      "gross_pct": 2.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 553019,
+      "market_value": 656674.0,
+      "adj_land": 2467.0,
+      "adj_size": -782,
+      "adj_age": 15694,
+      "adjusted_value": 674053.0,
+      "gross_pct": 2.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 553021,
+      "market_value": 645138.0,
+      "adj_land": 2787.0,
+      "adj_size": -760,
+      "adj_age": 15245,
+      "adjusted_value": 662410.0,
+      "gross_pct": 2.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 553025,
+      "market_value": 753125.0,
+      "adj_land": 2409.0,
+      "adj_size": -975,
+      "adj_age": 19550,
+      "adjusted_value": 774109.0,
+      "gross_pct": 3.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552961,
+      "market_value": 749852.0,
+      "adj_land": 0.0,
+      "adj_size": 1938,
+      "adj_age": 0,
+      "adjusted_value": 751790.0,
+      "gross_pct": 0.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552976,
+      "market_value": 673781.0,
+      "adj_land": -638.0,
+      "adj_size": 2040,
+      "adj_age": 0,
+      "adjusted_value": 675183.0,
+      "gross_pct": 0.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552958,
+      "market_value": 750989.0,
+      "adj_land": -108204.0,
+      "adj_size": 2077,
+      "adj_age": -3760,
+      "adjusted_value": 641102.0,
+      "gross_pct": 15.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 35,
+      "usable": 33
+    }
+  ],
+  "seconds": 9.61,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 552962,
+    "address": "1815  VILLAGE OAK CT",
+    "neighborhood": "K3009",
+    "living_area_sqft": 2002.0,
+    "year_built": 2004,
+    "tcad_market_value": 668451.0,
+    "outcome": "abstain",
+    "reason": "A3",
+    "reason_meaning": "the gap is under 5%",
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 660355.5,
+    "gap_pct": 1.2,
+    "comparables": [
+      {
+        "prop_id": 552965,
+        "market_value": 625000.0,
+        "adj_land": 784.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 625784.0,
+        "gross_pct": 0.1,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552971,
+        "market_value": 717907.0,
+        "adj_land": -66399.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 651508.0,
+        "gross_pct": 9.2,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552975,
+        "market_value": 635567.0,
+        "adj_land": -696.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 634871.0,
+        "gross_pct": 0.1,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 553028,
+        "market_value": 619744.0,
+        "adj_land": 2264.0,
+        "adj_size": -708,
+        "adj_age": 10656,
+        "adjusted_value": 631956.0,
+        "gross_pct": 2.2,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 553030,
+        "market_value": 647791.0,
+        "adj_land": 2003.0,
+        "adj_size": -764,
+        "adj_age": 11490,
+        "adjusted_value": 660520.0,
+        "gross_pct": 2.2,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 553083,
+        "market_value": 645178.0,
+        "adj_land": 4296.0,
+        "adj_size": -763,
+        "adj_age": 11480,
+        "adjusted_value": 660191.0,
+        "gross_pct": 2.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 553019,
+        "market_value": 656674.0,
+        "adj_land": 2467.0,
+        "adj_size": -782,
+        "adj_age": 15694,
+        "adjusted_value": 674053.0,
+        "gross_pct": 2.9,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 553021,
+        "market_value": 645138.0,
+        "adj_land": 2787.0,
+        "adj_size": -760,
+        "adj_age": 15245,
+        "adjusted_value": 662410.0,
+        "gross_pct": 2.9,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 553025,
+        "market_value": 753125.0,
+        "adj_land": 2409.0,
+        "adj_size": -975,
+        "adj_age": 19550,
+        "adjusted_value": 774109.0,
+        "gross_pct": 3.0,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552961,
+        "market_value": 749852.0,
+        "adj_land": 0.0,
+        "adj_size": 1938,
+        "adj_age": 0,
+        "adjusted_value": 751790.0,
+        "gross_pct": 0.3,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552976,
+        "market_value": 673781.0,
+        "adj_land": -638.0,
+        "adj_size": 2040,
+        "adj_age": 0,
+        "adjusted_value": 675183.0,
+        "gross_pct": 0.4,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552958,
+        "market_value": 750989.0,
+        "adj_land": -108204.0,
+        "adj_size": 2077,
+        "adj_age": -3760,
+        "adjusted_value": 641102.0,
+        "gross_pct": 15.2,
+        "flags": [
+          "F3"
+        ]
+      }
+    ]
+  },
+  "summary": "Figures come from 2026 TCAD records. The abstain determination (A3) reflects that the gap is under 5% (gap_pct 1.2%), with a median_adjusted_value of 660355.5. The subject property 552962 at 1815 Village Oak Ct has living area 2002.0 sq ft, built in 2004, and a tcad_market_value of 668451.0. Because the gap_pct of 1.2% is below the case threshold (5%), this does not meet the criterion for a case. For reference, comparables include 552965 with adjusted_value 625784.0, 552971 with adjusted_value 651508.0, and 552975 with adjusted_value 634871.0. These three demonstrate adjusted values in the lower-to-mid 600k range relative to the subject, aligning with the median_adjusted_value. Additional nearby comparables exist (e.g., 553028, 553030), but the summary highlights the three cited. All figures come from 2026 TCAD records.",
+  "summary_outcome": "abstain",
+  "model_calls": 1,
+  "input_tokens": 1173,
+  "output_tokens": 2120
+}

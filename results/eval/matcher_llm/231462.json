@@ -1,0 +1,314 @@
+{
+  "subject_prop_id": 231462,
+  "address": "7001  TWIN CREST DR",
+  "hood_cd": "Y7000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    230062,
+    232351,
+    234004,
+    236500,
+    230083,
+    231473,
+    235411,
+    235260,
+    232488,
+    232522,
+    232422,
+    232462
+  ],
+  "market_value": 310694.0,
+  "median_adjusted": 325177.5,
+  "gap": -0.046616606693402514,
+  "comparison": [
+    {
+      "prop_id": 230062,
+      "market_value": 325503.0,
+      "adj_land": 7791.0,
+      "adj_size": 713,
+      "adj_age": -3412,
+      "adjusted_value": 330595.0,
+      "gross_pct": 3.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232351,
+      "market_value": 395817.0,
+      "adj_land": -52078.0,
+      "adj_size": 1216,
+      "adj_age": 4968,
+      "adjusted_value": 349923.0,
+      "gross_pct": 14.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 234004,
+      "market_value": 362494.0,
+      "adj_land": -20982.0,
+      "adj_size": 2941,
+      "adj_age": 6098,
+      "adjusted_value": 350551.0,
+      "gross_pct": 8.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 236500,
+      "market_value": 281056.0,
+      "adj_land": 9037.0,
+      "adj_size": -1762,
+      "adj_age": -705,
+      "adjusted_value": 287626.0,
+      "gross_pct": 4.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230083,
+      "market_value": 300099.0,
+      "adj_land": 9552.0,
+      "adj_size": 2832,
+      "adj_age": 3604,
+      "adjusted_value": 316087.0,
+      "gross_pct": 5.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 231473,
+      "market_value": 329868.0,
+      "adj_land": 4476.0,
+      "adj_size": -3619,
+      "adj_age": -2296,
+      "adjusted_value": 328429.0,
+      "gross_pct": 3.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235411,
+      "market_value": 269704.0,
+      "adj_land": 29696.0,
+      "adj_size": 3102,
+      "adj_age": -799,
+      "adjusted_value": 301703.0,
+      "gross_pct": 12.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235260,
+      "market_value": 376709.0,
+      "adj_land": -45835.0,
+      "adj_size": 4491,
+      "adj_age": 5566,
+      "adjusted_value": 340931.0,
+      "gross_pct": 14.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232488,
+      "market_value": 365744.0,
+      "adj_land": -19165.0,
+      "adj_size": -4905,
+      "adj_age": 1270,
+      "adjusted_value": 342944.0,
+      "gross_pct": 6.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232522,
+      "market_value": 285693.0,
+      "adj_land": 1464.0,
+      "adj_size": 3033,
+      "adj_age": 676,
+      "adjusted_value": 290866.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232422,
+      "market_value": 344000.0,
+      "adj_land": -22996.0,
+      "adj_size": -5136,
+      "adj_age": -3044,
+      "adjusted_value": 312824.0,
+      "gross_pct": 9.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232462,
+      "market_value": 362137.0,
+      "adj_land": -35042.0,
+      "adj_size": -6244,
+      "adj_age": 1075,
+      "adjusted_value": 321926.0,
+      "gross_pct": 11.7,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 17,
+      "usable": 17
+    }
+  ],
+  "seconds": 15.52,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 231462,
+    "address": "7001  TWIN CREST DR",
+    "neighborhood": "Y7000",
+    "living_area_sqft": 1444.0,
+    "year_built": 1963,
+    "tcad_market_value": 310694.0,
+    "outcome": "no_case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 325177.5,
+    "gap_pct": -4.7,
+    "comparables": [
+      {
+        "prop_id": 230062,
+        "market_value": 325503.0,
+        "adj_land": 7791.0,
+        "adj_size": 713,
+        "adj_age": -3412,
+        "adjusted_value": 330595.0,
+        "gross_pct": 3.7,
+        "flags": []
+      },
+      {
+        "prop_id": 232351,
+        "market_value": 395817.0,
+        "adj_land": -52078.0,
+        "adj_size": 1216,
+        "adj_age": 4968,
+        "adjusted_value": 349923.0,
+        "gross_pct": 14.7,
+        "flags": []
+      },
+      {
+        "prop_id": 234004,
+        "market_value": 362494.0,
+        "adj_land": -20982.0,
+        "adj_size": 2941,
+        "adj_age": 6098,
+        "adjusted_value": 350551.0,
+        "gross_pct": 8.3,
+        "flags": []
+      },
+      {
+        "prop_id": 236500,
+        "market_value": 281056.0,
+        "adj_land": 9037.0,
+        "adj_size": -1762,
+        "adj_age": -705,
+        "adjusted_value": 287626.0,
+        "gross_pct": 4.1,
+        "flags": []
+      },
+      {
+        "prop_id": 230083,
+        "market_value": 300099.0,
+        "adj_land": 9552.0,
+        "adj_size": 2832,
+        "adj_age": 3604,
+        "adjusted_value": 316087.0,
+        "gross_pct": 5.3,
+        "flags": []
+      },
+      {
+        "prop_id": 231473,
+        "market_value": 329868.0,
+        "adj_land": 4476.0,
+        "adj_size": -3619,
+        "adj_age": -2296,
+        "adjusted_value": 328429.0,
+        "gross_pct": 3.2,
+        "flags": []
+      },
+      {
+        "prop_id": 235411,
+        "market_value": 269704.0,
+        "adj_land": 29696.0,
+        "adj_size": 3102,
+        "adj_age": -799,
+        "adjusted_value": 301703.0,
+        "gross_pct": 12.5,
+        "flags": []
+      },
+      {
+        "prop_id": 235260,
+        "market_value": 376709.0,
+        "adj_land": -45835.0,
+        "adj_size": 4491,
+        "adj_age": 5566,
+        "adjusted_value": 340931.0,
+        "gross_pct": 14.8,
+        "flags": []
+      },
+      {
+        "prop_id": 232488,
+        "market_value": 365744.0,
+        "adj_land": -19165.0,
+        "adj_size": -4905,
+        "adj_age": 1270,
+        "adjusted_value": 342944.0,
+        "gross_pct": 6.9,
+        "flags": []
+      },
+      {
+        "prop_id": 232522,
+        "market_value": 285693.0,
+        "adj_land": 1464.0,
+        "adj_size": 3033,
+        "adj_age": 676,
+        "adjusted_value": 290866.0,
+        "gross_pct": 1.8,
+        "flags": []
+      },
+      {
+        "prop_id": 232422,
+        "market_value": 344000.0,
+        "adj_land": -22996.0,
+        "adj_size": -5136,
+        "adj_age": -3044,
+        "adjusted_value": 312824.0,
+        "gross_pct": 9.1,
+        "flags": []
+      },
+      {
+        "prop_id": 232462,
+        "market_value": 362137.0,
+        "adj_land": -35042.0,
+        "adj_size": -6244,
+        "adj_age": 1075,
+        "adjusted_value": 321926.0,
+        "gross_pct": 11.7,
+        "flags": []
+      }
+    ]
+  },
+  "summary": "According to a finished CompWise unequal-appraisal comparison, the subject property at 7001 TWIN CREST DR (Y7000) with TCAD market value 310694.0 is not out of line with similar homes. The median adjusted value for the area is 325177.5, and the gap_pct is -4.7, indicating the subject value sits roughly 4.7% below the median adjusted value. To illustrate comparables, several nearby properties were analyzed: property 230062 has an adjusted_value of 330595.0, property 232351 has an adjusted_value of 349923.0, and property 234004 has an adjusted_value of 350551.0. These adjusted values are in the same general range as the subject, supporting the no_case outcome. The input also lists case_gap_pct: 5, min_comparables: 5, and sensitivity_agreement_pct: 80. Figures come from 2026 TCAD records.",
+  "summary_outcome": "no_case",
+  "model_calls": 1,
+  "input_tokens": 1141,
+  "output_tokens": 3491
+}

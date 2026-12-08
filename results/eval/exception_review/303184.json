@@ -1,0 +1,212 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 303184,
+  "address": "2215  IVA LN",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "case",
+      "reason": null,
+      "tier": 2
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "case",
+      "reason": null,
+      "tier": 2
+    }
+  ],
+  "queue": [],
+  "decisions": {},
+  "trace": [],
+  "outcome": "case",
+  "reason": null,
+  "tier": 2,
+  "comps": [
+    552967,
+    894022,
+    552962,
+    552965,
+    552971,
+    552975,
+    552970,
+    552961,
+    552976,
+    552958,
+    552966,
+    552963
+  ],
+  "comparison": [
+    {
+      "prop_id": 552967,
+      "market_value": 793078.0,
+      "adj_land": 116093.0,
+      "adj_size": -2793,
+      "adj_age": 52187,
+      "adjusted_value": 958565.0,
+      "gross_pct": 21.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 894022,
+      "market_value": 910217.0,
+      "adj_land": -60459.0,
+      "adj_size": -8004,
+      "adj_age": -18498,
+      "adjusted_value": 823256.0,
+      "gross_pct": 9.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552962,
+      "market_value": 668451.0,
+      "adj_land": 120504.0,
+      "adj_size": 8426,
+      "adj_age": 40166,
+      "adjusted_value": 837547.0,
+      "gross_pct": 25.3,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552965,
+      "market_value": 625000.0,
+      "adj_land": 121288.0,
+      "adj_size": 7531,
+      "adj_age": 35899,
+      "adjusted_value": 789718.0,
+      "gross_pct": 26.4,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552971,
+      "market_value": 717907.0,
+      "adj_land": 54105.0,
+      "adj_size": 8071,
+      "adj_age": 38471,
+      "adjusted_value": 818554.0,
+      "gross_pct": 14.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552975,
+      "market_value": 635567.0,
+      "adj_land": 119808.0,
+      "adj_size": 7722,
+      "adj_age": 36808,
+      "adjusted_value": 799905.0,
+      "gross_pct": 25.9,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552970,
+      "market_value": 681550.0,
+      "adj_land": 119082.0,
+      "adj_size": -8516,
+      "adj_age": 41333,
+      "adjusted_value": 833449.0,
+      "gross_pct": 24.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552961,
+      "market_value": 749852.0,
+      "adj_land": 120504.0,
+      "adj_size": 12113,
+      "adj_age": 48306,
+      "adjusted_value": 930775.0,
+      "gross_pct": 24.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552976,
+      "market_value": 673781.0,
+      "adj_land": 119866.0,
+      "adj_size": 10607,
+      "adj_age": 40635,
+      "adjusted_value": 844889.0,
+      "gross_pct": 25.4,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552958,
+      "market_value": 750989.0,
+      "adj_land": 12300.0,
+      "adj_size": 10009,
+      "adj_age": 33839,
+      "adjusted_value": 807137.0,
+      "gross_pct": 7.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552966,
+      "market_value": 630687.0,
+      "adj_land": 116209.0,
+      "adj_size": 14457,
+      "adj_age": 35960,
+      "adjusted_value": 797313.0,
+      "gross_pct": 26.4,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552963,
+      "market_value": 674206.0,
+      "adj_land": 120504.0,
+      "adj_size": -15714,
+      "adj_age": 40741,
+      "adjusted_value": 819737.0,
+      "gross_pct": 26.2,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 821496.5,
+  "gap": 0.1350638097153332,
+  "market_value": 949777.0,
+  "sensitivity_ran": true,
+  "overrides": [],
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.35
+}

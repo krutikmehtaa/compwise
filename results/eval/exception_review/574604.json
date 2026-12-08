@@ -1,0 +1,184 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 574604,
+  "address": "7917  KENESHAW DR",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "abstain",
+      "reason": "A3",
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "abstain",
+      "reason": "A3",
+      "tier": 1
+    }
+  ],
+  "queue": [],
+  "decisions": {},
+  "trace": [],
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    330564,
+    333369,
+    333372,
+    574594,
+    333427,
+    324133,
+    333282,
+    333111,
+    333353,
+    574538,
+    333426,
+    574818
+  ],
+  "comparison": [
+    {
+      "prop_id": 330564,
+      "market_value": 471709.0,
+      "adj_land": -2062.0,
+      "adj_size": 128,
+      "adj_age": -2351,
+      "adjusted_value": 467424.0,
+      "gross_pct": 1.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 333369,
+      "market_value": 403877.0,
+      "adj_land": 3382.0,
+      "adj_size": -94,
+      "adj_age": -5181,
+      "adjusted_value": 401984.0,
+      "gross_pct": 2.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333372,
+      "market_value": 446211.0,
+      "adj_land": 11657.0,
+      "adj_size": 121,
+      "adj_age": -6699,
+      "adjusted_value": 451290.0,
+      "gross_pct": 4.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 574594,
+      "market_value": 460436.0,
+      "adj_land": 8582.0,
+      "adj_size": 383,
+      "adj_age": 0,
+      "adjusted_value": 469401.0,
+      "gross_pct": 1.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333427,
+      "market_value": 475463.0,
+      "adj_land": -8092.0,
+      "adj_size": 380,
+      "adj_age": -2328,
+      "adjusted_value": 465423.0,
+      "gross_pct": 2.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324133,
+      "market_value": 445069.0,
+      "adj_land": 6704.0,
+      "adj_size": 355,
+      "adj_age": 6516,
+      "adjusted_value": 458644.0,
+      "gross_pct": 3.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333282,
+      "market_value": 461505.0,
+      "adj_land": 6556.0,
+      "adj_size": 381,
+      "adj_age": -7005,
+      "adjusted_value": 461437.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333111,
+      "market_value": 404120.0,
+      "adj_land": 11452.0,
+      "adj_size": -392,
+      "adj_age": 0,
+      "adjusted_value": 415180.0,
+      "gross_pct": 2.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333353,
+      "market_value": 445149.0,
+      "adj_land": 529.0,
+      "adj_size": 575,
+      "adj_age": -6333,
+      "adjusted_value": 439920.0,
+      "gross_pct": 1.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 574538,
+      "market_value": 456353.0,
+      "adj_land": 12878.0,
+      "adj_size": -1015,
+      "adj_age": 0,
+      "adjusted_value": 468216.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333426,
+      "market_value": 444255.0,
+      "adj_land": 9224.0,
+      "adj_size": 1075,
+      "adj_age": -2189,
+      "adjusted_value": 452365.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 574818,
+      "market_value": 445545.0,
+      "adj_land": -29262.0,
+      "adj_size": -884,
+      "adj_age": 1817,
+      "adjusted_value": 417216.0,
+      "gross_pct": 7.2,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 455504.5,
+  "gap": 0.02172479704480048,
+  "market_value": 465620.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.54
+}

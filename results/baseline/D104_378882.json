@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 378882,
+  "address": "3510  OAK CREEK DR",
+  "hood_cd": "V0510",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    378879,
+    378834,
+    378698,
+    378685,
+    378800,
+    378803,
+    427264,
+    479408,
+    505658,
+    378662,
+    427016,
+    378792
+  ],
+  "market_value": 385343.0,
+  "median_adjusted": 418704.5,
+  "gap": -0.08657611530506587,
+  "comparison": [
+    {
+      "prop_id": 378879,
+      "market_value": 431932.0,
+      "adj_land": -792.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 431140.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 378834,
+      "market_value": 396795.0,
+      "adj_land": -837.0,
+      "adj_size": 166,
+      "adj_age": -4715,
+      "adjusted_value": 391409.0,
+      "gross_pct": 1.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 378698,
+      "market_value": 436813.0,
+      "adj_land": -11460.0,
+      "adj_size": -187,
+      "adj_age": 7954,
+      "adjusted_value": 433120.0,
+      "gross_pct": 4.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 378685,
+      "market_value": 418448.0,
+      "adj_land": -2371.0,
+      "adj_size": 361,
+      "adj_age": 0,
+      "adjusted_value": 416438.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 378800,
+      "market_value": 425047.0,
+      "adj_land": -3539.0,
+      "adj_size": -368,
+      "adj_age": -5226,
+      "adjusted_value": 415914.0,
+      "gross_pct": 2.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 378803,
+      "market_value": 425140.0,
+      "adj_land": -1850.0,
+      "adj_size": -371,
+      "adj_age": -5261,
+      "adjusted_value": 417658.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 427264,
+      "market_value": 462157.0,
+      "adj_land": -13444.0,
+      "adj_size": 612,
+      "adj_age": 2885,
+      "adjusted_value": 452210.0,
+      "gross_pct": 3.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 479408,
+      "market_value": 386322.0,
+      "adj_land": -7777.0,
+      "adj_size": 1239,
+      "adj_age": -8733,
+      "adjusted_value": 371051.0,
+      "gross_pct": 4.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 505658,
+      "market_value": 427520.0,
+      "adj_land": -3696.0,
+      "adj_size": -2577,
+      "adj_age": -5272,
+      "adjusted_value": 415975.0,
+      "gross_pct": 2.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 378662,
+      "market_value": 443746.0,
+      "adj_land": -10877.0,
+      "adj_size": -2854,
+      "adj_age": 10906,
+      "adjusted_value": 440921.0,
+      "gross_pct": 5.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 427016,
+      "market_value": 432296.0,
+      "adj_land": -10436.0,
+      "adj_size": 3364,
+      "adj_age": 2616,
+      "adjusted_value": 427840.0,
+      "gross_pct": 3.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 378792,
+      "market_value": 447626.0,
+      "adj_land": -19147.0,
+      "adj_size": -3363,
+      "adj_age": -5365,
+      "adjusted_value": 419751.0,
+      "gross_pct": 6.2,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 107,
+      "usable": 99
+    }
+  ],
+  "seconds": 0.11
+}

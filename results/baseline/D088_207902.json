@@ -1,0 +1,190 @@
+{
+  "subject_prop_id": 207902,
+  "address": "4902  BROADHILL DR",
+  "hood_cd": "D4009",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 2,
+  "comps": [
+    207696,
+    207730,
+    207695,
+    207738,
+    209696,
+    209665,
+    207722,
+    207776,
+    207877,
+    207816,
+    205630,
+    207886
+  ],
+  "market_value": 457483.0,
+  "median_adjusted": 474841.0,
+  "gap": -0.03794239348784545,
+  "comparison": [
+    {
+      "prop_id": 207696,
+      "market_value": 469393.0,
+      "adj_land": -4803.0,
+      "adj_size": 352,
+      "adj_age": 12920,
+      "adjusted_value": 477862.0,
+      "gross_pct": 3.9,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 207730,
+      "market_value": 494995.0,
+      "adj_land": -1467.0,
+      "adj_size": -1939,
+      "adj_age": 20113,
+      "adjusted_value": 511702.0,
+      "gross_pct": 4.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 207695,
+      "market_value": 503787.0,
+      "adj_land": -4750.0,
+      "adj_size": -3538,
+      "adj_age": 5857,
+      "adjusted_value": 501356.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 207738,
+      "market_value": 463000.0,
+      "adj_land": -1834.0,
+      "adj_size": -3249,
+      "adj_age": 17848,
+      "adjusted_value": 475765.0,
+      "gross_pct": 5.0,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 209696,
+      "market_value": 462384.0,
+      "adj_land": 916.0,
+      "adj_size": -4631,
+      "adj_age": -2571,
+      "adjusted_value": 456098.0,
+      "gross_pct": 1.8,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 209665,
+      "market_value": 468098.0,
+      "adj_land": 3334.0,
+      "adj_size": 7790,
+      "adj_age": -5305,
+      "adjusted_value": 473917.0,
+      "gross_pct": 3.5,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 207722,
+      "market_value": 414692.0,
+      "adj_land": -2566.0,
+      "adj_size": 6048,
+      "adj_age": 10297,
+      "adjusted_value": 428471.0,
+      "gross_pct": 4.6,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 207776,
+      "market_value": 388191.0,
+      "adj_land": -745.0,
+      "adj_size": 5454,
+      "adj_age": 12688,
+      "adjusted_value": 405588.0,
+      "gross_pct": 4.9,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 207877,
+      "market_value": 447220.0,
+      "adj_land": 1.0,
+      "adj_size": 8650,
+      "adj_age": 0,
+      "adjusted_value": 455871.0,
+      "gross_pct": 1.9,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 207816,
+      "market_value": 528564.0,
+      "adj_land": -350.0,
+      "adj_size": -12207,
+      "adj_age": 0,
+      "adjusted_value": 516007.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 205630,
+      "market_value": 458000.0,
+      "adj_land": -2044.0,
+      "adj_size": -9468,
+      "adj_age": 17483,
+      "adjusted_value": 463971.0,
+      "gross_pct": 6.3,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 207886,
+      "market_value": 465919.0,
+      "adj_land": 275.0,
+      "adj_size": 14942,
+      "adj_age": 0,
+      "adjusted_value": 481136.0,
+      "gross_pct": 3.3,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 3,
+      "usable": 3
+    },
+    {
+      "tier": 2,
+      "found": 38,
+      "usable": 35
+    }
+  ],
+  "seconds": 0.08
+}

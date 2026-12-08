@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 759790,
+  "address": "12008  HERB BROOKS DR",
+  "hood_cd": "I0380",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    735482,
+    735486,
+    735377,
+    735402,
+    735480,
+    759744,
+    759750,
+    759753,
+    759757,
+    759759,
+    759761,
+    759782
+  ],
+  "market_value": 429897.0,
+  "median_adjusted": 431642.5,
+  "gap": -0.004060274903058174,
+  "comparison": [
+    {
+      "prop_id": 735482,
+      "market_value": 424681.0,
+      "adj_land": -451.0,
+      "adj_size": 0,
+      "adj_age": 2210,
+      "adjusted_value": 426440.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 735486,
+      "market_value": 433460.0,
+      "adj_land": -7518.0,
+      "adj_size": -3349,
+      "adj_age": 2227,
+      "adjusted_value": 424820.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 735377,
+      "market_value": 389977.0,
+      "adj_land": -5046.0,
+      "adj_size": 3607,
+      "adj_age": 0,
+      "adjusted_value": 388538.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 735402,
+      "market_value": 427271.0,
+      "adj_land": 1412.0,
+      "adj_size": 4475,
+      "adj_age": 0,
+      "adjusted_value": 433158.0,
+      "gross_pct": 1.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 735480,
+      "market_value": 436502.0,
+      "adj_land": -7718.0,
+      "adj_size": 4477,
+      "adj_age": 0,
+      "adjusted_value": 433261.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 759744,
+      "market_value": 438738.0,
+      "adj_land": -9945.0,
+      "adj_size": 4478,
+      "adj_age": 0,
+      "adjusted_value": 433271.0,
+      "gross_pct": 3.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 759750,
+      "market_value": 434753.0,
+      "adj_land": -12031.0,
+      "adj_size": 4357,
+      "adj_age": 0,
+      "adjusted_value": 427079.0,
+      "gross_pct": 3.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 759753,
+      "market_value": 428002.0,
+      "adj_land": 791.0,
+      "adj_size": 4478,
+      "adj_age": 0,
+      "adjusted_value": 433271.0,
+      "gross_pct": 1.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 759757,
+      "market_value": 431293.0,
+      "adj_land": -8571.0,
+      "adj_size": 4357,
+      "adj_age": 0,
+      "adjusted_value": 427079.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 759759,
+      "market_value": 446591.0,
+      "adj_land": -7231.0,
+      "adj_size": 4687,
+      "adj_age": 0,
+      "adjusted_value": 444047.0,
+      "gross_pct": 2.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 759761,
+      "market_value": 437204.0,
+      "adj_land": -5987.0,
+      "adj_size": 4526,
+      "adj_age": 0,
+      "adjusted_value": 435743.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 759782,
+      "market_value": 440396.0,
+      "adj_land": -14685.0,
+      "adj_size": 4416,
+      "adj_age": 0,
+      "adjusted_value": 430127.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 120,
+      "usable": 120
+    }
+  ],
+  "seconds": 0.09
+}

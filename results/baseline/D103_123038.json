@@ -1,0 +1,47 @@
+{
+  "subject_prop_id": 123038,
+  "address": "3405  MOUNT BONNELL DR",
+  "hood_cd": "X6500",
+  "outcome": "abstain",
+  "reason": "A1",
+  "tier": 3,
+  "comps": [
+    124761
+  ],
+  "market_value": 1670887.0,
+  "median_adjusted": 1506862.0,
+  "gap": 0.09816642298372062,
+  "comparison": [
+    {
+      "prop_id": 124761,
+      "market_value": 1471167.0,
+      "adj_land": -48189.0,
+      "adj_size": 50419,
+      "adj_age": 33465,
+      "adjusted_value": 1506862.0,
+      "gross_pct": 9.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 0,
+      "usable": 0
+    },
+    {
+      "tier": 2,
+      "found": 1,
+      "usable": 1
+    },
+    {
+      "tier": 3,
+      "found": 1,
+      "usable": 1
+    }
+  ],
+  "seconds": 0.07
+}

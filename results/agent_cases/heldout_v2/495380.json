@@ -1,0 +1,1069 @@
+{
+  "subject_id": 495380,
+  "rules_version": "1.0",
+  "data_year": 2026,
+  "subject_profile": {
+    "prop_id": 495380,
+    "hood_cd": "N2000",
+    "class_cd": "R2",
+    "condition_cd": "A",
+    "living_area": 9422.0,
+    "yr_built": 2008,
+    "lot_sqft": 100885.0,
+    "baths": 7.0,
+    "has_pool": true,
+    "n_main_buildings": 1,
+    "n_second_units": 0,
+    "pct_complete": 100.0,
+    "ineligible_codes": []
+  },
+  "subject_value_context": {
+    "market_value": 4075158.0,
+    "appraised_value": 4075158.0
+  },
+  "limits": {
+    "max_model_turns": 24,
+    "max_tool_calls": 32,
+    "max_seconds": 120,
+    "max_errors": 3
+  },
+  "status": "awaiting_homeowner_review",
+  "outcome": "case",
+  "reason": null,
+  "model_turns": 10,
+  "tool_calls": 10,
+  "errors_in_row": 0,
+  "searched": {
+    "1": {
+      "found": 4,
+      "usable": 4,
+      "ranked_ids": [
+        495476,
+        495397,
+        495503,
+        495505
+      ]
+    },
+    "2": {
+      "found": 9,
+      "usable": 8,
+      "ranked_ids": [
+        495476,
+        495397,
+        495503,
+        495423,
+        495505,
+        495390,
+        375115,
+        959088,
+        495289
+      ]
+    }
+  },
+  "seen": {
+    "495476": {
+      "prop_id": 495476,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 9347.5,
+      "yr_built": 2007,
+      "lot_sqft": 43865.0,
+      "baths": 6.0,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "495397": {
+      "prop_id": 495397,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 9301.0,
+      "yr_built": 2007,
+      "lot_sqft": 81152.0,
+      "baths": 5.0,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "495503": {
+      "prop_id": 495503,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 9772.5,
+      "yr_built": 2007,
+      "lot_sqft": 45346.0,
+      "baths": 7.0,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "495505": {
+      "prop_id": 495505,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 10023.0,
+      "yr_built": 2006,
+      "lot_sqft": 88514.0,
+      "baths": 7.0,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "495423": {
+      "prop_id": 495423,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 8936.0,
+      "yr_built": 2002,
+      "lot_sqft": 45520.0,
+      "baths": 8.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "495390": {
+      "prop_id": 495390,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 8462.0,
+      "yr_built": 2007,
+      "lot_sqft": 44126.0,
+      "baths": 7.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "375115": {
+      "prop_id": 375115,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 10415.0,
+      "yr_built": 2002,
+      "lot_sqft": 85770.0,
+      "baths": 6.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "959088": {
+      "prop_id": 959088,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 10484.0,
+      "yr_built": 2007,
+      "lot_sqft": 83200.0,
+      "baths": 7.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 88.0,
+      "warnings": [
+        "R9"
+      ]
+    },
+    "495289": {
+      "prop_id": 495289,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 8175.0,
+      "yr_built": 2006,
+      "lot_sqft": 162653.0,
+      "baths": 8.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    }
+  },
+  "inspected": [],
+  "decisions": {
+    "495476": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 1 candidate; matches subject physically (area ~9.3k, 2007 build, 6 baths, pool) with similar lot size; no warnings observed; selected in order as top match."
+    },
+    "495397": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 1 candidate; matches subject physically (area ~9.3k, 2007 build, 5 baths, pool); next best after 495476."
+    },
+    "495503": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 1 candidate; matches subject physically (area ~9.8k, 2007 build, 7 baths, pool); strong match."
+    },
+    "495505": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 1 candidate; matches subject physically (area ~10.0k, 2006 build, 7 baths, pool); good fit."
+    },
+    "495423": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 unique candidate; good physical match (area ~8.9k, 2002, 8.5 baths, pool); no warnings observed."
+    },
+    "495390": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 unique candidate; good physical match (area ~8.5k, 2007, 7 baths, pool); next best after prior keeps."
+    },
+    "375115": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 unique candidate; large living area (~10.4k), 2002 build, 6.5 baths, pool; solid match."
+    },
+    "959088": {
+      "decision": "reject",
+      "code": "R9",
+      "note": "R9 warning present; reject based on evidence of issue flagged in data."
+    },
+    "495289": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 unique candidate; good physical match (area ~8.18k, 2006, 8.5 baths, pool)."
+    }
+  },
+  "comparison": {
+    "rows": [
+      {
+        "prop_id": 495476,
+        "market_value": 3896818.0,
+        "adj_land": -50887.0,
+        "adj_size": 18859,
+        "adj_age": 23663,
+        "adjusted_value": 3888453.0,
+        "gross_pct": 2.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495397,
+        "market_value": 3100000.0,
+        "adj_land": -20484.0,
+        "adj_size": 20813,
+        "adj_age": 15998,
+        "adjusted_value": 3116327.0,
+        "gross_pct": 1.8,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 495503,
+        "market_value": 3685894.0,
+        "adj_land": -55097.0,
+        "adj_size": -77152,
+        "adj_age": 21511,
+        "adjusted_value": 3575156.0,
+        "gross_pct": 4.2,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 495423,
+        "market_value": 3456227.0,
+        "adj_land": 200286.0,
+        "adj_size": 118391,
+        "adj_age": 130610,
+        "adjusted_value": 3905514.0,
+        "gross_pct": 13.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495505,
+        "market_value": 4248683.0,
+        "adj_land": -12273.0,
+        "adj_size": -165300,
+        "adj_age": 55135,
+        "adjusted_value": 4126245.0,
+        "gross_pct": 5.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 495390,
+        "market_value": 3400000.0,
+        "adj_land": 75979.0,
+        "adj_size": 226477,
+        "adj_age": 19963,
+        "adjusted_value": 3722419.0,
+        "gross_pct": 9.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 375115,
+        "market_value": 3675000.0,
+        "adj_land": -101249.0,
+        "adj_size": -199656,
+        "adj_age": 125644,
+        "adjusted_value": 3499739.0,
+        "gross_pct": 11.6,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 495289,
+        "market_value": 3589000.0,
+        "adj_land": -285110.0,
+        "adj_size": 278262,
+        "adj_age": 36484,
+        "adjusted_value": 3618636.0,
+        "gross_pct": 16.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      }
+    ],
+    "kept": [
+      495476,
+      495397,
+      495503,
+      495423,
+      495505,
+      495390,
+      375115,
+      495289
+    ],
+    "indicated_value": 3670527.5,
+    "gap": 0.09929197837237232,
+    "subject_prop_id": 495380,
+    "subject_market_value": 4075158.0,
+    "outcome": "case_pending_sensitivity",
+    "reason": null,
+    "source": "every figure comes from homes.<column> for the prop_id on its row"
+  },
+  "sensitivity": {
+    "alternatives": [
+      [
+        "drop 495476",
+        0.1120255950812214
+      ],
+      [
+        "drop 495397",
+        0.08655836166352324
+      ],
+      [
+        "drop 495503",
+        0.08655836166352324
+      ],
+      [
+        "drop 495423",
+        0.1120255950812214
+      ],
+      [
+        "drop 495505",
+        0.1120255950812214
+      ],
+      [
+        "drop 495390",
+        0.1120255950812214
+      ],
+      [
+        "drop 375115",
+        0.08655836166352324
+      ],
+      [
+        "drop 495289",
+        0.08655836166352324
+      ],
+      [
+        "k = 0.5",
+        0.11378736726281533
+      ],
+      [
+        "no age adjustment",
+        0.10621772211040652
+      ]
+    ],
+    "share_holding": 1.0,
+    "case_stands": true
+  },
+  "review_variant": null,
+  "approved_at": null,
+  "corrections": [],
+  "prior_result": null,
+  "model_usage": {
+    "calls": 10,
+    "input_tokens": 66636,
+    "output_tokens": 7006
+  },
+  "elapsed_seconds": 44.507,
+  "trace": [
+    {
+      "tool": "search_roll",
+      "arguments": {
+        "subject_prop_id": 495380,
+        "tier": 1
+      },
+      "ok": true,
+      "result": {
+        "subject_prop_id": 495380,
+        "filters": {
+          "tier": 1,
+          "hood_cd": "N2000",
+          "class_cd": "R2",
+          "conditions": [
+            "A"
+          ],
+          "area_min": 8480,
+          "area_max": 10364,
+          "year_min": 2003,
+          "year_max": 2013
+        },
+        "n_found": 4,
+        "candidates": [
+          {
+            "prop_id": 495476,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 9347.5,
+            "yr_built": 2007,
+            "lot_sqft": 43865.0,
+            "baths": 6.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 495397,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 9301.0,
+            "yr_built": 2007,
+            "lot_sqft": 81152.0,
+            "baths": 5.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 495503,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 9772.5,
+            "yr_built": 2007,
+            "lot_sqft": 45346.0,
+            "baths": 7.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 495505,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 10023.0,
+            "yr_built": 2006,
+            "lot_sqft": 88514.0,
+            "baths": 7.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          }
+        ],
+        "n_usable": 4
+      }
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 495476,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 1 candidate; matches subject physically (area ~9.3k, 2007 build, 6 baths, pool) with similar lot size; no warnings observed; selected in order as top match."
+          },
+          {
+            "prop_id": 495397,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 1 candidate; matches subject physically (area ~9.3k, 2007 build, 5 baths, pool); next best after 495476."
+          },
+          {
+            "prop_id": 495503,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 1 candidate; matches subject physically (area ~9.8k, 2007 build, 7 baths, pool); strong match."
+          },
+          {
+            "prop_id": 495505,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 1 candidate; matches subject physically (area ~10.0k, 2006 build, 7 baths, pool); good fit."
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 495476,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 1 candidate; matches subject physically (area ~9.3k, 2007 build, 6 baths, pool) with similar lot size; no warnings observed; selected in order as top match."
+          },
+          {
+            "prop_id": 495397,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 1 candidate; matches subject physically (area ~9.3k, 2007 build, 5 baths, pool); next best after 495476."
+          },
+          {
+            "prop_id": 495503,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 1 candidate; matches subject physically (area ~9.8k, 2007 build, 7 baths, pool); strong match."
+          },
+          {
+            "prop_id": 495505,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 1 candidate; matches subject physically (area ~10.0k, 2006 build, 7 baths, pool); good fit."
+          }
+        ]
+      }
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 495380,
+        "comp_prop_ids": [
+          495476,
+          495397,
+          495503,
+          495505
+        ]
+      },
+      "ok": false,
+      "error": "Tier 1 has only 4 usable homes (fewer than 8): call search_roll with tier 2 next"
+    },
+    {
+      "tool": "search_roll",
+      "arguments": {
+        "subject_prop_id": 495380,
+        "tier": 2
+      },
+      "ok": true,
+      "result": {
+        "subject_prop_id": 495380,
+        "filters": {
+          "tier": 2,
+          "hood_cd": "N2000",
+          "class_cd": "R2",
+          "conditions": [
+            "F",
+            "A",
+            "G"
+          ],
+          "area_min": 8009,
+          "area_max": 10835,
+          "year_min": 1998,
+          "year_max": 2018
+        },
+        "n_found": 9,
+        "candidates": [
+          {
+            "prop_id": 495476,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 9347.5,
+            "yr_built": 2007,
+            "lot_sqft": 43865.0,
+            "baths": 6.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 495397,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 9301.0,
+            "yr_built": 2007,
+            "lot_sqft": 81152.0,
+            "baths": 5.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 495503,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 9772.5,
+            "yr_built": 2007,
+            "lot_sqft": 45346.0,
+            "baths": 7.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 495423,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 8936.0,
+            "yr_built": 2002,
+            "lot_sqft": 45520.0,
+            "baths": 8.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 495505,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 10023.0,
+            "yr_built": 2006,
+            "lot_sqft": 88514.0,
+            "baths": 7.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 495390,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 8462.0,
+            "yr_built": 2007,
+            "lot_sqft": 44126.0,
+            "baths": 7.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 375115,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 10415.0,
+            "yr_built": 2002,
+            "lot_sqft": 85770.0,
+            "baths": 6.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 959088,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 10484.0,
+            "yr_built": 2007,
+            "lot_sqft": 83200.0,
+            "baths": 7.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 88.0,
+            "warnings": [
+              "R9"
+            ]
+          },
+          {
+            "prop_id": 495289,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 8175.0,
+            "yr_built": 2006,
+            "lot_sqft": 162653.0,
+            "baths": 8.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          }
+        ],
+        "n_usable": 8
+      }
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 495423,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 unique candidate; good physical match (area ~8.9k, 2002, 8.5 baths, pool); no warnings observed."
+          },
+          {
+            "prop_id": 495390,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 unique candidate; good physical match (area ~8.5k, 2007, 7 baths, pool); next best after prior keeps."
+          },
+          {
+            "prop_id": 375115,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 unique candidate; large living area (~10.4k), 2002 build, 6.5 baths, pool; solid match."
+          },
+          {
+            "prop_id": 959088,
+            "decision": "reject",
+            "code": "R9",
+            "note": "R9 warning present; reject based on evidence of issue flagged in data."
+          },
+          {
+            "prop_id": 495289,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 unique candidate; good physical match (area ~8.18k, 2006, 8.5 baths, pool)."
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 495423,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 unique candidate; good physical match (area ~8.9k, 2002, 8.5 baths, pool); no warnings observed."
+          },
+          {
+            "prop_id": 495390,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 unique candidate; good physical match (area ~8.5k, 2007, 7 baths, pool); next best after prior keeps."
+          },
+          {
+            "prop_id": 375115,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 unique candidate; large living area (~10.4k), 2002 build, 6.5 baths, pool; solid match."
+          },
+          {
+            "prop_id": 959088,
+            "decision": "reject",
+            "code": "R9",
+            "note": "R9 warning present; reject based on evidence of issue flagged in data."
+          },
+          {
+            "prop_id": 495289,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 unique candidate; good physical match (area ~8.18k, 2006, 8.5 baths, pool)."
+          }
+        ]
+      }
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 495380,
+        "comp_prop_ids": [
+          495476,
+          495397,
+          495503,
+          495505,
+          495423,
+          495390,
+          375115,
+          495289
+        ]
+      },
+      "ok": false,
+      "error": "compare exactly these kept homes, closest first: [495476, 495397, 495503, 495423, 495505, 495390, 375115, 495289]"
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 495380,
+        "comp_prop_ids": [
+          495476,
+          495397,
+          495503,
+          495423,
+          495505,
+          495390,
+          375115,
+          495289
+        ]
+      },
+      "ok": true,
+      "result": {
+        "rows": [
+          {
+            "prop_id": 495476,
+            "market_value": 3896818.0,
+            "adj_land": -50887.0,
+            "adj_size": 18859,
+            "adj_age": 23663,
+            "adjusted_value": 3888453.0,
+            "gross_pct": 2.4,
+            "flags": [],
+            "rejected": null
+          },
+          {
+            "prop_id": 495397,
+            "market_value": 3100000.0,
+            "adj_land": -20484.0,
+            "adj_size": 20813,
+            "adj_age": 15998,
+            "adjusted_value": 3116327.0,
+            "gross_pct": 1.8,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 495503,
+            "market_value": 3685894.0,
+            "adj_land": -55097.0,
+            "adj_size": -77152,
+            "adj_age": 21511,
+            "adjusted_value": 3575156.0,
+            "gross_pct": 4.2,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 495423,
+            "market_value": 3456227.0,
+            "adj_land": 200286.0,
+            "adj_size": 118391,
+            "adj_age": 130610,
+            "adjusted_value": 3905514.0,
+            "gross_pct": 13.0,
+            "flags": [],
+            "rejected": null
+          },
+          {
+            "prop_id": 495505,
+            "market_value": 4248683.0,
+            "adj_land": -12273.0,
+            "adj_size": -165300,
+            "adj_age": 55135,
+            "adjusted_value": 4126245.0,
+            "gross_pct": 5.5,
+            "flags": [],
+            "rejected": null
+          },
+          {
+            "prop_id": 495390,
+            "market_value": 3400000.0,
+            "adj_land": 75979.0,
+            "adj_size": 226477,
+            "adj_age": 19963,
+            "adjusted_value": 3722419.0,
+            "gross_pct": 9.5,
+            "flags": [],
+            "rejected": null
+          },
+          {
+            "prop_id": 375115,
+            "market_value": 3675000.0,
+            "adj_land": -101249.0,
+            "adj_size": -199656,
+            "adj_age": 125644,
+            "adjusted_value": 3499739.0,
+            "gross_pct": 11.6,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 495289,
+            "market_value": 3589000.0,
+            "adj_land": -285110.0,
+            "adj_size": 278262,
+            "adj_age": 36484,
+            "adjusted_value": 3618636.0,
+            "gross_pct": 16.7,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          }
+        ],
+        "kept": [
+          495476,
+          495397,
+          495503,
+          495423,
+          495505,
+          495390,
+          375115,
+          495289
+        ],
+        "indicated_value": 3670527.5,
+        "gap": 0.09929197837237232,
+        "subject_prop_id": 495380,
+        "subject_market_value": 4075158.0,
+        "outcome": "case_pending_sensitivity",
+        "reason": null,
+        "source": "every figure comes from homes.<column> for the prop_id on its row"
+      }
+    },
+    {
+      "tool": "sensitivity_check",
+      "arguments": {
+        "subject_prop_id": 495380,
+        "comp_prop_ids": [
+          495476,
+          495397,
+          495503,
+          495423,
+          495505,
+          495390,
+          375115,
+          495289
+        ],
+        "tier": 1
+      },
+      "ok": false,
+      "error": "sensitivity tier must match the latest search tier"
+    },
+    {
+      "tool": "sensitivity_check",
+      "arguments": {
+        "subject_prop_id": 495380,
+        "comp_prop_ids": [
+          495476,
+          495397,
+          495503,
+          495423,
+          495505,
+          495390,
+          375115,
+          495289
+        ],
+        "tier": 2
+      },
+      "ok": true,
+      "result": {
+        "alternatives": [
+          [
+            "drop 495476",
+            0.1120255950812214
+          ],
+          [
+            "drop 495397",
+            0.08655836166352324
+          ],
+          [
+            "drop 495503",
+            0.08655836166352324
+          ],
+          [
+            "drop 495423",
+            0.1120255950812214
+          ],
+          [
+            "drop 495505",
+            0.1120255950812214
+          ],
+          [
+            "drop 495390",
+            0.1120255950812214
+          ],
+          [
+            "drop 375115",
+            0.08655836166352324
+          ],
+          [
+            "drop 495289",
+            0.08655836166352324
+          ],
+          [
+            "k = 0.5",
+            0.11378736726281533
+          ],
+          [
+            "no age adjustment",
+            0.10621772211040652
+          ]
+        ],
+        "share_holding": 1.0,
+        "case_stands": true
+      }
+    },
+    {
+      "tool": "finish_case",
+      "arguments": {},
+      "ok": true,
+      "result": {
+        "outcome": "case",
+        "reason": null,
+        "status": "awaiting_homeowner_review"
+      }
+    }
+  ]
+}

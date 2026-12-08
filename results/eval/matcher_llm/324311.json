@@ -1,0 +1,318 @@
+{
+  "subject_prop_id": 324311,
+  "address": "3215  BARNSLEY DR",
+  "hood_cd": "J3100",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    324263,
+    324267,
+    324272,
+    324275,
+    324278,
+    324284,
+    324289,
+    324294,
+    324314,
+    324318,
+    330751,
+    330755
+  ],
+  "market_value": 395294.0,
+  "median_adjusted": 393595.5,
+  "gap": 0.004296801874048177,
+  "comparison": [
+    {
+      "prop_id": 324263,
+      "market_value": 413140.0,
+      "adj_land": -18954.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 394186.0,
+      "gross_pct": 4.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324267,
+      "market_value": 452700.0,
+      "adj_land": -3469.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 449231.0,
+      "gross_pct": 0.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 324272,
+      "market_value": 395578.0,
+      "adj_land": 7040.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 402618.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324275,
+      "market_value": 409385.0,
+      "adj_land": -8785.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 400600.0,
+      "gross_pct": 2.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324278,
+      "market_value": 407925.0,
+      "adj_land": -12168.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 395757.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324284,
+      "market_value": 384453.0,
+      "adj_land": 8552.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 393005.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324289,
+      "market_value": 387555.0,
+      "adj_land": 5450.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 393005.0,
+      "gross_pct": 1.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324294,
+      "market_value": 386010.0,
+      "adj_land": 6995.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 393005.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324314,
+      "market_value": 345702.0,
+      "adj_land": 6659.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 352361.0,
+      "gross_pct": 1.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324318,
+      "market_value": 384741.0,
+      "adj_land": 8264.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 393005.0,
+      "gross_pct": 2.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330751,
+      "market_value": 352412.0,
+      "adj_land": 1980.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 354392.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330755,
+      "market_value": 394602.0,
+      "adj_land": 2412.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 397014.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 293,
+      "usable": 289
+    }
+  ],
+  "seconds": 17.71,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 324311,
+    "address": "3215  BARNSLEY DR",
+    "neighborhood": "J3100",
+    "living_area_sqft": 1200.0,
+    "year_built": 1980,
+    "tcad_market_value": 395294.0,
+    "outcome": "abstain",
+    "reason": "A3",
+    "reason_meaning": "the gap is under 5%",
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 393595.5,
+    "gap_pct": 0.4,
+    "comparables": [
+      {
+        "prop_id": 324263,
+        "market_value": 413140.0,
+        "adj_land": -18954.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 394186.0,
+        "gross_pct": 4.6,
+        "flags": []
+      },
+      {
+        "prop_id": 324267,
+        "market_value": 452700.0,
+        "adj_land": -3469.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 449231.0,
+        "gross_pct": 0.8,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 324272,
+        "market_value": 395578.0,
+        "adj_land": 7040.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 402618.0,
+        "gross_pct": 1.8,
+        "flags": []
+      },
+      {
+        "prop_id": 324275,
+        "market_value": 409385.0,
+        "adj_land": -8785.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 400600.0,
+        "gross_pct": 2.1,
+        "flags": []
+      },
+      {
+        "prop_id": 324278,
+        "market_value": 407925.0,
+        "adj_land": -12168.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 395757.0,
+        "gross_pct": 3.0,
+        "flags": []
+      },
+      {
+        "prop_id": 324284,
+        "market_value": 384453.0,
+        "adj_land": 8552.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 393005.0,
+        "gross_pct": 2.2,
+        "flags": []
+      },
+      {
+        "prop_id": 324289,
+        "market_value": 387555.0,
+        "adj_land": 5450.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 393005.0,
+        "gross_pct": 1.4,
+        "flags": []
+      },
+      {
+        "prop_id": 324294,
+        "market_value": 386010.0,
+        "adj_land": 6995.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 393005.0,
+        "gross_pct": 1.8,
+        "flags": []
+      },
+      {
+        "prop_id": 324314,
+        "market_value": 345702.0,
+        "adj_land": 6659.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 352361.0,
+        "gross_pct": 1.9,
+        "flags": []
+      },
+      {
+        "prop_id": 324318,
+        "market_value": 384741.0,
+        "adj_land": 8264.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 393005.0,
+        "gross_pct": 2.1,
+        "flags": []
+      },
+      {
+        "prop_id": 330751,
+        "market_value": 352412.0,
+        "adj_land": 1980.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 354392.0,
+        "gross_pct": 0.6,
+        "flags": []
+      },
+      {
+        "prop_id": 330755,
+        "market_value": 394602.0,
+        "adj_land": 2412.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 397014.0,
+        "gross_pct": 0.6,
+        "flags": []
+      }
+    ]
+  },
+  "summary": "Using 2026 TCAD records, subject property 324311 at 3215 BARNSLEY DR in J3100 has a tcad_market_value of 395294.0 and a median_adjusted_value of 393595.5. The gap_pct is 0.4%, under the 5% threshold, which corresponds to A3: the gap is under 5%. As a result, the outcome is abstain. Comparables include 324263 with adjusted_value 394186.0, 324272 with adjusted_value 402618.0, and 324267 with adjusted_value 449231.0. The median adjusted value is 393595.5, and the subject\u2019s value sits close to these comparables, consistent with the small gap. Figures come from 2026 TCAD records.",
+  "summary_outcome": "abstain",
+  "model_calls": 1,
+  "input_tokens": 1132,
+  "output_tokens": 2990
+}

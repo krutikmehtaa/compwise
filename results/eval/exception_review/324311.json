@@ -1,0 +1,184 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 324311,
+  "address": "3215  BARNSLEY DR",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "abstain",
+      "reason": "A3",
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "abstain",
+      "reason": "A3",
+      "tier": 1
+    }
+  ],
+  "queue": [],
+  "decisions": {},
+  "trace": [],
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    324263,
+    324267,
+    324272,
+    324275,
+    324278,
+    324284,
+    324289,
+    324294,
+    324314,
+    324318,
+    330751,
+    330755
+  ],
+  "comparison": [
+    {
+      "prop_id": 324263,
+      "market_value": 413140.0,
+      "adj_land": -18954.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 394186.0,
+      "gross_pct": 4.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324267,
+      "market_value": 452700.0,
+      "adj_land": -3469.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 449231.0,
+      "gross_pct": 0.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 324272,
+      "market_value": 395578.0,
+      "adj_land": 7040.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 402618.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324275,
+      "market_value": 409385.0,
+      "adj_land": -8785.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 400600.0,
+      "gross_pct": 2.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324278,
+      "market_value": 407925.0,
+      "adj_land": -12168.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 395757.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324284,
+      "market_value": 384453.0,
+      "adj_land": 8552.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 393005.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324289,
+      "market_value": 387555.0,
+      "adj_land": 5450.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 393005.0,
+      "gross_pct": 1.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324294,
+      "market_value": 386010.0,
+      "adj_land": 6995.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 393005.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324314,
+      "market_value": 345702.0,
+      "adj_land": 6659.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 352361.0,
+      "gross_pct": 1.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324318,
+      "market_value": 384741.0,
+      "adj_land": 8264.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 393005.0,
+      "gross_pct": 2.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330751,
+      "market_value": 352412.0,
+      "adj_land": 1980.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 354392.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330755,
+      "market_value": 394602.0,
+      "adj_land": 2412.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 397014.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 393595.5,
+  "gap": 0.004296801874048177,
+  "market_value": 395294.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.34
+}

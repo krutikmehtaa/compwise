@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 552462,
+  "address": "8007  BANNOCK LN",
+  "hood_cd": "H0840",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    552455,
+    552479,
+    552486,
+    573594,
+    573608,
+    573613,
+    573626,
+    573652,
+    573658,
+    508199,
+    531431,
+    531449
+  ],
+  "market_value": 355874.0,
+  "median_adjusted": 354435.0,
+  "gap": 0.004043565981218072,
+  "comparison": [
+    {
+      "prop_id": 552455,
+      "market_value": 329520.0,
+      "adj_land": -634.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 328886.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 552479,
+      "market_value": 354019.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 354019.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 552486,
+      "market_value": 354485.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 354485.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 573594,
+      "market_value": 354417.0,
+      "adj_land": -32.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 354385.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 573608,
+      "market_value": 357810.0,
+      "adj_land": -642.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 357168.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 573613,
+      "market_value": 354235.0,
+      "adj_land": -405.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 353830.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 573626,
+      "market_value": 391598.0,
+      "adj_land": -1521.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 390077.0,
+      "gross_pct": 0.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 573652,
+      "market_value": 354382.0,
+      "adj_land": -552.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 353830.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 573658,
+      "market_value": 334979.0,
+      "adj_land": -8337.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 326642.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 508199,
+      "market_value": 359335.0,
+      "adj_land": -5505.0,
+      "adj_size": 0,
+      "adj_age": 2913,
+      "adjusted_value": 356743.0,
+      "gross_pct": 2.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 531431,
+      "market_value": 353748.0,
+      "adj_land": 82.0,
+      "adj_size": 0,
+      "adj_age": 2913,
+      "adjusted_value": 356743.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 531449,
+      "market_value": 354203.0,
+      "adj_land": -373.0,
+      "adj_size": 0,
+      "adj_age": 2913,
+      "adjusted_value": 356743.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 135,
+      "usable": 133
+    }
+  ],
+  "seconds": 0.13
+}

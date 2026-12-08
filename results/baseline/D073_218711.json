@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 218711,
+  "address": "1420  CLOVERLEAF DR",
+  "hood_cd": "D7009",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    218716,
+    222229,
+    222325,
+    220649,
+    225554,
+    225748,
+    225605,
+    222179,
+    222276,
+    222258,
+    222321,
+    222348
+  ],
+  "market_value": 418194.0,
+  "median_adjusted": 443698.5,
+  "gap": -0.0609872451541629,
+  "comparison": [
+    {
+      "prop_id": 218716,
+      "market_value": 422663.0,
+      "adj_land": 747.0,
+      "adj_size": 162,
+      "adj_age": 0,
+      "adjusted_value": 423572.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 222229,
+      "market_value": 410709.0,
+      "adj_land": -1221.0,
+      "adj_size": -457,
+      "adj_age": -2273,
+      "adjusted_value": 406758.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 222325,
+      "market_value": 447000.0,
+      "adj_land": 807.0,
+      "adj_size": -534,
+      "adj_age": -2656,
+      "adjusted_value": 444617.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 220649,
+      "market_value": 387947.0,
+      "adj_land": 5310.0,
+      "adj_size": 426,
+      "adj_age": -4221,
+      "adjusted_value": 389462.0,
+      "gross_pct": 2.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 225554,
+      "market_value": 447505.0,
+      "adj_land": 7123.0,
+      "adj_size": 550,
+      "adj_age": 5449,
+      "adjusted_value": 460627.0,
+      "gross_pct": 2.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 225748,
+      "market_value": 460460.0,
+      "adj_land": 1585.0,
+      "adj_size": 565,
+      "adj_age": -13992,
+      "adjusted_value": 448618.0,
+      "gross_pct": 3.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 225605,
+      "market_value": 473576.0,
+      "adj_land": 3245.0,
+      "adj_size": -789,
+      "adj_age": -11785,
+      "adjusted_value": 464247.0,
+      "gross_pct": 3.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 222179,
+      "market_value": 446532.0,
+      "adj_land": -227.0,
+      "adj_size": -884,
+      "adj_age": -2641,
+      "adjusted_value": 442780.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 222276,
+      "market_value": 401248.0,
+      "adj_land": 919.0,
+      "adj_size": 741,
+      "adj_age": -2200,
+      "adjusted_value": 400708.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 222258,
+      "market_value": 463124.0,
+      "adj_land": 1673.0,
+      "adj_size": -946,
+      "adj_age": -5652,
+      "adjusted_value": 458199.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 222321,
+      "market_value": 418066.0,
+      "adj_land": 1752.0,
+      "adj_size": 961,
+      "adj_age": -2376,
+      "adjusted_value": 418403.0,
+      "gross_pct": 1.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 222348,
+      "market_value": 464695.0,
+      "adj_land": 1825.0,
+      "adj_size": -1141,
+      "adj_age": -8530,
+      "adjusted_value": 456849.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 268,
+      "usable": 256
+    }
+  ],
+  "seconds": 0.12
+}

@@ -1,0 +1,274 @@
+{
+  "subject_prop_id": 441631,
+  "address": "12810  TRAILS END RD",
+  "hood_cd": "T2100",
+  "outcome": "case",
+  "reason": null,
+  "tier": 2,
+  "comps": [
+    441616,
+    441614,
+    441636,
+    441637,
+    441672,
+    441633,
+    441659,
+    441643
+  ],
+  "market_value": 786037.0,
+  "median_adjusted": 697594.0,
+  "gap": 0.11251760413313877,
+  "comparison": [
+    {
+      "prop_id": 441616,
+      "market_value": 790353.0,
+      "adj_land": -75832.0,
+      "adj_size": -11105,
+      "adj_age": 16954,
+      "adjusted_value": 720370.0,
+      "gross_pct": 13.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441614,
+      "market_value": 841974.0,
+      "adj_land": -98360.0,
+      "adj_size": -15385,
+      "adj_age": 35654,
+      "adjusted_value": 763883.0,
+      "gross_pct": 17.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441636,
+      "market_value": 545000.0,
+      "adj_land": 49384.0,
+      "adj_size": 19427,
+      "adj_age": -4450,
+      "adjusted_value": 609361.0,
+      "gross_pct": 13.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441637,
+      "market_value": 572345.0,
+      "adj_land": 49384.0,
+      "adj_size": 24234,
+      "adj_age": 4723,
+      "adjusted_value": 650686.0,
+      "gross_pct": 13.7,
+      "flags": [
+        "F2",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441672,
+      "market_value": 720428.0,
+      "adj_land": 12289.0,
+      "adj_size": 37320,
+      "adj_age": 23333,
+      "adjusted_value": 793370.0,
+      "gross_pct": 10.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441633,
+      "market_value": 635000.0,
+      "adj_land": -782.0,
+      "adj_size": -40467,
+      "adj_age": -29090,
+      "adjusted_value": 564661.0,
+      "gross_pct": 11.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441659,
+      "market_value": 733267.0,
+      "adj_land": 46425.0,
+      "adj_size": -54449,
+      "adj_age": -50425,
+      "adjusted_value": 674818.0,
+      "gross_pct": 20.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441643,
+      "market_value": 714029.0,
+      "adj_land": -52627.0,
+      "adj_size": 63720,
+      "adj_age": 5120,
+      "adjusted_value": 730242.0,
+      "gross_pct": 17.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 10,
+      "usable": 3
+    },
+    {
+      "tier": 2,
+      "found": 31,
+      "usable": 8
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 22.78,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 441631,
+    "address": "12810  TRAILS END RD",
+    "neighborhood": "T2100",
+    "living_area_sqft": 2295.0,
+    "year_built": 1995,
+    "tcad_market_value": 786037.0,
+    "outcome": "case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 2,
+    "median_adjusted_value": 697594.0,
+    "gap_pct": 11.3,
+    "comparables": [
+      {
+        "prop_id": 441616,
+        "market_value": 790353.0,
+        "adj_land": -75832.0,
+        "adj_size": -11105,
+        "adj_age": 16954,
+        "adjusted_value": 720370.0,
+        "gross_pct": 13.1,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441614,
+        "market_value": 841974.0,
+        "adj_land": -98360.0,
+        "adj_size": -15385,
+        "adj_age": 35654,
+        "adjusted_value": 763883.0,
+        "gross_pct": 17.7,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441636,
+        "market_value": 545000.0,
+        "adj_land": 49384.0,
+        "adj_size": 19427,
+        "adj_age": -4450,
+        "adjusted_value": 609361.0,
+        "gross_pct": 13.4,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441637,
+        "market_value": 572345.0,
+        "adj_land": 49384.0,
+        "adj_size": 24234,
+        "adj_age": 4723,
+        "adjusted_value": 650686.0,
+        "gross_pct": 13.7,
+        "flags": [
+          "F2",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441672,
+        "market_value": 720428.0,
+        "adj_land": 12289.0,
+        "adj_size": 37320,
+        "adj_age": 23333,
+        "adjusted_value": 793370.0,
+        "gross_pct": 10.1,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441633,
+        "market_value": 635000.0,
+        "adj_land": -782.0,
+        "adj_size": -40467,
+        "adj_age": -29090,
+        "adjusted_value": 564661.0,
+        "gross_pct": 11.1,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441659,
+        "market_value": 733267.0,
+        "adj_land": 46425.0,
+        "adj_size": -54449,
+        "adj_age": -50425,
+        "adjusted_value": 674818.0,
+        "gross_pct": 20.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441643,
+        "market_value": 714029.0,
+        "adj_land": -52627.0,
+        "adj_size": 63720,
+        "adj_age": 5120,
+        "adjusted_value": 730242.0,
+        "gross_pct": 17.0,
+        "flags": [
+          "F3"
+        ]
+      }
+    ],
+    "sensitivity": {
+      "reruns": 10,
+      "pct_keeping_5pct_gap": 100,
+      "lowest_gap_pct": 8.4
+    }
+  },
+  "summary": "From 2026 TCAD records, subject property 441631 at 12810 TRAILS END RD has a tcad_market_value of 786037.0. The median_adjusted_value is 697594.0 and the gap_pct is 11.3. The case_gap_pct threshold is 5, so the observed gap of 11.3% exceeds the threshold. The figures come from 2026 TCAD records. Comparables include property IDs 441616, 441614, and 441672, with adjusted_values of 720370.0, 763883.0, and 793370.0 respectively. Across the comparables, adjusted_values range from 609361.0 to 793370.0. The subject value of 786037.0 sits near the upper end of that range. Based on these inputs, the outcome is case.",
+  "summary_outcome": "case",
+  "model_calls": 1,
+  "input_tokens": 926,
+  "output_tokens": 4137
+}

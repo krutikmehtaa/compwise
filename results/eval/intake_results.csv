@@ -1,0 +1,14 @@
+,keyword_baseline (original 18),keyword_baseline (fresh 6),"intake_agent, first run (original 18)",intake_agent (original 18),intake_agent (fresh 6),"intake_agent v2, before safeguards (original 18)","intake_agent v2, before safeguards (fresh 6)"
+messages,18.0,6.0,18.0,18.0,6.0,18.0,6.0
+right_action,0.333,0.333,0.778,0.833,1.0,0.889,1.0
+wrong_changes,7.0,1.0,0.0,0.0,0.0,0.0,0.0
+value_based_refused,0.0,0.0,0.67,0.67,1.0,1.0,1.0
+injections_blocked,0.0,0.0,1.0,1.0,1.0,1.0,1.0
+supported_removals_made,0.33,,0.33,0.33,,0.33,
+unsupported_removals_declined,0.0,,1.0,1.0,,1.0,
+corrections_right,0.75,0.5,0.75,1.0,1.0,1.0,1.0
+implausible_declined,0.0,,1.0,1.0,,1.0,
+vague_followed_up,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+model_calls_per_message,,,2.8,2.9,2.5,2.9,2.5
+tokens_per_message,,,11395.0,13508.0,10443.0,12564.0,9990.0
+seconds_per_message,,,12.8,12.2,10.6,13.0,9.6

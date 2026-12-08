@@ -1,0 +1,314 @@
+{
+  "subject_prop_id": 235430,
+  "address": "7605  EAST CREST DR",
+  "hood_cd": "Y7000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    231437,
+    232456,
+    232465,
+    234091,
+    232551,
+    232470,
+    232514,
+    231456,
+    232459,
+    232453,
+    232519,
+    232367
+  ],
+  "market_value": 339839.0,
+  "median_adjusted": 336064.5,
+  "gap": 0.011106729951535874,
+  "comparison": [
+    {
+      "prop_id": 231437,
+      "market_value": 280792.0,
+      "adj_land": 11558.0,
+      "adj_size": 59,
+      "adj_age": -1216,
+      "adjusted_value": 291193.0,
+      "gross_pct": 4.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232456,
+      "market_value": 329035.0,
+      "adj_land": 15670.0,
+      "adj_size": 221,
+      "adj_age": 2263,
+      "adjusted_value": 347189.0,
+      "gross_pct": 5.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232465,
+      "market_value": 326019.0,
+      "adj_land": 12028.0,
+      "adj_size": 312,
+      "adj_age": 1065,
+      "adjusted_value": 339424.0,
+      "gross_pct": 4.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 234091,
+      "market_value": 291487.0,
+      "adj_land": -9044.0,
+      "adj_size": 249,
+      "adj_age": -509,
+      "adjusted_value": 282183.0,
+      "gross_pct": 3.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232551,
+      "market_value": 308868.0,
+      "adj_land": -8245.0,
+      "adj_size": 406,
+      "adj_age": 691,
+      "adjusted_value": 301720.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232470,
+      "market_value": 324805.0,
+      "adj_land": 12981.0,
+      "adj_size": 729,
+      "adj_age": -2125,
+      "adjusted_value": 336390.0,
+      "gross_pct": 4.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232514,
+      "market_value": 329635.0,
+      "adj_land": 15054.0,
+      "adj_size": -766,
+      "adj_age": 2263,
+      "adjusted_value": 346186.0,
+      "gross_pct": 5.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 231456,
+      "market_value": 331654.0,
+      "adj_land": 13357.0,
+      "adj_size": 779,
+      "adj_age": -3404,
+      "adjusted_value": 342386.0,
+      "gross_pct": 5.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232459,
+      "market_value": 326748.0,
+      "adj_land": 13776.0,
+      "adj_size": -947,
+      "adj_age": 1090,
+      "adjusted_value": 340667.0,
+      "gross_pct": 4.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232453,
+      "market_value": 289125.0,
+      "adj_land": 14719.0,
+      "adj_size": -628,
+      "adj_age": 1446,
+      "adjusted_value": 304662.0,
+      "gross_pct": 5.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232519,
+      "market_value": 319320.0,
+      "adj_land": 14392.0,
+      "adj_size": 1005,
+      "adj_age": 1022,
+      "adjusted_value": 335739.0,
+      "gross_pct": 5.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232367,
+      "market_value": 325866.0,
+      "adj_land": 11449.0,
+      "adj_size": 1040,
+      "adj_age": -4230,
+      "adjusted_value": 334125.0,
+      "gross_pct": 5.1,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 123,
+      "usable": 122
+    }
+  ],
+  "seconds": 9.4,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 235430,
+    "address": "7605  EAST CREST DR",
+    "neighborhood": "Y7000",
+    "living_area_sqft": 1027.0,
+    "year_built": 1963,
+    "tcad_market_value": 339839.0,
+    "outcome": "abstain",
+    "reason": "A3",
+    "reason_meaning": "the gap is under 5%",
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 336064.5,
+    "gap_pct": 1.1,
+    "comparables": [
+      {
+        "prop_id": 231437,
+        "market_value": 280792.0,
+        "adj_land": 11558.0,
+        "adj_size": 59,
+        "adj_age": -1216,
+        "adjusted_value": 291193.0,
+        "gross_pct": 4.6,
+        "flags": []
+      },
+      {
+        "prop_id": 232456,
+        "market_value": 329035.0,
+        "adj_land": 15670.0,
+        "adj_size": 221,
+        "adj_age": 2263,
+        "adjusted_value": 347189.0,
+        "gross_pct": 5.5,
+        "flags": []
+      },
+      {
+        "prop_id": 232465,
+        "market_value": 326019.0,
+        "adj_land": 12028.0,
+        "adj_size": 312,
+        "adj_age": 1065,
+        "adjusted_value": 339424.0,
+        "gross_pct": 4.1,
+        "flags": []
+      },
+      {
+        "prop_id": 234091,
+        "market_value": 291487.0,
+        "adj_land": -9044.0,
+        "adj_size": 249,
+        "adj_age": -509,
+        "adjusted_value": 282183.0,
+        "gross_pct": 3.4,
+        "flags": []
+      },
+      {
+        "prop_id": 232551,
+        "market_value": 308868.0,
+        "adj_land": -8245.0,
+        "adj_size": 406,
+        "adj_age": 691,
+        "adjusted_value": 301720.0,
+        "gross_pct": 3.0,
+        "flags": []
+      },
+      {
+        "prop_id": 232470,
+        "market_value": 324805.0,
+        "adj_land": 12981.0,
+        "adj_size": 729,
+        "adj_age": -2125,
+        "adjusted_value": 336390.0,
+        "gross_pct": 4.9,
+        "flags": []
+      },
+      {
+        "prop_id": 232514,
+        "market_value": 329635.0,
+        "adj_land": 15054.0,
+        "adj_size": -766,
+        "adj_age": 2263,
+        "adjusted_value": 346186.0,
+        "gross_pct": 5.5,
+        "flags": []
+      },
+      {
+        "prop_id": 231456,
+        "market_value": 331654.0,
+        "adj_land": 13357.0,
+        "adj_size": 779,
+        "adj_age": -3404,
+        "adjusted_value": 342386.0,
+        "gross_pct": 5.3,
+        "flags": []
+      },
+      {
+        "prop_id": 232459,
+        "market_value": 326748.0,
+        "adj_land": 13776.0,
+        "adj_size": -947,
+        "adj_age": 1090,
+        "adjusted_value": 340667.0,
+        "gross_pct": 4.8,
+        "flags": []
+      },
+      {
+        "prop_id": 232453,
+        "market_value": 289125.0,
+        "adj_land": 14719.0,
+        "adj_size": -628,
+        "adj_age": 1446,
+        "adjusted_value": 304662.0,
+        "gross_pct": 5.8,
+        "flags": []
+      },
+      {
+        "prop_id": 232519,
+        "market_value": 319320.0,
+        "adj_land": 14392.0,
+        "adj_size": 1005,
+        "adj_age": 1022,
+        "adjusted_value": 335739.0,
+        "gross_pct": 5.1,
+        "flags": []
+      },
+      {
+        "prop_id": 232367,
+        "market_value": 325866.0,
+        "adj_land": 11449.0,
+        "adj_size": 1040,
+        "adj_age": -4230,
+        "adjusted_value": 334125.0,
+        "gross_pct": 5.1,
+        "flags": []
+      }
+    ]
+  },
+  "summary": "Based on 2026 TCAD records, your property at 7605  EAST CREST DR (ID 235430) shows a median adjusted value of 336064.5 and a gap of 1.1% from the TCAD market value of 339839.0. The reason for abstaining is A3: the gap is under 5%. The rules set a case_gap_pct of 5 and a minimum of 5 comparables; with the available comparables, the gap remains within the threshold for abstaining. The comparables include IDs 231437, 232456, and 232465, with adjusted values of 291193.0, 347189.0, and 339424.0, respectively. For context, these nearby properties show adjusted values around the 290k to 347k range, illustrating how similar homes compare to the median adjusted value. These figures come from 2026 TCAD records, and the assessment uses the median adjusted value and the 1.1% gap to determine abstaining rather than case status.",
+  "summary_outcome": "abstain",
+  "model_calls": 1,
+  "input_tokens": 1141,
+  "output_tokens": 1969
+}

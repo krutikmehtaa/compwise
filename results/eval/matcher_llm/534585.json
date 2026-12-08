@@ -1,0 +1,368 @@
+{
+  "subject_prop_id": 534585,
+  "address": "EL CIELO",
+  "hood_cd": "T2440",
+  "outcome": "case",
+  "reason": null,
+  "tier": 2,
+  "comps": [
+    513972,
+    513935,
+    513954,
+    809887,
+    513965,
+    534584,
+    534577,
+    534595,
+    513973,
+    513956,
+    513980,
+    513877
+  ],
+  "market_value": 872284.0,
+  "median_adjusted": 782658.0,
+  "gap": 0.1027486460831564,
+  "comparison": [
+    {
+      "prop_id": 513972,
+      "market_value": 894916.0,
+      "adj_land": -83459.0,
+      "adj_size": 0,
+      "adj_age": 41404,
+      "adjusted_value": 852861.0,
+      "gross_pct": 14.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513935,
+      "market_value": 718223.0,
+      "adj_land": -71149.0,
+      "adj_size": -2116,
+      "adj_age": 31785,
+      "adjusted_value": 676743.0,
+      "gross_pct": 14.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513954,
+      "market_value": 738852.0,
+      "adj_land": 4704.0,
+      "adj_size": 6659,
+      "adj_age": 40469,
+      "adjusted_value": 790684.0,
+      "gross_pct": 7.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 809887,
+      "market_value": 699715.0,
+      "adj_land": -61555.0,
+      "adj_size": 5662,
+      "adj_age": 24098,
+      "adjusted_value": 667920.0,
+      "gross_pct": 13.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513965,
+      "market_value": 813055.0,
+      "adj_land": -86184.0,
+      "adj_size": -7757,
+      "adj_age": 43297,
+      "adjusted_value": 762411.0,
+      "gross_pct": 16.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534584,
+      "market_value": 806414.0,
+      "adj_land": 912.0,
+      "adj_size": 13885,
+      "adj_age": 35940,
+      "adjusted_value": 857151.0,
+      "gross_pct": 6.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534577,
+      "market_value": 803446.0,
+      "adj_land": 15810.0,
+      "adj_size": 16503,
+      "adj_age": 42028,
+      "adjusted_value": 877787.0,
+      "gross_pct": 9.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534595,
+      "market_value": 836353.0,
+      "adj_land": 4179.0,
+      "adj_size": 17633,
+      "adj_age": 21865,
+      "adjusted_value": 880030.0,
+      "gross_pct": 5.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513973,
+      "market_value": 755463.0,
+      "adj_land": -79034.0,
+      "adj_size": 12340,
+      "adj_age": 34427,
+      "adjusted_value": 723196.0,
+      "gross_pct": 16.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513956,
+      "market_value": 825707.0,
+      "adj_land": -25411.0,
+      "adj_size": -17076,
+      "adj_age": 40511,
+      "adjusted_value": 823731.0,
+      "gross_pct": 10.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513980,
+      "market_value": 803058.0,
+      "adj_land": -74132.0,
+      "adj_size": -15954,
+      "adj_age": 39152,
+      "adjusted_value": 752124.0,
+      "gross_pct": 16.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513877,
+      "market_value": 852956.0,
+      "adj_land": -101641.0,
+      "adj_size": -17850,
+      "adj_age": 41167,
+      "adjusted_value": 774632.0,
+      "gross_pct": 18.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 4,
+      "usable": 2
+    },
+    {
+      "tier": 2,
+      "found": 45,
+      "usable": 32
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 14.5,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 534585,
+    "address": "EL CIELO",
+    "neighborhood": "T2440",
+    "living_area_sqft": 3152.0,
+    "year_built": 2010,
+    "tcad_market_value": 872284.0,
+    "outcome": "case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 2,
+    "median_adjusted_value": 782658.0,
+    "gap_pct": 10.3,
+    "comparables": [
+      {
+        "prop_id": 513972,
+        "market_value": 894916.0,
+        "adj_land": -83459.0,
+        "adj_size": 0,
+        "adj_age": 41404,
+        "adjusted_value": 852861.0,
+        "gross_pct": 14.0,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513935,
+        "market_value": 718223.0,
+        "adj_land": -71149.0,
+        "adj_size": -2116,
+        "adj_age": 31785,
+        "adjusted_value": 676743.0,
+        "gross_pct": 14.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513954,
+        "market_value": 738852.0,
+        "adj_land": 4704.0,
+        "adj_size": 6659,
+        "adj_age": 40469,
+        "adjusted_value": 790684.0,
+        "gross_pct": 7.0,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 809887,
+        "market_value": 699715.0,
+        "adj_land": -61555.0,
+        "adj_size": 5662,
+        "adj_age": 24098,
+        "adjusted_value": 667920.0,
+        "gross_pct": 13.1,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513965,
+        "market_value": 813055.0,
+        "adj_land": -86184.0,
+        "adj_size": -7757,
+        "adj_age": 43297,
+        "adjusted_value": 762411.0,
+        "gross_pct": 16.9,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 534584,
+        "market_value": 806414.0,
+        "adj_land": 912.0,
+        "adj_size": 13885,
+        "adj_age": 35940,
+        "adjusted_value": 857151.0,
+        "gross_pct": 6.3,
+        "flags": []
+      },
+      {
+        "prop_id": 534577,
+        "market_value": 803446.0,
+        "adj_land": 15810.0,
+        "adj_size": 16503,
+        "adj_age": 42028,
+        "adjusted_value": 877787.0,
+        "gross_pct": 9.3,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 534595,
+        "market_value": 836353.0,
+        "adj_land": 4179.0,
+        "adj_size": 17633,
+        "adj_age": 21865,
+        "adjusted_value": 880030.0,
+        "gross_pct": 5.2,
+        "flags": []
+      },
+      {
+        "prop_id": 513973,
+        "market_value": 755463.0,
+        "adj_land": -79034.0,
+        "adj_size": 12340,
+        "adj_age": 34427,
+        "adjusted_value": 723196.0,
+        "gross_pct": 16.7,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513956,
+        "market_value": 825707.0,
+        "adj_land": -25411.0,
+        "adj_size": -17076,
+        "adj_age": 40511,
+        "adjusted_value": 823731.0,
+        "gross_pct": 10.1,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513980,
+        "market_value": 803058.0,
+        "adj_land": -74132.0,
+        "adj_size": -15954,
+        "adj_age": 39152,
+        "adjusted_value": 752124.0,
+        "gross_pct": 16.1,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513877,
+        "market_value": 852956.0,
+        "adj_land": -101641.0,
+        "adj_size": -17850,
+        "adj_age": 41167,
+        "adjusted_value": 774632.0,
+        "gross_pct": 18.8,
+        "flags": [
+          "F3"
+        ]
+      }
+    ],
+    "sensitivity": {
+      "reruns": 14,
+      "pct_keeping_5pct_gap": 100,
+      "lowest_gap_pct": 9.4
+    }
+  },
+  "summary": "Based on a CompWise unequal-appraisal comparison, the home with property ID 534585 at EL CIELO in T2440 (year built 2010; living area 3152 sq ft) has a 2026 TCAD market value of 872284.0 and is labeled a 'case' because the value is out of line with similar homes per 2026 TCAD records. The median adjusted value is 782658.0, with a gap of 10.3% between the subject and the median. Two to three comparables illustrate the spread: prop_id 513972 has an adjusted_value of 852861.0, prop_id 513954 has an adjusted_value of 790684.0, and prop_id 534584 has an adjusted_value of 857151.0. These figures come from 2026 TCAD records. The gap and the comparable-adjusted values support the determination that the subject's value deviates from similar homes under the CompWise criteria.",
+  "summary_outcome": "case",
+  "model_calls": 1,
+  "input_tokens": 1200,
+  "output_tokens": 3417
+}

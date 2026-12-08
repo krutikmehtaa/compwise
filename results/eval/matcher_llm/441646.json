@@ -1,0 +1,370 @@
+{
+  "subject_prop_id": 441646,
+  "address": "13104  NORTH RIDGE CIR",
+  "hood_cd": "T2100",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 3,
+  "comps": [
+    186942,
+    186944,
+    182148,
+    524792,
+    441668,
+    441658,
+    524793,
+    441670,
+    441671,
+    441635,
+    441626,
+    441645
+  ],
+  "market_value": 1038424.0,
+  "median_adjusted": 1047794.5,
+  "gap": -0.009023770637042287,
+  "comparison": [
+    {
+      "prop_id": 186942,
+      "market_value": 1309812.0,
+      "adj_land": -40755.0,
+      "adj_size": 10755,
+      "adj_age": -168744,
+      "adjusted_value": 1111068.0,
+      "gross_pct": 16.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 186944,
+      "market_value": 960645.0,
+      "adj_land": -45575.0,
+      "adj_size": 47940,
+      "adj_age": 53968,
+      "adjusted_value": 1016978.0,
+      "gross_pct": 15.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 182148,
+      "market_value": 837900.0,
+      "adj_land": -66534.0,
+      "adj_size": 64582,
+      "adj_age": 12545,
+      "adjusted_value": 848493.0,
+      "gross_pct": 17.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 524792,
+      "market_value": 1023000.0,
+      "adj_land": -237257.0,
+      "adj_size": 78965,
+      "adj_age": 25666,
+      "adjusted_value": 890374.0,
+      "gross_pct": 33.4,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441668,
+      "market_value": 760000.0,
+      "adj_land": -75287.0,
+      "adj_size": 68045,
+      "adj_age": 43249,
+      "adjusted_value": 796007.0,
+      "gross_pct": 24.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441658,
+      "market_value": 912177.0,
+      "adj_land": -62428.0,
+      "adj_size": 106127,
+      "adj_age": 91735,
+      "adjusted_value": 1047611.0,
+      "gross_pct": 28.5,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 524793,
+      "market_value": 1178554.0,
+      "adj_land": -242047.0,
+      "adj_size": 119305,
+      "adj_age": 39621,
+      "adjusted_value": 1095433.0,
+      "gross_pct": 34.0,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441670,
+      "market_value": 938470.0,
+      "adj_land": -71968.0,
+      "adj_size": 109235,
+      "adj_age": 72241,
+      "adjusted_value": 1047978.0,
+      "gross_pct": 27.0,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441671,
+      "market_value": 1126436.0,
+      "adj_land": -45508.0,
+      "adj_size": -125436,
+      "adj_age": 93683,
+      "adjusted_value": 1049175.0,
+      "gross_pct": 23.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441635,
+      "market_value": 962896.0,
+      "adj_land": -8635.0,
+      "adj_size": 152491,
+      "adj_age": 32407,
+      "adjusted_value": 1139159.0,
+      "gross_pct": 20.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441626,
+      "market_value": 1112602.0,
+      "adj_land": -136531.0,
+      "adj_size": 156885,
+      "adj_age": 108157,
+      "adjusted_value": 1241113.0,
+      "gross_pct": 36.1,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441645,
+      "market_value": 642000.0,
+      "adj_land": 19680.0,
+      "adj_size": 150746,
+      "adj_age": 62110,
+      "adjusted_value": 874536.0,
+      "gross_pct": 36.2,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 4,
+      "usable": 1
+    },
+    {
+      "tier": 2,
+      "found": 14,
+      "usable": 6
+    },
+    {
+      "tier": 3,
+      "found": 37,
+      "usable": 15
+    }
+  ],
+  "seconds": 20.45,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 441646,
+    "address": "13104  NORTH RIDGE CIR",
+    "neighborhood": "T2100",
+    "living_area_sqft": 4065.5,
+    "year_built": 2006,
+    "tcad_market_value": 1038424.0,
+    "outcome": "no_case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 3,
+    "median_adjusted_value": 1047794.5,
+    "gap_pct": -0.9,
+    "comparables": [
+      {
+        "prop_id": 186942,
+        "market_value": 1309812.0,
+        "adj_land": -40755.0,
+        "adj_size": 10755,
+        "adj_age": -168744,
+        "adjusted_value": 1111068.0,
+        "gross_pct": 16.8,
+        "flags": []
+      },
+      {
+        "prop_id": 186944,
+        "market_value": 960645.0,
+        "adj_land": -45575.0,
+        "adj_size": 47940,
+        "adj_age": 53968,
+        "adjusted_value": 1016978.0,
+        "gross_pct": 15.4,
+        "flags": []
+      },
+      {
+        "prop_id": 182148,
+        "market_value": 837900.0,
+        "adj_land": -66534.0,
+        "adj_size": 64582,
+        "adj_age": 12545,
+        "adjusted_value": 848493.0,
+        "gross_pct": 17.1,
+        "flags": []
+      },
+      {
+        "prop_id": 524792,
+        "market_value": 1023000.0,
+        "adj_land": -237257.0,
+        "adj_size": 78965,
+        "adj_age": 25666,
+        "adjusted_value": 890374.0,
+        "gross_pct": 33.4,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441668,
+        "market_value": 760000.0,
+        "adj_land": -75287.0,
+        "adj_size": 68045,
+        "adj_age": 43249,
+        "adjusted_value": 796007.0,
+        "gross_pct": 24.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441658,
+        "market_value": 912177.0,
+        "adj_land": -62428.0,
+        "adj_size": 106127,
+        "adj_age": 91735,
+        "adjusted_value": 1047611.0,
+        "gross_pct": 28.5,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 524793,
+        "market_value": 1178554.0,
+        "adj_land": -242047.0,
+        "adj_size": 119305,
+        "adj_age": 39621,
+        "adjusted_value": 1095433.0,
+        "gross_pct": 34.0,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441670,
+        "market_value": 938470.0,
+        "adj_land": -71968.0,
+        "adj_size": 109235,
+        "adj_age": 72241,
+        "adjusted_value": 1047978.0,
+        "gross_pct": 27.0,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441671,
+        "market_value": 1126436.0,
+        "adj_land": -45508.0,
+        "adj_size": -125436,
+        "adj_age": 93683,
+        "adjusted_value": 1049175.0,
+        "gross_pct": 23.5,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441635,
+        "market_value": 962896.0,
+        "adj_land": -8635.0,
+        "adj_size": 152491,
+        "adj_age": 32407,
+        "adjusted_value": 1139159.0,
+        "gross_pct": 20.1,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441626,
+        "market_value": 1112602.0,
+        "adj_land": -136531.0,
+        "adj_size": 156885,
+        "adj_age": 108157,
+        "adjusted_value": 1241113.0,
+        "gross_pct": 36.1,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441645,
+        "market_value": 642000.0,
+        "adj_land": 19680.0,
+        "adj_size": 150746,
+        "adj_age": 62110,
+        "adjusted_value": 874536.0,
+        "gross_pct": 36.2,
+        "flags": [
+          "F1"
+        ]
+      }
+    ]
+  },
+  "summary": "Your home at 13104 NORTH RIDGE CIR (subject property 441646) has a tcad_market_value of 1038424.0 and a median_adjusted_value of 1047794.5. The gap_pct is -0.9, so the subject value is about 0.9% below the median adjusted value. The case_gap_pct threshold is 5, and the sensitivity_agreement_pct is 80, which were considered in this comparison. Two comparables illustrate this: prop_id 186942 with adjusted_value 1111068.0; prop_id 186944 with adjusted_value 1016978.0; prop_id 182148 with adjusted_value 848493.0. The median_adjusted_value and gap come from 2026 TCAD records, and the overall result is that the home is not out of line with similar homes.",
+  "summary_outcome": "no_case",
+  "model_calls": 1,
+  "input_tokens": 1206,
+  "output_tokens": 3238
+}

@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 139749,
+  "address": "15207  KILLDEER ST",
+  "hood_cd": "R39000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    137037,
+    139748,
+    139747,
+    139669,
+    139730,
+    139739,
+    136984,
+    139753,
+    139744,
+    136999,
+    134548,
+    134534
+  ],
+  "market_value": 468836.0,
+  "median_adjusted": 515928.0,
+  "gap": -0.10044450511479494,
+  "comparison": [
+    {
+      "prop_id": 137037,
+      "market_value": 444455.0,
+      "adj_land": -965.0,
+      "adj_size": -619,
+      "adj_age": 5253,
+      "adjusted_value": 448124.0,
+      "gross_pct": 1.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 139748,
+      "market_value": 537944.0,
+      "adj_land": 2.0,
+      "adj_size": -1511,
+      "adj_age": -3571,
+      "adjusted_value": 532864.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 139747,
+      "market_value": 526630.0,
+      "adj_land": 1.0,
+      "adj_size": 2466,
+      "adj_age": 3458,
+      "adjusted_value": 532555.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 139669,
+      "market_value": 538035.0,
+      "adj_land": 5637.0,
+      "adj_size": 4158,
+      "adj_age": -10885,
+      "adjusted_value": 536945.0,
+      "gross_pct": 3.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 139730,
+      "market_value": 547951.0,
+      "adj_land": -19615.0,
+      "adj_size": 4824,
+      "adj_age": 3475,
+      "adjusted_value": 536635.0,
+      "gross_pct": 5.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 139739,
+      "market_value": 538075.0,
+      "adj_land": -26264.0,
+      "adj_size": -4622,
+      "adj_age": -3310,
+      "adjusted_value": 503879.0,
+      "gross_pct": 6.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 136984,
+      "market_value": 538718.0,
+      "adj_land": -8238.0,
+      "adj_size": 7417,
+      "adj_age": -3496,
+      "adjusted_value": 534401.0,
+      "gross_pct": 3.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 139753,
+      "market_value": 474196.0,
+      "adj_land": -969.0,
+      "adj_size": -6743,
+      "adj_age": -2924,
+      "adjusted_value": 463560.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 139744,
+      "market_value": 476426.0,
+      "adj_land": -965.0,
+      "adj_size": -7984,
+      "adj_age": -2946,
+      "adjusted_value": 464531.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 136999,
+      "market_value": 515702.0,
+      "adj_land": -965.0,
+      "adj_size": 9901,
+      "adj_age": 3339,
+      "adjusted_value": 527977.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 134548,
+      "market_value": 549055.0,
+      "adj_land": -54783.0,
+      "adj_size": -9680,
+      "adj_age": -9403,
+      "adjusted_value": 475189.0,
+      "gross_pct": 13.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 134534,
+      "market_value": 500326.0,
+      "adj_land": -963.0,
+      "adj_size": -9908,
+      "adj_age": -9555,
+      "adjusted_value": 479900.0,
+      "gross_pct": 4.1,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 34,
+      "usable": 34
+    }
+  ],
+  "seconds": 0.06
+}

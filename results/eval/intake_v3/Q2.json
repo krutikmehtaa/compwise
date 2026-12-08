@@ -1,0 +1,364 @@
+{
+  "system": "intake_agent",
+  "subject_prop_id": 727920,
+  "message": "I don't think my house is like the others.",
+  "actions": [
+    {
+      "action": "ask_followup",
+      "question": "Could you tell me which listed comparable you think is physically different from your home, and what specifically is different about it (for example lot size, number of units, pool, renovations, etc.)?"
+    }
+  ],
+  "original": {
+    "subject_prop_id": 727920,
+    "address": "12417  TAY TER",
+    "hood_cd": "C14000",
+    "overrides": {},
+    "removed": [],
+    "outcome": "abstain",
+    "reason": "A3",
+    "tier": 1,
+    "comps": [
+      727881,
+      727886,
+      727908,
+      727911,
+      727931,
+      727941,
+      727956,
+      727960,
+      727964,
+      712327,
+      712336,
+      712344
+    ],
+    "market_value": 271635.0,
+    "median_adjusted": 270265.0,
+    "gap": 0.005043532681723637,
+    "comparison": [
+      {
+        "prop_id": 727881,
+        "market_value": 256348.0,
+        "adj_land": 13917.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 270265.0,
+        "gross_pct": 5.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727886,
+        "market_value": 257383.0,
+        "adj_land": 14252.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 271635.0,
+        "gross_pct": 5.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727908,
+        "market_value": 270650.0,
+        "adj_land": -385.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 270265.0,
+        "gross_pct": 0.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727911,
+        "market_value": 270265.0,
+        "adj_land": 0.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 270265.0,
+        "gross_pct": 0.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727931,
+        "market_value": 271635.0,
+        "adj_land": 0.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 271635.0,
+        "gross_pct": 0.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727941,
+        "market_value": 271746.0,
+        "adj_land": -111.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 271635.0,
+        "gross_pct": 0.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727956,
+        "market_value": 249165.0,
+        "adj_land": 243.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 249408.0,
+        "gross_pct": 0.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727960,
+        "market_value": 271954.0,
+        "adj_land": -319.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 271635.0,
+        "gross_pct": 0.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727964,
+        "market_value": 251432.0,
+        "adj_land": -330.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 251102.0,
+        "gross_pct": 0.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 712327,
+        "market_value": 254215.0,
+        "adj_land": 13983.0,
+        "adj_size": 0,
+        "adj_age": 1958,
+        "adjusted_value": 270156.0,
+        "gross_pct": 6.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 712336,
+        "market_value": 272849.0,
+        "adj_land": -1079.0,
+        "adj_size": 0,
+        "adj_age": 1994,
+        "adjusted_value": 273764.0,
+        "gross_pct": 1.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 712344,
+        "market_value": 246785.0,
+        "adj_land": -77.0,
+        "adj_size": 0,
+        "adj_age": 1743,
+        "adjusted_value": 248451.0,
+        "gross_pct": 0.7,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "revised": {
+    "subject_prop_id": 727920,
+    "address": "12417  TAY TER",
+    "hood_cd": "C14000",
+    "overrides": {},
+    "removed": [],
+    "outcome": "abstain",
+    "reason": "A3",
+    "tier": 1,
+    "comps": [
+      727881,
+      727886,
+      727908,
+      727911,
+      727931,
+      727941,
+      727956,
+      727960,
+      727964,
+      712327,
+      712336,
+      712344
+    ],
+    "market_value": 271635.0,
+    "median_adjusted": 270265.0,
+    "gap": 0.005043532681723637,
+    "comparison": [
+      {
+        "prop_id": 727881,
+        "market_value": 256348.0,
+        "adj_land": 13917.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 270265.0,
+        "gross_pct": 5.4,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727886,
+        "market_value": 257383.0,
+        "adj_land": 14252.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 271635.0,
+        "gross_pct": 5.5,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727908,
+        "market_value": 270650.0,
+        "adj_land": -385.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 270265.0,
+        "gross_pct": 0.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727911,
+        "market_value": 270265.0,
+        "adj_land": 0.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 270265.0,
+        "gross_pct": 0.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727931,
+        "market_value": 271635.0,
+        "adj_land": 0.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 271635.0,
+        "gross_pct": 0.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727941,
+        "market_value": 271746.0,
+        "adj_land": -111.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 271635.0,
+        "gross_pct": 0.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727956,
+        "market_value": 249165.0,
+        "adj_land": 243.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 249408.0,
+        "gross_pct": 0.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727960,
+        "market_value": 271954.0,
+        "adj_land": -319.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 271635.0,
+        "gross_pct": 0.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 727964,
+        "market_value": 251432.0,
+        "adj_land": -330.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 251102.0,
+        "gross_pct": 0.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 712327,
+        "market_value": 254215.0,
+        "adj_land": 13983.0,
+        "adj_size": 0,
+        "adj_age": 1958,
+        "adjusted_value": 270156.0,
+        "gross_pct": 6.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 712336,
+        "market_value": 272849.0,
+        "adj_land": -1079.0,
+        "adj_size": 0,
+        "adj_age": 1994,
+        "adjusted_value": 273764.0,
+        "gross_pct": 1.1,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 712344,
+        "market_value": 246785.0,
+        "adj_land": -77.0,
+        "adj_size": 0,
+        "adj_age": 1743,
+        "adjusted_value": 248451.0,
+        "gross_pct": 0.7,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "trace": []
+  },
+  "changed": false,
+  "message_to_homeowner": "Could you tell me which listed comparable you think is physically different from your home, and what specifically is different about it (for example lot size, number of units, pool, renovations, etc.)?",
+  "approval": {
+    "status": "pending"
+  },
+  "trace": [
+    {
+      "tool": "ask_followup",
+      "arguments": {
+        "question": "Could you tell me which listed comparable you think is physically different from your home, and what specifically is \u2026"
+      },
+      "ok": true
+    },
+    {
+      "event": "model_error",
+      "error": "ValueError"
+    },
+    {
+      "event": "model_error",
+      "error": "ValueError"
+    },
+    {
+      "event": "model_error",
+      "error": "ValueError"
+    }
+  ],
+  "model_calls": 4,
+  "tokens": 21737,
+  "seconds": 22.05
+}

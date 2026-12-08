@@ -1,0 +1,132 @@
+{
+  "subject_prop_id": 513919,
+  "address": "933  PALOS VERDES",
+  "hood_cd": "T2440",
+  "outcome": "abstain",
+  "reason": "A5",
+  "tier": 3,
+  "comps": [
+    737840,
+    534581,
+    846866,
+    513848,
+    513903,
+    576805
+  ],
+  "market_value": 1990870.0,
+  "median_adjusted": 1782812.5,
+  "gap": 0.10450581906402728,
+  "comparison": [
+    {
+      "prop_id": 737840,
+      "market_value": 2022419.0,
+      "adj_land": -54005.0,
+      "adj_size": -125960,
+      "adj_age": 129416,
+      "adjusted_value": 1971870.0,
+      "gross_pct": 15.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534581,
+      "market_value": 1294048.0,
+      "adj_land": 260725.0,
+      "adj_size": 109253,
+      "adj_age": 71702,
+      "adjusted_value": 1735728.0,
+      "gross_pct": 34.1,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 846866,
+      "market_value": 1383287.0,
+      "adj_land": 108375.0,
+      "adj_size": 127895,
+      "adj_age": 124957,
+      "adjusted_value": 1744514.0,
+      "gross_pct": 26.1,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513848,
+      "market_value": 1524052.0,
+      "adj_land": 5455.0,
+      "adj_size": 188797,
+      "adj_age": -29972,
+      "adjusted_value": 1688332.0,
+      "gross_pct": 14.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534592,
+      "market_value": 1342000.0,
+      "adj_land": 251971.0,
+      "adj_size": 276886,
+      "adj_age": 116987,
+      "adjusted_value": 1987844.0,
+      "gross_pct": 48.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 513903,
+      "market_value": 1435783.0,
+      "adj_land": -2059.0,
+      "adj_size": 278995,
+      "adj_age": 108392,
+      "adjusted_value": 1821111.0,
+      "gross_pct": 27.1,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 576805,
+      "market_value": 1488275.0,
+      "adj_land": -37724.0,
+      "adj_size": 295836,
+      "adj_age": 110412,
+      "adjusted_value": 1856799.0,
+      "gross_pct": 29.8,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 0,
+      "usable": 0
+    },
+    {
+      "tier": 2,
+      "found": 2,
+      "usable": 2
+    },
+    {
+      "tier": 3,
+      "found": 8,
+      "usable": 7
+    }
+  ],
+  "seconds": 0.07
+}

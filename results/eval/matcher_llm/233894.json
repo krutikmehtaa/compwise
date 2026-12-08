@@ -1,0 +1,303 @@
+{
+  "subject_prop_id": 233894,
+  "address": "102 W CROSLIN ST",
+  "hood_cd": "Y7000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    232649,
+    230045,
+    234042,
+    230059,
+    230079,
+    234071,
+    235285,
+    235214,
+    232377,
+    235294,
+    234006
+  ],
+  "market_value": 333688.0,
+  "median_adjusted": 331397.0,
+  "gap": 0.006865694900625734,
+  "comparison": [
+    {
+      "prop_id": 232649,
+      "market_value": 253946.0,
+      "adj_land": 61582.0,
+      "adj_size": 619,
+      "adj_age": 0,
+      "adjusted_value": 316147.0,
+      "gross_pct": 24.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230045,
+      "market_value": 297818.0,
+      "adj_land": 39600.0,
+      "adj_size": 1644,
+      "adj_age": 2736,
+      "adjusted_value": 341798.0,
+      "gross_pct": 14.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230170,
+      "market_value": 230679.0,
+      "adj_land": 89583.0,
+      "adj_size": 1334,
+      "adj_age": 2222,
+      "adjusted_value": 323818.0,
+      "gross_pct": 40.4,
+      "flags": [],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 234042,
+      "market_value": 314423.0,
+      "adj_land": 30472.0,
+      "adj_size": -2460,
+      "adj_age": 0,
+      "adjusted_value": 342435.0,
+      "gross_pct": 10.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230059,
+      "market_value": 255263.0,
+      "adj_land": 35924.0,
+      "adj_size": 1227,
+      "adj_age": 1350,
+      "adjusted_value": 293764.0,
+      "gross_pct": 15.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230079,
+      "market_value": 296627.0,
+      "adj_land": 36668.0,
+      "adj_size": 2375,
+      "adj_age": 2613,
+      "adjusted_value": 338283.0,
+      "gross_pct": 14.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 234071,
+      "market_value": 304154.0,
+      "adj_land": 27299.0,
+      "adj_size": 2502,
+      "adj_age": -2558,
+      "adjusted_value": 331397.0,
+      "gross_pct": 10.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235285,
+      "market_value": 368724.0,
+      "adj_land": -25632.0,
+      "adj_size": -3045,
+      "adj_age": 0,
+      "adjusted_value": 340047.0,
+      "gross_pct": 7.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235214,
+      "market_value": 312100.0,
+      "adj_land": -14658.0,
+      "adj_size": 1718,
+      "adj_age": 1537,
+      "adjusted_value": 300697.0,
+      "gross_pct": 5.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232377,
+      "market_value": 314166.0,
+      "adj_land": 13134.0,
+      "adj_size": -2549,
+      "adj_age": -4055,
+      "adjusted_value": 320696.0,
+      "gross_pct": 6.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235294,
+      "market_value": 333886.0,
+      "adj_land": 9948.0,
+      "adj_size": -4749,
+      "adj_age": -976,
+      "adjusted_value": 338109.0,
+      "gross_pct": 4.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 234006,
+      "market_value": 337946.0,
+      "adj_land": -2250.0,
+      "adj_size": -4433,
+      "adj_age": -895,
+      "adjusted_value": 330368.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 23,
+      "usable": 23
+    }
+  ],
+  "seconds": 13.42,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 233894,
+    "address": "102 W CROSLIN ST",
+    "neighborhood": "Y7000",
+    "living_area_sqft": 1017.0,
+    "year_built": 1957,
+    "tcad_market_value": 333688.0,
+    "outcome": "abstain",
+    "reason": "A3",
+    "reason_meaning": "the gap is under 5%",
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 331397.0,
+    "gap_pct": 0.7,
+    "comparables": [
+      {
+        "prop_id": 232649,
+        "market_value": 253946.0,
+        "adj_land": 61582.0,
+        "adj_size": 619,
+        "adj_age": 0,
+        "adjusted_value": 316147.0,
+        "gross_pct": 24.5,
+        "flags": []
+      },
+      {
+        "prop_id": 230045,
+        "market_value": 297818.0,
+        "adj_land": 39600.0,
+        "adj_size": 1644,
+        "adj_age": 2736,
+        "adjusted_value": 341798.0,
+        "gross_pct": 14.8,
+        "flags": []
+      },
+      {
+        "prop_id": 234042,
+        "market_value": 314423.0,
+        "adj_land": 30472.0,
+        "adj_size": -2460,
+        "adj_age": 0,
+        "adjusted_value": 342435.0,
+        "gross_pct": 10.5,
+        "flags": []
+      },
+      {
+        "prop_id": 230059,
+        "market_value": 255263.0,
+        "adj_land": 35924.0,
+        "adj_size": 1227,
+        "adj_age": 1350,
+        "adjusted_value": 293764.0,
+        "gross_pct": 15.1,
+        "flags": []
+      },
+      {
+        "prop_id": 230079,
+        "market_value": 296627.0,
+        "adj_land": 36668.0,
+        "adj_size": 2375,
+        "adj_age": 2613,
+        "adjusted_value": 338283.0,
+        "gross_pct": 14.0,
+        "flags": []
+      },
+      {
+        "prop_id": 234071,
+        "market_value": 304154.0,
+        "adj_land": 27299.0,
+        "adj_size": 2502,
+        "adj_age": -2558,
+        "adjusted_value": 331397.0,
+        "gross_pct": 10.6,
+        "flags": []
+      },
+      {
+        "prop_id": 235285,
+        "market_value": 368724.0,
+        "adj_land": -25632.0,
+        "adj_size": -3045,
+        "adj_age": 0,
+        "adjusted_value": 340047.0,
+        "gross_pct": 7.8,
+        "flags": []
+      },
+      {
+        "prop_id": 235214,
+        "market_value": 312100.0,
+        "adj_land": -14658.0,
+        "adj_size": 1718,
+        "adj_age": 1537,
+        "adjusted_value": 300697.0,
+        "gross_pct": 5.7,
+        "flags": []
+      },
+      {
+        "prop_id": 232377,
+        "market_value": 314166.0,
+        "adj_land": 13134.0,
+        "adj_size": -2549,
+        "adj_age": -4055,
+        "adjusted_value": 320696.0,
+        "gross_pct": 6.3,
+        "flags": []
+      },
+      {
+        "prop_id": 235294,
+        "market_value": 333886.0,
+        "adj_land": 9948.0,
+        "adj_size": -4749,
+        "adj_age": -976,
+        "adjusted_value": 338109.0,
+        "gross_pct": 4.7,
+        "flags": []
+      },
+      {
+        "prop_id": 234006,
+        "market_value": 337946.0,
+        "adj_land": -2250.0,
+        "adj_size": -4433,
+        "adj_age": -895,
+        "adjusted_value": 330368.0,
+        "gross_pct": 2.2,
+        "flags": []
+      }
+    ]
+  },
+  "summary": "Subject property ID 233894 at 102 W CROSLIN ST (Y7000) with 1017 living area sqft, built 1957, has a 2026 TCAD market value of $333,688. The median adjusted value is $331,397 and the gap is 0.7%, which is under the 5% threshold (A3). Because the gap is not large, the outcome is abstain. Comparables include prop_id 232649 with adjusted value $316,147; prop_id 230045 with adjusted value $341,798; and prop_id 234042 with adjusted value $342,435. These two or three exemplars illustrate the range of nearby values. Additional comparables show adjusted values such as prop_id 230059 $293,764; prop_id 230079 $338,283; prop_id 234071 $331,397; prop_id 235285 $340,047; prop_id 235214 $300,697; prop_id 232377 $320,696; prop_id 235294 $338,109; prop_id 234006 $330,368. All figures come from 2026 TCAD records.",
+  "summary_outcome": "abstain",
+  "model_calls": 1,
+  "input_tokens": 1077,
+  "output_tokens": 3191
+}

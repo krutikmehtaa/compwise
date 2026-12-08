@@ -1,0 +1,171 @@
+{
+  "subject_prop_id": 880922,
+  "address": "210  GULFTON ST",
+  "hood_cd": "R31009",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    880878,
+    913001,
+    899982,
+    880888,
+    880897,
+    880918,
+    913032,
+    834660,
+    930660,
+    913010,
+    913021,
+    913045
+  ],
+  "market_value": 509656.0,
+  "median_adjusted": 514840.5,
+  "gap": -0.010172547757703236,
+  "comparison": [
+    {
+      "prop_id": 880878,
+      "market_value": 613894.0,
+      "adj_land": -108315.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 505579.0,
+      "gross_pct": 17.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 913001,
+      "market_value": 620806.0,
+      "adj_land": -24822.0,
+      "adj_size": 1499,
+      "adj_age": 0,
+      "adjusted_value": 597483.0,
+      "gross_pct": 4.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 899982,
+      "market_value": 701517.0,
+      "adj_land": -201123.0,
+      "adj_size": 10868,
+      "adj_age": 3019,
+      "adjusted_value": 514281.0,
+      "gross_pct": 30.6,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 880888,
+      "market_value": 830000.0,
+      "adj_land": -267159.0,
+      "adj_size": -12873,
+      "adj_age": 10932,
+      "adjusted_value": 560900.0,
+      "gross_pct": 35.1,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 880897,
+      "market_value": 496967.0,
+      "adj_land": 12960.0,
+      "adj_size": -11003,
+      "adj_age": 9344,
+      "adjusted_value": 508268.0,
+      "gross_pct": 6.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 880918,
+      "market_value": 497829.0,
+      "adj_land": 18420.0,
+      "adj_size": -11227,
+      "adj_age": 9534,
+      "adjusted_value": 514556.0,
+      "gross_pct": 7.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 913032,
+      "market_value": 526990.0,
+      "adj_land": -4350.0,
+      "adj_size": -14815,
+      "adj_age": 3242,
+      "adjusted_value": 511067.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 834660,
+      "market_value": 633876.0,
+      "adj_land": -113700.0,
+      "adj_size": -14703,
+      "adj_age": 9652,
+      "adjusted_value": 515125.0,
+      "gross_pct": 21.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 930660,
+      "market_value": 701193.0,
+      "adj_land": -92257.0,
+      "adj_size": -21547,
+      "adj_age": 0,
+      "adjusted_value": 587389.0,
+      "gross_pct": 16.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 913010,
+      "market_value": 523434.0,
+      "adj_land": 8670.0,
+      "adj_size": -18495,
+      "adj_age": 0,
+      "adjusted_value": 513609.0,
+      "gross_pct": 5.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 913021,
+      "market_value": 619834.0,
+      "adj_land": -2520.0,
+      "adj_size": -23219,
+      "adj_age": 0,
+      "adjusted_value": 594095.0,
+      "gross_pct": 4.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 913045,
+      "market_value": 634324.0,
+      "adj_land": -17010.0,
+      "adj_size": -23219,
+      "adj_age": 0,
+      "adjusted_value": 594095.0,
+      "gross_pct": 6.3,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 41,
+      "usable": 40
+    }
+  ],
+  "seconds": 0.07
+}

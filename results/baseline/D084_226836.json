@@ -1,0 +1,189 @@
+{
+  "subject_prop_id": 226836,
+  "address": "7318  GENEVA DR",
+  "hood_cd": "D9000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    226994,
+    225920,
+    224174,
+    226976,
+    227026,
+    225926,
+    225865,
+    224208,
+    222679,
+    225933,
+    222792,
+    223849
+  ],
+  "market_value": 358731.0,
+  "median_adjusted": 352174.0,
+  "gap": 0.01827831996677176,
+  "comparison": [
+    {
+      "prop_id": 226994,
+      "market_value": 350216.0,
+      "adj_land": 688.0,
+      "adj_size": 101,
+      "adj_age": 1678,
+      "adjusted_value": 352683.0,
+      "gross_pct": 0.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 225920,
+      "market_value": 290993.0,
+      "adj_land": 8644.0,
+      "adj_size": 70,
+      "adj_age": 5826,
+      "adjusted_value": 305533.0,
+      "gross_pct": 5.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 224174,
+      "market_value": 372139.0,
+      "adj_land": -22477.0,
+      "adj_size": -200,
+      "adj_age": 3331,
+      "adjusted_value": 352793.0,
+      "gross_pct": 7.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 226976,
+      "market_value": 302366.0,
+      "adj_land": 4892.0,
+      "adj_size": 299,
+      "adj_age": 2483,
+      "adjusted_value": 310040.0,
+      "gross_pct": 2.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 227026,
+      "market_value": 350776.0,
+      "adj_land": 4145.0,
+      "adj_size": 414,
+      "adj_age": 3436,
+      "adjusted_value": 358771.0,
+      "gross_pct": 2.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 225926,
+      "market_value": 354597.0,
+      "adj_land": -19.0,
+      "adj_size": 516,
+      "adj_age": -3429,
+      "adjusted_value": 351665.0,
+      "gross_pct": 1.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 225865,
+      "market_value": 318000.0,
+      "adj_land": 5498.0,
+      "adj_size": -588,
+      "adj_age": -1404,
+      "adjusted_value": 321506.0,
+      "gross_pct": 2.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 224208,
+      "market_value": 380099.0,
+      "adj_land": -334.0,
+      "adj_size": 1069,
+      "adj_age": -1966,
+      "adjusted_value": 378868.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 222679,
+      "market_value": 346171.0,
+      "adj_land": -4275.0,
+      "adj_size": 1833,
+      "adj_age": -3176,
+      "adjusted_value": 340553.0,
+      "gross_pct": 2.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 225933,
+      "market_value": 381878.0,
+      "adj_land": 2423.0,
+      "adj_size": -2506,
+      "adj_age": -2012,
+      "adjusted_value": 379783.0,
+      "gross_pct": 1.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 222792,
+      "market_value": 333126.0,
+      "adj_land": 6313.0,
+      "adj_size": -1947,
+      "adj_age": 3126,
+      "adjusted_value": 340618.0,
+      "gross_pct": 3.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 223849,
+      "market_value": 360465.0,
+      "adj_land": -4495.0,
+      "adj_size": 3495,
+      "adj_age": 5186,
+      "adjusted_value": 364651.0,
+      "gross_pct": 3.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 40,
+      "usable": 39
+    }
+  ],
+  "seconds": 0.07
+}

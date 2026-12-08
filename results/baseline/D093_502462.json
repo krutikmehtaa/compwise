@@ -1,0 +1,171 @@
+{
+  "subject_prop_id": 502462,
+  "address": "11510  HIDDEN QUAIL DR",
+  "hood_cd": "W4000P",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    255983,
+    256735,
+    256660,
+    261064,
+    256108,
+    256804,
+    502452,
+    256733,
+    503483,
+    256644,
+    256745,
+    256797
+  ],
+  "market_value": 423397.0,
+  "median_adjusted": 439567.5,
+  "gap": -0.038192287616586794,
+  "comparison": [
+    {
+      "prop_id": 255983,
+      "market_value": 485043.0,
+      "adj_land": 25455.0,
+      "adj_size": 783,
+      "adj_age": 7620,
+      "adjusted_value": 518901.0,
+      "gross_pct": 7.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 256735,
+      "market_value": 404360.0,
+      "adj_land": 25825.0,
+      "adj_size": 618,
+      "adj_age": 9021,
+      "adjusted_value": 439824.0,
+      "gross_pct": 8.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 256660,
+      "market_value": 400735.0,
+      "adj_land": 25966.0,
+      "adj_size": 815,
+      "adj_age": 8916,
+      "adjusted_value": 436432.0,
+      "gross_pct": 8.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 261064,
+      "market_value": 430451.0,
+      "adj_land": 2517.0,
+      "adj_size": -827,
+      "adj_age": -12139,
+      "adjusted_value": 420002.0,
+      "gross_pct": 3.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 256108,
+      "market_value": 412340.0,
+      "adj_land": 25750.0,
+      "adj_size": -1470,
+      "adj_age": 12344,
+      "adjusted_value": 448964.0,
+      "gross_pct": 9.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 256804,
+      "market_value": 405503.0,
+      "adj_land": 22787.0,
+      "adj_size": 1437,
+      "adj_age": 11952,
+      "adjusted_value": 441679.0,
+      "gross_pct": 8.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 502452,
+      "market_value": 365840.0,
+      "adj_land": 25591.0,
+      "adj_size": 1621,
+      "adj_age": 5239,
+      "adjusted_value": 398291.0,
+      "gross_pct": 8.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 256733,
+      "market_value": 407451.0,
+      "adj_land": 25945.0,
+      "adj_size": 1881,
+      "adj_age": 9117,
+      "adjusted_value": 444394.0,
+      "gross_pct": 9.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 503483,
+      "market_value": 436321.0,
+      "adj_land": -325.0,
+      "adj_size": -2494,
+      "adj_age": 0,
+      "adjusted_value": 433502.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 256644,
+      "market_value": 381334.0,
+      "adj_land": 25354.0,
+      "adj_size": 2485,
+      "adj_age": 8316,
+      "adjusted_value": 417489.0,
+      "gross_pct": 9.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 256745,
+      "market_value": 401810.0,
+      "adj_land": 25881.0,
+      "adj_size": 2674,
+      "adj_age": 8946,
+      "adjusted_value": 439311.0,
+      "gross_pct": 9.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 256797,
+      "market_value": 411270.0,
+      "adj_land": 24549.0,
+      "adj_size": 2746,
+      "adj_age": 9190,
+      "adjusted_value": 447755.0,
+      "gross_pct": 8.9,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 89,
+      "usable": 85
+    }
+  ],
+  "seconds": 0.08
+}

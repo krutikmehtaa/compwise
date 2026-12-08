@@ -1,0 +1,174 @@
+{
+  "subject_prop_id": 200273,
+  "address": "1814  MAPLE AVE",
+  "hood_cd": "E2000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 2,
+  "comps": [
+    204147,
+    709378,
+    709376,
+    197377,
+    197274,
+    709377,
+    200445,
+    200396,
+    198534,
+    709222,
+    783222,
+    197626
+  ],
+  "market_value": 788758.0,
+  "median_adjusted": 777824.5,
+  "gap": 0.013861666062341047,
+  "comparison": [
+    {
+      "prop_id": 204147,
+      "market_value": 859000.0,
+      "adj_land": 5953.0,
+      "adj_size": 3992,
+      "adj_age": -48863,
+      "adjusted_value": 820082.0,
+      "gross_pct": 6.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 709378,
+      "market_value": 887298.0,
+      "adj_land": 31621.0,
+      "adj_size": 6685,
+      "adj_age": -53180,
+      "adjusted_value": 872424.0,
+      "gross_pct": 10.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 709376,
+      "market_value": 889311.0,
+      "adj_land": 25721.0,
+      "adj_size": 10758,
+      "adj_age": -52869,
+      "adjusted_value": 872921.0,
+      "gross_pct": 10.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 197377,
+      "market_value": 863000.0,
+      "adj_land": -44989.0,
+      "adj_size": -9125,
+      "adj_age": -56384,
+      "adjusted_value": 752502.0,
+      "gross_pct": 12.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 197274,
+      "market_value": 769000.0,
+      "adj_land": 23077.0,
+      "adj_size": 13120,
+      "adj_age": -53791,
+      "adjusted_value": 751406.0,
+      "gross_pct": 11.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 709377,
+      "market_value": 730000.0,
+      "adj_land": 31513.0,
+      "adj_size": -13885,
+      "adj_age": -40588,
+      "adjusted_value": 707040.0,
+      "gross_pct": 11.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 200445,
+      "market_value": 827000.0,
+      "adj_land": -2389.0,
+      "adj_size": -18864,
+      "adj_age": -57044,
+      "adjusted_value": 748703.0,
+      "gross_pct": 9.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 200396,
+      "market_value": 817073.0,
+      "adj_land": 11042.0,
+      "adj_size": 23268,
+      "adj_age": -57395,
+      "adjusted_value": 793988.0,
+      "gross_pct": 11.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 198534,
+      "market_value": 744537.0,
+      "adj_land": 30761.0,
+      "adj_size": 22842,
+      "adj_age": -36479,
+      "adjusted_value": 761661.0,
+      "gross_pct": 12.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 709222,
+      "market_value": 787713.0,
+      "adj_land": 1362.0,
+      "adj_size": 38208,
+      "adj_age": 5349,
+      "adjusted_value": 832632.0,
+      "gross_pct": 5.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 783222,
+      "market_value": 833904.0,
+      "adj_land": 38750.0,
+      "adj_size": 48353,
+      "adj_age": -43294,
+      "adjusted_value": 877713.0,
+      "gross_pct": 15.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 197626,
+      "market_value": 623914.0,
+      "adj_land": 39028.0,
+      "adj_size": 32473,
+      "adj_age": 4088,
+      "adjusted_value": 699503.0,
+      "gross_pct": 12.1,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 6,
+      "usable": 5
+    },
+    {
+      "tier": 2,
+      "found": 35,
+      "usable": 30
+    }
+  ],
+  "seconds": 0.09
+}

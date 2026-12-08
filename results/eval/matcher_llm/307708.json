@@ -1,0 +1,249 @@
+{
+  "subject_prop_id": 307708,
+  "address": "1414  VALLEYRIDGE DR",
+  "hood_cd": "K3009",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 3,
+  "comps": [
+    956547,
+    715837,
+    307709,
+    307714,
+    956548,
+    552995,
+    587516
+  ],
+  "market_value": 1421491.0,
+  "median_adjusted": 1467666.0,
+  "gap": -0.032483497960943825,
+  "comparison": [
+    {
+      "prop_id": 956547,
+      "market_value": 1517613.0,
+      "adj_land": -7166.0,
+      "adj_size": -72956,
+      "adj_age": -10998,
+      "adjusted_value": 1426493.0,
+      "gross_pct": 6.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 715837,
+      "market_value": 934954.0,
+      "adj_land": 24836.0,
+      "adj_size": 55789,
+      "adj_age": 87859,
+      "adjusted_value": 1103438.0,
+      "gross_pct": 18.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 307709,
+      "market_value": 1463219.0,
+      "adj_land": 15952.0,
+      "adj_size": 125041,
+      "adj_age": 0,
+      "adjusted_value": 1604212.0,
+      "gross_pct": 9.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 307714,
+      "market_value": 1603982.0,
+      "adj_land": 29337.0,
+      "adj_size": -153427,
+      "adj_age": -12226,
+      "adjusted_value": 1467666.0,
+      "gross_pct": 12.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 956548,
+      "market_value": 1187991.0,
+      "adj_land": -10531.0,
+      "adj_size": 194443,
+      "adj_age": 0,
+      "adjusted_value": 1371903.0,
+      "gross_pct": 17.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552995,
+      "market_value": 1359011.0,
+      "adj_land": 20975.0,
+      "adj_size": 260838,
+      "adj_age": 9693,
+      "adjusted_value": 1650517.0,
+      "gross_pct": 21.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 553112,
+      "market_value": 778545.0,
+      "adj_land": 134498.0,
+      "adj_size": 141102,
+      "adj_age": 75356,
+      "adjusted_value": 1129501.0,
+      "gross_pct": 45.1,
+      "flags": [],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 587516,
+      "market_value": 1279040.0,
+      "adj_land": 21737.0,
+      "adj_size": 266936,
+      "adj_age": 0,
+      "adjusted_value": 1567713.0,
+      "gross_pct": 22.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 1,
+      "usable": 1
+    },
+    {
+      "tier": 2,
+      "found": 4,
+      "usable": 3
+    },
+    {
+      "tier": 3,
+      "found": 12,
+      "usable": 8
+    }
+  ],
+  "seconds": 17.9,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 307708,
+    "address": "1414  VALLEYRIDGE DR",
+    "neighborhood": "K3009",
+    "living_area_sqft": 3589.0,
+    "year_built": 2022,
+    "tcad_market_value": 1421491.0,
+    "outcome": "no_case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 3,
+    "median_adjusted_value": 1467666.0,
+    "gap_pct": -3.2,
+    "comparables": [
+      {
+        "prop_id": 956547,
+        "market_value": 1517613.0,
+        "adj_land": -7166.0,
+        "adj_size": -72956,
+        "adj_age": -10998,
+        "adjusted_value": 1426493.0,
+        "gross_pct": 6.0,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 715837,
+        "market_value": 934954.0,
+        "adj_land": 24836.0,
+        "adj_size": 55789,
+        "adj_age": 87859,
+        "adjusted_value": 1103438.0,
+        "gross_pct": 18.0,
+        "flags": []
+      },
+      {
+        "prop_id": 307709,
+        "market_value": 1463219.0,
+        "adj_land": 15952.0,
+        "adj_size": 125041,
+        "adj_age": 0,
+        "adjusted_value": 1604212.0,
+        "gross_pct": 9.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 307714,
+        "market_value": 1603982.0,
+        "adj_land": 29337.0,
+        "adj_size": -153427,
+        "adj_age": -12226,
+        "adjusted_value": 1467666.0,
+        "gross_pct": 12.2,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 956548,
+        "market_value": 1187991.0,
+        "adj_land": -10531.0,
+        "adj_size": 194443,
+        "adj_age": 0,
+        "adjusted_value": 1371903.0,
+        "gross_pct": 17.3,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552995,
+        "market_value": 1359011.0,
+        "adj_land": 20975.0,
+        "adj_size": 260838,
+        "adj_age": 9693,
+        "adjusted_value": 1650517.0,
+        "gross_pct": 21.4,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 587516,
+        "market_value": 1279040.0,
+        "adj_land": 21737.0,
+        "adj_size": 266936,
+        "adj_age": 0,
+        "adjusted_value": 1567713.0,
+        "gross_pct": 22.6,
+        "flags": [
+          "F3"
+        ]
+      }
+    ]
+  },
+  "summary": "Here is a plain-English explanation of the CompWise unequal-appraisal comparison using 2026 TCAD records for the property at 1414 VALLEYRIDGE DR (Property ID 307708) in K3009. The TCAD market value is 1421491.0. The median adjusted value is 1467666.0. The gap_pct is -3.2, indicating the subject's value sits about 3.2% below the median adjusted value. The rules list a case_gap_pct of 5 and a sensitivity_agreement_pct of 80, but the outcome for this property is no_case, meaning there is not an out-of-line discrepancy among similar homes. Two or three comparables help illustrate: prop_id 307714 has an adjusted value of 1467666.0; prop_id 956547 has an adjusted value of 1426493.0; and prop_id 587516 has an adjusted value of 1567713.0. These figures come from 2026 TCAD records. The subject's value aligns with nearby properties within the observed range, consistent with a no_case finding.",
+  "summary_outcome": "no_case",
+  "model_calls": 1,
+  "input_tokens": 830,
+  "output_tokens": 3645
+}

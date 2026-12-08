@@ -1,0 +1,173 @@
+{
+  "subject_prop_id": 921684,
+  "address": "1609  KATHY LYNN CT",
+  "hood_cd": "W4000P",
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    921663,
+    921675,
+    921686,
+    921667,
+    921669,
+    921679,
+    921664,
+    921666,
+    921671,
+    921676,
+    921680,
+    921661
+  ],
+  "market_value": 636701.0,
+  "median_adjusted": 570279.5,
+  "gap": 0.1043213376451427,
+  "comparison": [
+    {
+      "prop_id": 921663,
+      "market_value": 636983.0,
+      "adj_land": 7079.0,
+      "adj_size": 1207,
+      "adj_age": 0,
+      "adjusted_value": 645269.0,
+      "gross_pct": 1.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 921675,
+      "market_value": 552849.0,
+      "adj_land": 8712.0,
+      "adj_size": 1180,
+      "adj_age": 0,
+      "adjusted_value": 562741.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 921686,
+      "market_value": 551218.0,
+      "adj_land": 4356.0,
+      "adj_size": 1330,
+      "adj_age": 0,
+      "adjusted_value": 556904.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 921667,
+      "market_value": 601498.0,
+      "adj_land": 8712.0,
+      "adj_size": -2237,
+      "adj_age": 4732,
+      "adjusted_value": 612705.0,
+      "gross_pct": 2.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 921669,
+      "market_value": 544010.0,
+      "adj_land": 8712.0,
+      "adj_size": 4323,
+      "adj_age": 0,
+      "adjusted_value": 557045.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 921679,
+      "market_value": 608875.0,
+      "adj_land": 7623.0,
+      "adj_size": -5071,
+      "adj_age": 0,
+      "adjusted_value": 611427.0,
+      "gross_pct": 2.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 921664,
+      "market_value": 585000.0,
+      "adj_land": 7079.0,
+      "adj_size": -19484,
+      "adj_age": -4550,
+      "adjusted_value": 568045.0,
+      "gross_pct": 5.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 921666,
+      "market_value": 641292.0,
+      "adj_land": 8168.0,
+      "adj_size": -21941,
+      "adj_age": 5124,
+      "adjusted_value": 632643.0,
+      "gross_pct": 5.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 921671,
+      "market_value": 647827.0,
+      "adj_land": 8712.0,
+      "adj_size": -24495,
+      "adj_age": 0,
+      "adjusted_value": 632044.0,
+      "gross_pct": 5.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 921676,
+      "market_value": 525971.0,
+      "adj_land": 8168.0,
+      "adj_size": 31381,
+      "adj_age": 3971,
+      "adjusted_value": 569491.0,
+      "gross_pct": 8.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 921680,
+      "market_value": 581637.0,
+      "adj_land": 5445.0,
+      "adj_size": -31175,
+      "adj_age": 0,
+      "adjusted_value": 555907.0,
+      "gross_pct": 6.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 921661,
+      "market_value": 600989.0,
+      "adj_land": 5990.0,
+      "adj_size": -35911,
+      "adj_age": 0,
+      "adjusted_value": 571068.0,
+      "gross_pct": 7.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 12,
+      "usable": 12
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 0.1
+}

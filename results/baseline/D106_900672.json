@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 900672,
+  "address": "8105  CHRYSLER BND",
+  "hood_cd": "H0851",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    900482,
+    900505,
+    900510,
+    900589,
+    900617,
+    900633,
+    901869,
+    925839,
+    861669,
+    942379,
+    956347,
+    925928
+  ],
+  "market_value": 424432.0,
+  "median_adjusted": 441816.5,
+  "gap": -0.040959446978550154,
+  "comparison": [
+    {
+      "prop_id": 900482,
+      "market_value": 439226.0,
+      "adj_land": 4069.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 443295.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 900505,
+      "market_value": 393364.0,
+      "adj_land": 3364.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 396728.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 900510,
+      "market_value": 436474.0,
+      "adj_land": 3864.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 440338.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 900589,
+      "market_value": 403468.0,
+      "adj_land": 3825.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 407293.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 900617,
+      "market_value": 440768.0,
+      "adj_land": 3918.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 444686.0,
+      "gross_pct": 0.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 900633,
+      "market_value": 436350.0,
+      "adj_land": 3988.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 440338.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 901869,
+      "market_value": 439364.0,
+      "adj_land": 3931.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 443295.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 925839,
+      "market_value": 420777.0,
+      "adj_land": 3918.0,
+      "adj_size": 0,
+      "adj_age": -3888,
+      "adjusted_value": 420807.0,
+      "gross_pct": 1.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 861669,
+      "market_value": 431102.0,
+      "adj_land": 2749.0,
+      "adj_size": 0,
+      "adj_age": 15917,
+      "adjusted_value": 449768.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 942379,
+      "market_value": 470730.0,
+      "adj_land": 4148.0,
+      "adj_size": -399,
+      "adj_age": -13169,
+      "adjusted_value": 461310.0,
+      "gross_pct": 3.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 956347,
+      "market_value": 461175.0,
+      "adj_land": 2024.0,
+      "adj_size": -389,
+      "adj_age": -17091,
+      "adjusted_value": 445719.0,
+      "gross_pct": 4.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 925928,
+      "market_value": 418000.0,
+      "adj_land": 4219.0,
+      "adj_size": -527,
+      "adj_age": -7726,
+      "adjusted_value": 413966.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 455,
+      "usable": 436
+    }
+  ],
+  "seconds": 0.13
+}

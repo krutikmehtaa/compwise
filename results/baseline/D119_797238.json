@@ -1,0 +1,175 @@
+{
+  "subject_prop_id": 797238,
+  "address": "7217  OUTFITTER DR",
+  "hood_cd": "H1030",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    797194,
+    797199,
+    797235,
+    797240,
+    797242,
+    811950,
+    821359,
+    821363,
+    720574,
+    797205,
+    797209,
+    797212
+  ],
+  "market_value": 319051.0,
+  "median_adjusted": 343964.0,
+  "gap": -0.07808469492338216,
+  "comparison": [
+    {
+      "prop_id": 797194,
+      "market_value": 344168.0,
+      "adj_land": -456.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 343712.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 797199,
+      "market_value": 346886.0,
+      "adj_land": -930.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 345956.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 797235,
+      "market_value": 343712.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 343712.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 797240,
+      "market_value": 343715.0,
+      "adj_land": -3.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 343712.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 797242,
+      "market_value": 344517.0,
+      "adj_land": -1400.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 343117.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 811950,
+      "market_value": 343118.0,
+      "adj_land": -1.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 343117.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 821359,
+      "market_value": 327175.0,
+      "adj_land": -1424.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 325751.0,
+      "gross_pct": 0.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 821363,
+      "market_value": 353695.0,
+      "adj_land": 112.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 353807.0,
+      "gross_pct": 0.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 720574,
+      "market_value": 352968.0,
+      "adj_land": -2507.0,
+      "adj_size": 0,
+      "adj_age": 2717,
+      "adjusted_value": 353178.0,
+      "gross_pct": 1.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 797205,
+      "market_value": 344510.0,
+      "adj_land": -443.0,
+      "adj_size": 0,
+      "adj_age": 2653,
+      "adjusted_value": 346720.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 797209,
+      "market_value": 349488.0,
+      "adj_land": -468.0,
+      "adj_size": 0,
+      "adj_age": 2702,
+      "adjusted_value": 351722.0,
+      "gross_pct": 0.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 797212,
+      "market_value": 342112.0,
+      "adj_land": -524.0,
+      "adj_size": 0,
+      "adj_age": 2628,
+      "adjusted_value": 344216.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 170,
+      "usable": 165
+    }
+  ],
+  "seconds": 0.1
+}

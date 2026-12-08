@@ -1,0 +1,171 @@
+{
+  "subject_prop_id": 233916,
+  "address": "409 W CRESTLAND DR",
+  "hood_cd": "Y7000",
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    233919,
+    230188,
+    235359,
+    235363,
+    235364,
+    230153,
+    234022,
+    235347,
+    230172,
+    235232,
+    228910,
+    235230
+  ],
+  "market_value": 386419.0,
+  "median_adjusted": 361789.5,
+  "gap": 0.06373780792352343,
+  "comparison": [
+    {
+      "prop_id": 233919,
+      "market_value": 323879.0,
+      "adj_land": -4971.0,
+      "adj_size": 0,
+      "adj_other": -1119,
+      "adjusted_value": 317789.0,
+      "gross_pct": 1.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230188,
+      "market_value": 297922.0,
+      "adj_land": 24240.0,
+      "adj_size": -125,
+      "adj_other": 0,
+      "adjusted_value": 322037.0,
+      "gross_pct": 8.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235359,
+      "market_value": 391255.0,
+      "adj_land": -22992.0,
+      "adj_size": -195,
+      "adj_other": 0,
+      "adjusted_value": 368068.0,
+      "gross_pct": 5.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235363,
+      "market_value": 380195.0,
+      "adj_land": -6930.0,
+      "adj_size": 255,
+      "adj_other": 0,
+      "adjusted_value": 373520.0,
+      "gross_pct": 1.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235364,
+      "market_value": 373714.0,
+      "adj_land": -9230.0,
+      "adj_size": 286,
+      "adj_other": 0,
+      "adjusted_value": 364770.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230153,
+      "market_value": 394862.0,
+      "adj_land": -19953.0,
+      "adj_size": 519,
+      "adj_other": -16023,
+      "adjusted_value": 359405.0,
+      "gross_pct": 9.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 234022,
+      "market_value": 347345.0,
+      "adj_land": 23179.0,
+      "adj_size": 502,
+      "adj_other": 0,
+      "adjusted_value": 371026.0,
+      "gross_pct": 6.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235347,
+      "market_value": 340512.0,
+      "adj_land": -23832.0,
+      "adj_size": 294,
+      "adj_other": 0,
+      "adjusted_value": 316974.0,
+      "gross_pct": 7.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230172,
+      "market_value": 345239.0,
+      "adj_land": 24731.0,
+      "adj_size": -541,
+      "adj_other": -2991,
+      "adjusted_value": 366438.0,
+      "gross_pct": 8.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235232,
+      "market_value": 341209.0,
+      "adj_land": 19304.0,
+      "adj_size": 557,
+      "adj_other": 0,
+      "adjusted_value": 361070.0,
+      "gross_pct": 5.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 228910,
+      "market_value": 321507.0,
+      "adj_land": 40391.0,
+      "adj_size": 611,
+      "adj_other": 0,
+      "adjusted_value": 362509.0,
+      "gross_pct": 12.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235230,
+      "market_value": 317878.0,
+      "adj_land": 25395.0,
+      "adj_size": -546,
+      "adj_other": -11718,
+      "adjusted_value": 331009.0,
+      "gross_pct": 11.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 84,
+      "usable": 75
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 0.33
+}

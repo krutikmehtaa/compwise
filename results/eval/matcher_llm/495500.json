@@ -1,0 +1,278 @@
+{
+  "subject_prop_id": 495500,
+  "address": "9200  CAMELBACK DR",
+  "hood_cd": "N2000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    495499,
+    495487,
+    375100,
+    495296,
+    495406,
+    495413,
+    495421,
+    495291,
+    495488,
+    495425
+  ],
+  "market_value": 3236218.0,
+  "median_adjusted": 3075758.5,
+  "gap": 0.04958241379289034,
+  "comparison": [
+    {
+      "prop_id": 495499,
+      "market_value": 3172000.0,
+      "adj_land": -16961.0,
+      "adj_size": 0,
+      "adj_age": 16168,
+      "adjusted_value": 3171207.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495487,
+      "market_value": 3269556.0,
+      "adj_land": 7180.0,
+      "adj_size": -2212,
+      "adj_age": -69540,
+      "adjusted_value": 3204984.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 375100,
+      "market_value": 3039989.0,
+      "adj_land": 134315.0,
+      "adj_size": 8680,
+      "adj_age": -81803,
+      "adjusted_value": 3101181.0,
+      "gross_pct": 7.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 495296,
+      "market_value": 3010895.0,
+      "adj_land": 100042.0,
+      "adj_size": 20293,
+      "adj_age": 47181,
+      "adjusted_value": 3178411.0,
+      "gross_pct": 5.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495406,
+      "market_value": 3057576.0,
+      "adj_land": 4085.0,
+      "adj_size": -41793,
+      "adj_age": 30468,
+      "adjusted_value": 3050336.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495413,
+      "market_value": 2495680.0,
+      "adj_land": 3342.0,
+      "adj_size": -27761,
+      "adj_age": 48039,
+      "adjusted_value": 2519300.0,
+      "gross_pct": 3.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 495421,
+      "market_value": 2749618.0,
+      "adj_land": 106738.0,
+      "adj_size": -64126,
+      "adj_age": 39544,
+      "adjusted_value": 2831774.0,
+      "gross_pct": 7.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495291,
+      "market_value": 2786917.0,
+      "adj_land": 119335.0,
+      "adj_size": -72832,
+      "adj_age": -54721,
+      "adjusted_value": 2778699.0,
+      "gross_pct": 8.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495488,
+      "market_value": 2705800.0,
+      "adj_land": 7304.0,
+      "adj_size": -64443,
+      "adj_age": 11749,
+      "adjusted_value": 2660410.0,
+      "gross_pct": 3.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495425,
+      "market_value": 2930080.0,
+      "adj_land": 256889.0,
+      "adj_size": -124927,
+      "adj_age": 82436,
+      "adjusted_value": 3144478.0,
+      "gross_pct": 15.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 17,
+      "usable": 10
+    }
+  ],
+  "seconds": 17.17,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 495500,
+    "address": "9200  CAMELBACK DR",
+    "neighborhood": "N2000",
+    "living_area_sqft": 5495.0,
+    "year_built": 2017,
+    "tcad_market_value": 3236218.0,
+    "outcome": "abstain",
+    "reason": "A3",
+    "reason_meaning": "the gap is under 5%",
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 3075758.5,
+    "gap_pct": 5.0,
+    "comparables": [
+      {
+        "prop_id": 495499,
+        "market_value": 3172000.0,
+        "adj_land": -16961.0,
+        "adj_size": 0,
+        "adj_age": 16168,
+        "adjusted_value": 3171207.0,
+        "gross_pct": 1.0,
+        "flags": []
+      },
+      {
+        "prop_id": 495487,
+        "market_value": 3269556.0,
+        "adj_land": 7180.0,
+        "adj_size": -2212,
+        "adj_age": -69540,
+        "adjusted_value": 3204984.0,
+        "gross_pct": 2.4,
+        "flags": []
+      },
+      {
+        "prop_id": 375100,
+        "market_value": 3039989.0,
+        "adj_land": 134315.0,
+        "adj_size": 8680,
+        "adj_age": -81803,
+        "adjusted_value": 3101181.0,
+        "gross_pct": 7.4,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 495296,
+        "market_value": 3010895.0,
+        "adj_land": 100042.0,
+        "adj_size": 20293,
+        "adj_age": 47181,
+        "adjusted_value": 3178411.0,
+        "gross_pct": 5.6,
+        "flags": []
+      },
+      {
+        "prop_id": 495406,
+        "market_value": 3057576.0,
+        "adj_land": 4085.0,
+        "adj_size": -41793,
+        "adj_age": 30468,
+        "adjusted_value": 3050336.0,
+        "gross_pct": 2.5,
+        "flags": []
+      },
+      {
+        "prop_id": 495413,
+        "market_value": 2495680.0,
+        "adj_land": 3342.0,
+        "adj_size": -27761,
+        "adj_age": 48039,
+        "adjusted_value": 2519300.0,
+        "gross_pct": 3.2,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 495421,
+        "market_value": 2749618.0,
+        "adj_land": 106738.0,
+        "adj_size": -64126,
+        "adj_age": 39544,
+        "adjusted_value": 2831774.0,
+        "gross_pct": 7.7,
+        "flags": []
+      },
+      {
+        "prop_id": 495291,
+        "market_value": 2786917.0,
+        "adj_land": 119335.0,
+        "adj_size": -72832,
+        "adj_age": -54721,
+        "adjusted_value": 2778699.0,
+        "gross_pct": 8.9,
+        "flags": []
+      },
+      {
+        "prop_id": 495488,
+        "market_value": 2705800.0,
+        "adj_land": 7304.0,
+        "adj_size": -64443,
+        "adj_age": 11749,
+        "adjusted_value": 2660410.0,
+        "gross_pct": 3.1,
+        "flags": []
+      },
+      {
+        "prop_id": 495425,
+        "market_value": 2930080.0,
+        "adj_land": 256889.0,
+        "adj_size": -124927,
+        "adj_age": 82436,
+        "adjusted_value": 3144478.0,
+        "gross_pct": 15.8,
+        "flags": []
+      }
+    ]
+  },
+  "summary": "The subject property 495500 at 9200 CAMELBACK DR (N2000) has an abstain outcome under the CompWise unequal-appraisal review. The median adjusted value from 2026 TCAD records is 3075758.5, and the gap to this median is 5.0. The abstain decision is tied to A3, meaning the gap is under 5% according to the provided reason_meaning. Comparables used in the review include: 495499 with adjusted_value 3171207.0, 495487 with adjusted_value 3204984.0, and 375100 with adjusted_value 3101181.0. These figures come from 2026 TCAD records. The subject TCAD market value is 3236218.0, illustrating the range of values among the set of comparables. This summary highlights the median adjusted value, the 5.0 gap, and the cited comparables to help explain why the abstain outcome was reached.",
+  "summary_outcome": "abstain",
+  "model_calls": 1,
+  "input_tokens": 1042,
+  "output_tokens": 3722
+}

@@ -1,0 +1,388 @@
+{
+  "subject_prop_id": 303184,
+  "address": "2215  IVA LN",
+  "hood_cd": "K3009",
+  "outcome": "case",
+  "reason": null,
+  "tier": 2,
+  "comps": [
+    552967,
+    894022,
+    552962,
+    552965,
+    552971,
+    552975,
+    552970,
+    552961,
+    552976,
+    552958,
+    552966,
+    552963
+  ],
+  "market_value": 949777.0,
+  "median_adjusted": 821496.5,
+  "gap": 0.1350638097153332,
+  "comparison": [
+    {
+      "prop_id": 552967,
+      "market_value": 793078.0,
+      "adj_land": 116093.0,
+      "adj_size": -2793,
+      "adj_age": 52187,
+      "adjusted_value": 958565.0,
+      "gross_pct": 21.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 894022,
+      "market_value": 910217.0,
+      "adj_land": -60459.0,
+      "adj_size": -8004,
+      "adj_age": -18498,
+      "adjusted_value": 823256.0,
+      "gross_pct": 9.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552962,
+      "market_value": 668451.0,
+      "adj_land": 120504.0,
+      "adj_size": 8426,
+      "adj_age": 40166,
+      "adjusted_value": 837547.0,
+      "gross_pct": 25.3,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552965,
+      "market_value": 625000.0,
+      "adj_land": 121288.0,
+      "adj_size": 7531,
+      "adj_age": 35899,
+      "adjusted_value": 789718.0,
+      "gross_pct": 26.4,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552971,
+      "market_value": 717907.0,
+      "adj_land": 54105.0,
+      "adj_size": 8071,
+      "adj_age": 38471,
+      "adjusted_value": 818554.0,
+      "gross_pct": 14.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552975,
+      "market_value": 635567.0,
+      "adj_land": 119808.0,
+      "adj_size": 7722,
+      "adj_age": 36808,
+      "adjusted_value": 799905.0,
+      "gross_pct": 25.9,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552970,
+      "market_value": 681550.0,
+      "adj_land": 119082.0,
+      "adj_size": -8516,
+      "adj_age": 41333,
+      "adjusted_value": 833449.0,
+      "gross_pct": 24.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552961,
+      "market_value": 749852.0,
+      "adj_land": 120504.0,
+      "adj_size": 12113,
+      "adj_age": 48306,
+      "adjusted_value": 930775.0,
+      "gross_pct": 24.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552976,
+      "market_value": 673781.0,
+      "adj_land": 119866.0,
+      "adj_size": 10607,
+      "adj_age": 40635,
+      "adjusted_value": 844889.0,
+      "gross_pct": 25.4,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552958,
+      "market_value": 750989.0,
+      "adj_land": 12300.0,
+      "adj_size": 10009,
+      "adj_age": 33839,
+      "adjusted_value": 807137.0,
+      "gross_pct": 7.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552966,
+      "market_value": 630687.0,
+      "adj_land": 116209.0,
+      "adj_size": 14457,
+      "adj_age": 35960,
+      "adjusted_value": 797313.0,
+      "gross_pct": 26.4,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552963,
+      "market_value": 674206.0,
+      "adj_land": 120504.0,
+      "adj_size": -15714,
+      "adj_age": 40741,
+      "adjusted_value": 819737.0,
+      "gross_pct": 26.2,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 5,
+      "usable": 4
+    },
+    {
+      "tier": 2,
+      "found": 36,
+      "usable": 32
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 16.05,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 303184,
+    "address": "2215  IVA LN",
+    "neighborhood": "K3009",
+    "living_area_sqft": 2044.0,
+    "year_built": 2014,
+    "tcad_market_value": 949777.0,
+    "outcome": "case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 2,
+    "median_adjusted_value": 821496.5,
+    "gap_pct": 13.5,
+    "comparables": [
+      {
+        "prop_id": 552967,
+        "market_value": 793078.0,
+        "adj_land": 116093.0,
+        "adj_size": -2793,
+        "adj_age": 52187,
+        "adjusted_value": 958565.0,
+        "gross_pct": 21.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 894022,
+        "market_value": 910217.0,
+        "adj_land": -60459.0,
+        "adj_size": -8004,
+        "adj_age": -18498,
+        "adjusted_value": 823256.0,
+        "gross_pct": 9.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552962,
+        "market_value": 668451.0,
+        "adj_land": 120504.0,
+        "adj_size": 8426,
+        "adj_age": 40166,
+        "adjusted_value": 837547.0,
+        "gross_pct": 25.3,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552965,
+        "market_value": 625000.0,
+        "adj_land": 121288.0,
+        "adj_size": 7531,
+        "adj_age": 35899,
+        "adjusted_value": 789718.0,
+        "gross_pct": 26.4,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552971,
+        "market_value": 717907.0,
+        "adj_land": 54105.0,
+        "adj_size": 8071,
+        "adj_age": 38471,
+        "adjusted_value": 818554.0,
+        "gross_pct": 14.0,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552975,
+        "market_value": 635567.0,
+        "adj_land": 119808.0,
+        "adj_size": 7722,
+        "adj_age": 36808,
+        "adjusted_value": 799905.0,
+        "gross_pct": 25.9,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552970,
+        "market_value": 681550.0,
+        "adj_land": 119082.0,
+        "adj_size": -8516,
+        "adj_age": 41333,
+        "adjusted_value": 833449.0,
+        "gross_pct": 24.8,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552961,
+        "market_value": 749852.0,
+        "adj_land": 120504.0,
+        "adj_size": 12113,
+        "adj_age": 48306,
+        "adjusted_value": 930775.0,
+        "gross_pct": 24.1,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552976,
+        "market_value": 673781.0,
+        "adj_land": 119866.0,
+        "adj_size": 10607,
+        "adj_age": 40635,
+        "adjusted_value": 844889.0,
+        "gross_pct": 25.4,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552958,
+        "market_value": 750989.0,
+        "adj_land": 12300.0,
+        "adj_size": 10009,
+        "adj_age": 33839,
+        "adjusted_value": 807137.0,
+        "gross_pct": 7.5,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552966,
+        "market_value": 630687.0,
+        "adj_land": 116209.0,
+        "adj_size": 14457,
+        "adj_age": 35960,
+        "adjusted_value": 797313.0,
+        "gross_pct": 26.4,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 552963,
+        "market_value": 674206.0,
+        "adj_land": 120504.0,
+        "adj_size": -15714,
+        "adj_age": 40741,
+        "adjusted_value": 819737.0,
+        "gross_pct": 26.2,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      }
+    ],
+    "sensitivity": {
+      "reruns": 14,
+      "pct_keeping_5pct_gap": 100,
+      "lowest_gap_pct": 12.9
+    }
+  },
+  "summary": "Case outcome indicates the subject property 303184 at 2215 IVA LN in K3009, built in 2014 with 2044 living area sqft, has a TCAD market value of 949777.0 and a median adjusted value of 821496.5, producing a gap of 13.5%. The case determination shows the home's value is out of line with similar homes based on these metrics. Comparables include property 552967 with adjusted_value 958565.0, property 894022 with adjusted_value 823256.0, and property 552961 with adjusted_value 930775.0, illustrating variation among nearby properties after land, size, and age adjustments. The figures cited come from 2026 TCAD records. The comparison using the median adjusted value and the 13.5% gap supports the case conclusion that the subject's value deviates from the pattern seen in the selected comparables.",
+  "summary_outcome": "case",
+  "model_calls": 1,
+  "input_tokens": 1233,
+  "output_tokens": 3529
+}

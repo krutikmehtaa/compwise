@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 328970,
+  "address": "7318  SCENIC OAKS CIR",
+  "hood_cd": "J3100",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    328765,
+    329063,
+    324171,
+    324088,
+    325922,
+    324126,
+    324138,
+    330434,
+    324074,
+    324200,
+    328789,
+    329004
+  ],
+  "market_value": 470616.0,
+  "median_adjusted": 508020.5,
+  "gap": -0.07947987318748194,
+  "comparison": [
+    {
+      "prop_id": 328765,
+      "market_value": 457012.0,
+      "adj_land": 11244.0,
+      "adj_size": 117,
+      "adj_other": 38047,
+      "adjusted_value": 506420.0,
+      "gross_pct": 10.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 329063,
+      "market_value": 465222.0,
+      "adj_land": 15456.0,
+      "adj_size": 123,
+      "adj_other": 37322,
+      "adjusted_value": 518123.0,
+      "gross_pct": 11.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324171,
+      "market_value": 458487.0,
+      "adj_land": 20042.0,
+      "adj_size": -183,
+      "adj_other": 38047,
+      "adjusted_value": 516393.0,
+      "gross_pct": 12.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324088,
+      "market_value": 502129.0,
+      "adj_land": 16729.0,
+      "adj_size": -426,
+      "adj_other": 1405,
+      "adjusted_value": 519837.0,
+      "gross_pct": 3.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 325922,
+      "market_value": 491385.0,
+      "adj_land": 15497.0,
+      "adj_size": -1217,
+      "adj_other": 38047,
+      "adjusted_value": 543712.0,
+      "gross_pct": 11.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324126,
+      "market_value": 462865.0,
+      "adj_land": 7248.0,
+      "adj_size": 2772,
+      "adj_other": 34031,
+      "adjusted_value": 506916.0,
+      "gross_pct": 9.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324138,
+      "market_value": 450708.0,
+      "adj_land": 13246.0,
+      "adj_size": 2698,
+      "adj_other": 38047,
+      "adjusted_value": 504699.0,
+      "gross_pct": 12.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330434,
+      "market_value": 398306.0,
+      "adj_land": 14224.0,
+      "adj_size": 2543,
+      "adj_other": 36934,
+      "adjusted_value": 452007.0,
+      "gross_pct": 13.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324074,
+      "market_value": 385892.0,
+      "adj_land": 19493.0,
+      "adj_size": 3528,
+      "adj_other": 38047,
+      "adjusted_value": 446960.0,
+      "gross_pct": 15.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324200,
+      "market_value": 464397.0,
+      "adj_land": 14750.0,
+      "adj_size": -5205,
+      "adj_other": 35183,
+      "adjusted_value": 509125.0,
+      "gross_pct": 11.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 328789,
+      "market_value": 456841.0,
+      "adj_land": 3206.0,
+      "adj_size": 5867,
+      "adj_other": 38047,
+      "adjusted_value": 503961.0,
+      "gross_pct": 10.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 329004,
+      "market_value": 464361.0,
+      "adj_land": 12832.0,
+      "adj_size": 6661,
+      "adj_other": 38047,
+      "adjusted_value": 521901.0,
+      "gross_pct": 12.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 23,
+      "usable": 22
+    }
+  ],
+  "seconds": 0.33
+}

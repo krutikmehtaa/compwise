@@ -1,0 +1,175 @@
+{
+  "subject_prop_id": 237384,
+  "address": "2705  TWIN OAKS DR",
+  "hood_cd": "Y4000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    237402,
+    237479,
+    233364,
+    228574,
+    234528,
+    228557,
+    237375,
+    237482,
+    233342,
+    233419,
+    126200,
+    126192
+  ],
+  "market_value": 703874.0,
+  "median_adjusted": 694486.0,
+  "gap": 0.013337614402577734,
+  "comparison": [
+    {
+      "prop_id": 237402,
+      "market_value": 747265.0,
+      "adj_land": -56478.0,
+      "adj_size": 1530,
+      "adj_age": -3337,
+      "adjusted_value": 688980.0,
+      "gross_pct": 8.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 237479,
+      "market_value": 759457.0,
+      "adj_land": -55009.0,
+      "adj_size": -2291,
+      "adj_age": -13894,
+      "adjusted_value": 688263.0,
+      "gross_pct": 9.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 233364,
+      "market_value": 765106.0,
+      "adj_land": 33810.0,
+      "adj_size": 4444,
+      "adj_age": 0,
+      "adjusted_value": 803360.0,
+      "gross_pct": 5.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 228574,
+      "market_value": 956718.0,
+      "adj_land": -176233.0,
+      "adj_size": 4259,
+      "adj_age": 8468,
+      "adjusted_value": 793212.0,
+      "gross_pct": 19.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 234528,
+      "market_value": 820439.0,
+      "adj_land": -181254.0,
+      "adj_size": 3796,
+      "adj_age": -2821,
+      "adjusted_value": 640160.0,
+      "gross_pct": 22.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 228557,
+      "market_value": 739676.0,
+      "adj_land": -54502.0,
+      "adj_size": 4975,
+      "adj_age": 9843,
+      "adjusted_value": 699992.0,
+      "gross_pct": 9.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 237375,
+      "market_value": 772000.0,
+      "adj_land": -58148.0,
+      "adj_size": 6021,
+      "adj_age": -7135,
+      "adjusted_value": 712738.0,
+      "gross_pct": 9.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 237482,
+      "market_value": 918855.0,
+      "adj_land": -190645.0,
+      "adj_size": -6357,
+      "adj_age": -18556,
+      "adjusted_value": 703297.0,
+      "gross_pct": 23.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 233342,
+      "market_value": 834846.0,
+      "adj_land": -153320.0,
+      "adj_size": -6077,
+      "adj_age": -16222,
+      "adjusted_value": 659227.0,
+      "gross_pct": 21.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233419,
+      "market_value": 711250.0,
+      "adj_land": -44931.0,
+      "adj_size": -5915,
+      "adj_age": 6185,
+      "adjusted_value": 666589.0,
+      "gross_pct": 8.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 126200,
+      "market_value": 818049.0,
+      "adj_land": -48734.0,
+      "adj_size": 8734,
+      "adj_age": -16489,
+      "adjusted_value": 761560.0,
+      "gross_pct": 9.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 126192,
+      "market_value": 733180.0,
+      "adj_land": -47887.0,
+      "adj_size": 8093,
+      "adj_age": -16410,
+      "adjusted_value": 676976.0,
+      "gross_pct": 9.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 72,
+      "usable": 62
+    }
+  ],
+  "seconds": 0.07
+}

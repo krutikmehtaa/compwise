@@ -1,0 +1,349 @@
+{
+  "subject_prop_id": 441634,
+  "address": "12714  TRAILS END RD",
+  "hood_cd": "T2100",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 2,
+  "comps": [
+    441723,
+    186971,
+    441625,
+    441657,
+    186386,
+    441624,
+    186376,
+    186948,
+    441632,
+    441674,
+    441648,
+    441645
+  ],
+  "market_value": 748840.0,
+  "median_adjusted": 730476.0,
+  "gap": 0.024523262646226163,
+  "comparison": [
+    {
+      "prop_id": 441723,
+      "market_value": 844973.0,
+      "adj_land": -14303.0,
+      "adj_size": 233,
+      "adj_age": 0,
+      "adjusted_value": 830903.0,
+      "gross_pct": 1.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186971,
+      "market_value": 1095966.0,
+      "adj_land": -94200.0,
+      "adj_size": -13507,
+      "adj_age": 76609,
+      "adjusted_value": 1064868.0,
+      "gross_pct": 16.8,
+      "flags": [
+        "F2",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441625,
+      "market_value": 944370.0,
+      "adj_land": -116337.0,
+      "adj_size": -16109,
+      "adj_age": 13550,
+      "adjusted_value": 825474.0,
+      "gross_pct": 15.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441657,
+      "market_value": 793760.0,
+      "adj_land": -13709.0,
+      "adj_size": 16624,
+      "adj_age": -25180,
+      "adjusted_value": 771495.0,
+      "gross_pct": 7.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 186386,
+      "market_value": 787382.0,
+      "adj_land": 24036.0,
+      "adj_size": 21537,
+      "adj_age": -52869,
+      "adjusted_value": 780086.0,
+      "gross_pct": 12.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441624,
+      "market_value": 958767.0,
+      "adj_land": -140414.0,
+      "adj_size": -27037,
+      "adj_age": 66780,
+      "adjusted_value": 858096.0,
+      "gross_pct": 24.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 186376,
+      "market_value": 654000.0,
+      "adj_land": -52151.0,
+      "adj_size": 24706,
+      "adj_age": 45129,
+      "adjusted_value": 671684.0,
+      "gross_pct": 18.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186948,
+      "market_value": 728566.0,
+      "adj_land": -69058.0,
+      "adj_size": 29949,
+      "adj_age": 0,
+      "adjusted_value": 689457.0,
+      "gross_pct": 13.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441632,
+      "market_value": 602000.0,
+      "adj_land": 781.0,
+      "adj_size": 33671,
+      "adj_age": -9044,
+      "adjusted_value": 627408.0,
+      "gross_pct": 7.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441674,
+      "market_value": 835000.0,
+      "adj_land": -70719.0,
+      "adj_size": -43977,
+      "adj_age": -36824,
+      "adjusted_value": 683480.0,
+      "gross_pct": 18.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441648,
+      "market_value": 639000.0,
+      "adj_land": -7544.0,
+      "adj_size": -35594,
+      "adj_age": 19236,
+      "adjusted_value": 615098.0,
+      "gross_pct": 9.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441645,
+      "market_value": 642000.0,
+      "adj_land": 26140.0,
+      "adj_size": -38385,
+      "adj_age": 0,
+      "adjusted_value": 629755.0,
+      "gross_pct": 10.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 24,
+      "usable": 7
+    },
+    {
+      "tier": 2,
+      "found": 51,
+      "usable": 15
+    }
+  ],
+  "seconds": 16.54,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 441634,
+    "address": "12714  TRAILS END RD",
+    "neighborhood": "T2100",
+    "living_area_sqft": 2915.0,
+    "year_built": 1994,
+    "tcad_market_value": 748840.0,
+    "outcome": "abstain",
+    "reason": "A3",
+    "reason_meaning": "the gap is under 5%",
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 2,
+    "median_adjusted_value": 730476.0,
+    "gap_pct": 2.5,
+    "comparables": [
+      {
+        "prop_id": 441723,
+        "market_value": 844973.0,
+        "adj_land": -14303.0,
+        "adj_size": 233,
+        "adj_age": 0,
+        "adjusted_value": 830903.0,
+        "gross_pct": 1.7,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 186971,
+        "market_value": 1095966.0,
+        "adj_land": -94200.0,
+        "adj_size": -13507,
+        "adj_age": 76609,
+        "adjusted_value": 1064868.0,
+        "gross_pct": 16.8,
+        "flags": [
+          "F2",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441625,
+        "market_value": 944370.0,
+        "adj_land": -116337.0,
+        "adj_size": -16109,
+        "adj_age": 13550,
+        "adjusted_value": 825474.0,
+        "gross_pct": 15.5,
+        "flags": []
+      },
+      {
+        "prop_id": 441657,
+        "market_value": 793760.0,
+        "adj_land": -13709.0,
+        "adj_size": 16624,
+        "adj_age": -25180,
+        "adjusted_value": 771495.0,
+        "gross_pct": 7.0,
+        "flags": []
+      },
+      {
+        "prop_id": 186386,
+        "market_value": 787382.0,
+        "adj_land": 24036.0,
+        "adj_size": 21537,
+        "adj_age": -52869,
+        "adjusted_value": 780086.0,
+        "gross_pct": 12.5,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441624,
+        "market_value": 958767.0,
+        "adj_land": -140414.0,
+        "adj_size": -27037,
+        "adj_age": 66780,
+        "adjusted_value": 858096.0,
+        "gross_pct": 24.4,
+        "flags": []
+      },
+      {
+        "prop_id": 186376,
+        "market_value": 654000.0,
+        "adj_land": -52151.0,
+        "adj_size": 24706,
+        "adj_age": 45129,
+        "adjusted_value": 671684.0,
+        "gross_pct": 18.7,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 186948,
+        "market_value": 728566.0,
+        "adj_land": -69058.0,
+        "adj_size": 29949,
+        "adj_age": 0,
+        "adjusted_value": 689457.0,
+        "gross_pct": 13.6,
+        "flags": []
+      },
+      {
+        "prop_id": 441632,
+        "market_value": 602000.0,
+        "adj_land": 781.0,
+        "adj_size": 33671,
+        "adj_age": -9044,
+        "adjusted_value": 627408.0,
+        "gross_pct": 7.2,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441674,
+        "market_value": 835000.0,
+        "adj_land": -70719.0,
+        "adj_size": -43977,
+        "adj_age": -36824,
+        "adjusted_value": 683480.0,
+        "gross_pct": 18.1,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441648,
+        "market_value": 639000.0,
+        "adj_land": -7544.0,
+        "adj_size": -35594,
+        "adj_age": 19236,
+        "adjusted_value": 615098.0,
+        "gross_pct": 9.8,
+        "flags": []
+      },
+      {
+        "prop_id": 441645,
+        "market_value": 642000.0,
+        "adj_land": 26140.0,
+        "adj_size": -38385,
+        "adj_age": 0,
+        "adjusted_value": 629755.0,
+        "gross_pct": 10.1,
+        "flags": [
+          "F3"
+        ]
+      }
+    ]
+  },
+  "summary": "A CompWise comparison for the home at 12714 TRAILS END RD (property ID 441634) uses 2026 TCAD records. The reason is A3: the gap is under 5%, with a gap_pct of 2.5% between the TCAD market value 748840.0 and the median adjusted value 730476.0. The abstain outcome reflects that the value is in line with similar homes and does not demonstrate a case to pursue further. There are multiple comparables, and two or three examples include: property 441723 with adjusted_value 830903.0, property 186971 with adjusted_value 1064868.0, and property 441625 with adjusted_value 825474.0. In this set, adjusted values range around the mid-700k to low-1,060k, illustrating a small gap relative to the house on Trails End. With a median adjusted value near 730k and a 2.5% gap, the home remains within the typical range of similar homes. The figures come from 2026 TCAD records.",
+  "summary_outcome": "abstain",
+  "model_calls": 1,
+  "input_tokens": 1175,
+  "output_tokens": 2586
+}

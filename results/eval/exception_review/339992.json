@@ -1,0 +1,249 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 339992,
+  "address": "2804  CHENEY CV",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "case",
+      "reason": null,
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "case",
+      "reason": null,
+      "tier": 1
+    }
+  ],
+  "queue": [
+    575123
+  ],
+  "decisions": {
+    "575123": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Candidate 575123 has a lot of 30,307 sq ft compared to subject's 10,179 sq ft (roughly 3x larger). The property is a single 1-family dwelling with standard improvements (2 floors, attached garage, 1 bathroom on 2.5 baths total), and no second living unit detected. No pool on the candidate. This makes it not clearly comparable due to lot size mismatch (R7).",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 575123
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 575123
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 575123,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Candidate 575123 has a lot of 30,307 sq ft compared to subject's 10,179 sq ft (roughly 3x larger). The property is a single 1-family dwelling with standard improvements (2 floors, attached garage, 1 bathroom on 2.5 baths total), and no second living unit detected. No pool on the candidate. This makes it not clearly comparable due to lot size mismatch (R7)."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    339812,
+    339814,
+    575210,
+    333975,
+    339650,
+    339810,
+    339998,
+    340023,
+    575231,
+    575119,
+    340019,
+    575162
+  ],
+  "comparison": [
+    {
+      "prop_id": 339812,
+      "market_value": 380549.0,
+      "adj_land": 13866.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 394415.0,
+      "gross_pct": 3.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 339814,
+      "market_value": 425372.0,
+      "adj_land": 15183.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 440555.0,
+      "gross_pct": 3.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 575210,
+      "market_value": 438866.0,
+      "adj_land": 10388.0,
+      "adj_size": 0,
+      "adj_age": -10600,
+      "adjusted_value": 438654.0,
+      "gross_pct": 4.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 333975,
+      "market_value": 442847.0,
+      "adj_land": 11250.0,
+      "adj_size": 770,
+      "adj_age": -10842,
+      "adjusted_value": 444025.0,
+      "gross_pct": 5.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 339650,
+      "market_value": 431444.0,
+      "adj_land": 10679.0,
+      "adj_size": 1093,
+      "adj_age": 2049,
+      "adjusted_value": 445265.0,
+      "gross_pct": 3.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 339810,
+      "market_value": 384355.0,
+      "adj_land": 243.0,
+      "adj_size": 786,
+      "adj_age": 1473,
+      "adjusted_value": 386857.0,
+      "gross_pct": 0.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 339998,
+      "market_value": 427578.0,
+      "adj_land": 14024.0,
+      "adj_size": 1090,
+      "adj_age": 2043,
+      "adjusted_value": 444735.0,
+      "gross_pct": 4.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 340023,
+      "market_value": 428120.0,
+      "adj_land": 13482.0,
+      "adj_size": 1090,
+      "adj_age": 2043,
+      "adjusted_value": 444735.0,
+      "gross_pct": 3.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 575231,
+      "market_value": 484721.0,
+      "adj_land": -19365.0,
+      "adj_size": 1353,
+      "adj_age": 11405,
+      "adjusted_value": 478114.0,
+      "gross_pct": 6.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 575119,
+      "market_value": 454920.0,
+      "adj_land": -442.0,
+      "adj_size": 1418,
+      "adj_age": 10861,
+      "adjusted_value": 466757.0,
+      "gross_pct": 2.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 340019,
+      "market_value": 453136.0,
+      "adj_land": -1591.0,
+      "adj_size": -1630,
+      "adj_age": 2143,
+      "adjusted_value": 452058.0,
+      "gross_pct": 1.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 575162,
+      "market_value": 431934.0,
+      "adj_land": 16993.0,
+      "adj_size": -1733,
+      "adj_age": 10584,
+      "adjusted_value": 457778.0,
+      "gross_pct": 6.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 444735.0,
+  "gap": 0.08700391693149065,
+  "market_value": 487116.0,
+  "sensitivity_ran": true,
+  "overrides": [],
+  "model_calls": 4,
+  "input_tokens": 9361,
+  "output_tokens": 1644,
+  "seconds": 12.22
+}

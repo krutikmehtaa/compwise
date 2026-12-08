@@ -1,0 +1,224 @@
+{
+  "subject_prop_id": 441728,
+  "address": "17025  BLUE CANYON CV",
+  "hood_cd": "T2100",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 3,
+  "comps": [
+    476347,
+    441730,
+    441621,
+    441687,
+    186984,
+    441678,
+    441732
+  ],
+  "market_value": 1577466.0,
+  "median_adjusted": 1725415.0,
+  "gap": -0.09378902619771202,
+  "comparison": [
+    {
+      "prop_id": 476347,
+      "market_value": 1729124.0,
+      "adj_land": -97899.0,
+      "adj_size": -3235,
+      "adj_age": 65456,
+      "adjusted_value": 1693446.0,
+      "gross_pct": 9.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441730,
+      "market_value": 1715431.0,
+      "adj_land": 363.0,
+      "adj_size": -32190,
+      "adj_age": 41811,
+      "adjusted_value": 1725415.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441621,
+      "market_value": 1685309.0,
+      "adj_land": 1966.0,
+      "adj_size": -107606,
+      "adj_age": 245731,
+      "adjusted_value": 1825400.0,
+      "gross_pct": 21.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441687,
+      "market_value": 1971167.0,
+      "adj_land": 5200.0,
+      "adj_size": -145725,
+      "adj_age": -33085,
+      "adjusted_value": 1797557.0,
+      "gross_pct": 9.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 186984,
+      "market_value": 1344000.0,
+      "adj_land": 54211.0,
+      "adj_size": 123289,
+      "adj_age": -107611,
+      "adjusted_value": 1413889.0,
+      "gross_pct": 21.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441678,
+      "market_value": 1496840.0,
+      "adj_land": 22101.0,
+      "adj_size": 321779,
+      "adj_age": -203463,
+      "adjusted_value": 1637257.0,
+      "gross_pct": 36.6,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441732,
+      "market_value": 1466778.0,
+      "adj_land": 779.0,
+      "adj_size": 311711,
+      "adj_age": 34364,
+      "adjusted_value": 1813632.0,
+      "gross_pct": 23.6,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 3,
+      "usable": 3
+    },
+    {
+      "tier": 2,
+      "found": 5,
+      "usable": 4
+    },
+    {
+      "tier": 3,
+      "found": 8,
+      "usable": 7
+    }
+  ],
+  "seconds": 34.32,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 441728,
+    "address": "17025  BLUE CANYON CV",
+    "neighborhood": "T2100",
+    "living_area_sqft": 4441.0,
+    "year_built": 2006,
+    "tcad_market_value": 1577466.0,
+    "outcome": "no_case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 3,
+    "median_adjusted_value": 1725415.0,
+    "gap_pct": -9.4,
+    "comparables": [
+      {
+        "prop_id": 476347,
+        "market_value": 1729124.0,
+        "adj_land": -97899.0,
+        "adj_size": -3235,
+        "adj_age": 65456,
+        "adjusted_value": 1693446.0,
+        "gross_pct": 9.6,
+        "flags": []
+      },
+      {
+        "prop_id": 441730,
+        "market_value": 1715431.0,
+        "adj_land": 363.0,
+        "adj_size": -32190,
+        "adj_age": 41811,
+        "adjusted_value": 1725415.0,
+        "gross_pct": 4.3,
+        "flags": []
+      },
+      {
+        "prop_id": 441621,
+        "market_value": 1685309.0,
+        "adj_land": 1966.0,
+        "adj_size": -107606,
+        "adj_age": 245731,
+        "adjusted_value": 1825400.0,
+        "gross_pct": 21.1,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441687,
+        "market_value": 1971167.0,
+        "adj_land": 5200.0,
+        "adj_size": -145725,
+        "adj_age": -33085,
+        "adjusted_value": 1797557.0,
+        "gross_pct": 9.3,
+        "flags": []
+      },
+      {
+        "prop_id": 186984,
+        "market_value": 1344000.0,
+        "adj_land": 54211.0,
+        "adj_size": 123289,
+        "adj_age": -107611,
+        "adjusted_value": 1413889.0,
+        "gross_pct": 21.2,
+        "flags": []
+      },
+      {
+        "prop_id": 441678,
+        "market_value": 1496840.0,
+        "adj_land": 22101.0,
+        "adj_size": 321779,
+        "adj_age": -203463,
+        "adjusted_value": 1637257.0,
+        "gross_pct": 36.6,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 441732,
+        "market_value": 1466778.0,
+        "adj_land": 779.0,
+        "adj_size": 311711,
+        "adj_age": 34364,
+        "adjusted_value": 1813632.0,
+        "gross_pct": 23.6,
+        "flags": []
+      }
+    ]
+  },
+  "summary": "Based on the CompWise unequal-appraisal comparison, the subject property 441728 located at 17025 BLUE CANYON CV has a tcad market value of 1577466.0. It is evaluated against seven comparables, and the analysis shows a median adjusted value of 1725415.0. The reported gap_pct is -9.4, which means the subject's value is shown as below the median adjusted value in the 2026 TCAD records. The official outcome for this case is no_case. Key comparables used in the comparison include prop_id 441730 with adjusted_value 1725415.0, prop_id 441687 with adjusted_value 1797557.0, and prop_id 441732 with adjusted_value 1813632.0. Additional comparables are 476347 (adjusted_value 1693446.0), 186984 (adjusted_value 1413889.0), 441678 (adjusted_value 1637257.0), and 441621 (adjusted_value 1825400.0). All figures come from 2026 TCAD records. There are seven comparables in this analysis.",
+  "summary_outcome": "no_case",
+  "model_calls": 1,
+  "input_tokens": 824,
+  "output_tokens": 5602
+}

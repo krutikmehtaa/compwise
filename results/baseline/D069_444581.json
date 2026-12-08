@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 444581,
+  "address": "710  CARIBOU RIDGE TRL",
+  "hood_cd": "A1000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    444572,
+    274239,
+    363042,
+    427714,
+    370339,
+    362948,
+    379221,
+    370358,
+    362980,
+    363036,
+    362959,
+    362981
+  ],
+  "market_value": 351311.0,
+  "median_adjusted": 363723.5,
+  "gap": -0.03533194235307178,
+  "comparison": [
+    {
+      "prop_id": 444572,
+      "market_value": 357579.0,
+      "adj_land": -6268.0,
+      "adj_size": 0,
+      "adj_age": 1776,
+      "adjusted_value": 353087.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 274239,
+      "market_value": 338532.0,
+      "adj_land": -16227.0,
+      "adj_size": 146,
+      "adj_age": 7428,
+      "adjusted_value": 329879.0,
+      "gross_pct": 7.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 363042,
+      "market_value": 385118.0,
+      "adj_land": -18436.0,
+      "adj_size": -377,
+      "adj_age": 7717,
+      "adjusted_value": 374022.0,
+      "gross_pct": 6.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 427714,
+      "market_value": 339110.0,
+      "adj_land": -19723.0,
+      "adj_size": -427,
+      "adj_age": 1456,
+      "adjusted_value": 320416.0,
+      "gross_pct": 6.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 370339,
+      "market_value": 369661.0,
+      "adj_land": -9490.0,
+      "adj_size": 917,
+      "adj_age": 7457,
+      "adjusted_value": 368545.0,
+      "gross_pct": 4.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 362948,
+      "market_value": 381015.0,
+      "adj_land": -17257.0,
+      "adj_size": -1202,
+      "adj_age": 7600,
+      "adjusted_value": 370156.0,
+      "gross_pct": 6.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 379221,
+      "market_value": 396162.0,
+      "adj_land": -29322.0,
+      "adj_size": -1408,
+      "adj_age": -1931,
+      "adjusted_value": 363501.0,
+      "gross_pct": 8.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 370358,
+      "market_value": 370000.0,
+      "adj_land": -36904.0,
+      "adj_size": -1239,
+      "adj_age": 6374,
+      "adjusted_value": 338231.0,
+      "gross_pct": 12.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 362980,
+      "market_value": 376457.0,
+      "adj_land": -15448.0,
+      "adj_size": -1456,
+      "adj_age": 9363,
+      "adjusted_value": 368916.0,
+      "gross_pct": 7.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 363036,
+      "market_value": 382924.0,
+      "adj_land": -21712.0,
+      "adj_size": -1728,
+      "adj_age": 9373,
+      "adjusted_value": 368857.0,
+      "gross_pct": 8.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 362959,
+      "market_value": 372125.0,
+      "adj_land": -15547.0,
+      "adj_size": -1773,
+      "adj_age": 9141,
+      "adjusted_value": 363946.0,
+      "gross_pct": 7.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 362981,
+      "market_value": 336959.0,
+      "adj_land": -6286.0,
+      "adj_size": -1522,
+      "adj_age": 7846,
+      "adjusted_value": 336997.0,
+      "gross_pct": 4.6,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 207,
+      "usable": 205
+    }
+  ],
+  "seconds": 0.12
+}

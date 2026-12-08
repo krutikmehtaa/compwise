@@ -1,0 +1,125 @@
+{
+  "subject_prop_id": 456033,
+  "address": "2912  PADINA DR",
+  "hood_cd": "N25000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    495856,
+    495786,
+    495850,
+    495801,
+    495779,
+    495853,
+    495783,
+    495859
+  ],
+  "market_value": 1366323.0,
+  "median_adjusted": 1349102.5,
+  "gap": 0.012603535181651776,
+  "comparison": [
+    {
+      "prop_id": 495856,
+      "market_value": 1454224.0,
+      "adj_land": 37802.0,
+      "adj_size": -33402,
+      "adj_age": -30513,
+      "adjusted_value": 1428111.0,
+      "gross_pct": 7.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495786,
+      "market_value": 1375034.0,
+      "adj_land": 35045.0,
+      "adj_size": -43232,
+      "adj_age": -9352,
+      "adjusted_value": 1357495.0,
+      "gross_pct": 6.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495850,
+      "market_value": 1291157.0,
+      "adj_land": 37802.0,
+      "adj_size": -42692,
+      "adj_age": -8540,
+      "adjusted_value": 1277727.0,
+      "gross_pct": 6.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495801,
+      "market_value": 1334899.0,
+      "adj_land": 37802.0,
+      "adj_size": -58924,
+      "adj_age": 26933,
+      "adjusted_value": 1340710.0,
+      "gross_pct": 9.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 495779,
+      "market_value": 1561393.0,
+      "adj_land": 34652.0,
+      "adj_size": -73710,
+      "adj_age": -11211,
+      "adjusted_value": 1511124.0,
+      "gross_pct": 7.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 495853,
+      "market_value": 1837502.0,
+      "adj_land": 26856.0,
+      "adj_size": -93547,
+      "adj_age": 13894,
+      "adjusted_value": 1784705.0,
+      "gross_pct": 7.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495783,
+      "market_value": 1230050.0,
+      "adj_land": 37802.0,
+      "adj_size": -65607,
+      "adj_age": -23788,
+      "adjusted_value": 1178457.0,
+      "gross_pct": 10.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495859,
+      "market_value": 1300000.0,
+      "adj_land": 36621.0,
+      "adj_size": -78374,
+      "adj_age": -17234,
+      "adjusted_value": 1241013.0,
+      "gross_pct": 10.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 8,
+      "usable": 8
+    }
+  ],
+  "seconds": 0.05
+}

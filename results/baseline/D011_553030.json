@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 553030,
+  "address": "2651  KINNEY OAKS CT",
+  "hood_cd": "K3009",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    553028,
+    553083,
+    553019,
+    553021,
+    553025,
+    552962,
+    552965,
+    552971,
+    552975,
+    552961,
+    552976,
+    552958
+  ],
+  "market_value": 647791.0,
+  "median_adjusted": 648602.0,
+  "gap": -0.0012519470014248422,
+  "comparison": [
+    {
+      "prop_id": 553028,
+      "market_value": 619744.0,
+      "adj_land": 261.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 620005.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553083,
+      "market_value": 645178.0,
+      "adj_land": 2293.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 647471.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553019,
+      "market_value": 656674.0,
+      "adj_land": 464.0,
+      "adj_size": 0,
+      "adj_age": 3923,
+      "adjusted_value": 661061.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553021,
+      "market_value": 645138.0,
+      "adj_land": 784.0,
+      "adj_size": 0,
+      "adj_age": 3811,
+      "adjusted_value": 649733.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553025,
+      "market_value": 753125.0,
+      "adj_land": 406.0,
+      "adj_size": 0,
+      "adj_age": 4887,
+      "adjusted_value": 758418.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 552962,
+      "market_value": 668451.0,
+      "adj_land": -2003.0,
+      "adj_size": 803,
+      "adj_age": -12050,
+      "adjusted_value": 655201.0,
+      "gross_pct": 2.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 552965,
+      "market_value": 625000.0,
+      "adj_land": -1219.0,
+      "adj_size": 717,
+      "adj_age": -10770,
+      "adjusted_value": 613728.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 552971,
+      "market_value": 717907.0,
+      "adj_land": -68402.0,
+      "adj_size": 769,
+      "adj_age": -11541,
+      "adjusted_value": 638733.0,
+      "gross_pct": 11.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 552975,
+      "market_value": 635567.0,
+      "adj_land": -2699.0,
+      "adj_size": 735,
+      "adj_age": -11042,
+      "adjusted_value": 622561.0,
+      "gross_pct": 2.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 552961,
+      "market_value": 749852.0,
+      "adj_land": -2003.0,
+      "adj_size": 2907,
+      "adj_age": -14492,
+      "adjusted_value": 736264.0,
+      "gross_pct": 2.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 552976,
+      "market_value": 673781.0,
+      "adj_land": -2641.0,
+      "adj_size": 2856,
+      "adj_age": -12190,
+      "adjusted_value": 661806.0,
+      "gross_pct": 2.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 552958,
+      "market_value": 750989.0,
+      "adj_land": -110207.0,
+      "adj_size": 2833,
+      "adj_age": -15040,
+      "adjusted_value": 628575.0,
+      "gross_pct": 17.1,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 34,
+      "usable": 33
+    }
+  ],
+  "seconds": 0.06
+}

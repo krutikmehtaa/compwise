@@ -1,0 +1,175 @@
+{
+  "subject_prop_id": 141571,
+  "address": "4103  GREYSTONE DR",
+  "hood_cd": "X3009",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    141774,
+    142597,
+    141649,
+    141843,
+    142795,
+    141722,
+    139030,
+    141713,
+    138769,
+    139090,
+    139071,
+    139129
+  ],
+  "market_value": 1014823.0,
+  "median_adjusted": 1033368.5,
+  "gap": -0.01827461537627744,
+  "comparison": [
+    {
+      "prop_id": 141774,
+      "market_value": 1259563.0,
+      "adj_land": -59605.0,
+      "adj_size": -2669,
+      "adj_age": 11872,
+      "adjusted_value": 1209161.0,
+      "gross_pct": 5.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 142597,
+      "market_value": 1142184.0,
+      "adj_land": -65275.0,
+      "adj_size": 4290,
+      "adj_age": 0,
+      "adjusted_value": 1081199.0,
+      "gross_pct": 6.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 141649,
+      "market_value": 1125000.0,
+      "adj_land": -82066.0,
+      "adj_size": -4489,
+      "adj_age": -21830,
+      "adjusted_value": 1016615.0,
+      "gross_pct": 9.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 141843,
+      "market_value": 1018143.0,
+      "adj_land": -69733.0,
+      "adj_size": -3668,
+      "adj_age": 6842,
+      "adjusted_value": 951584.0,
+      "gross_pct": 7.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 142795,
+      "market_value": 1026419.0,
+      "adj_land": -65452.0,
+      "adj_size": -5053,
+      "adj_age": 0,
+      "adjusted_value": 955914.0,
+      "gross_pct": 6.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 141722,
+      "market_value": 1054599.0,
+      "adj_land": 2577.0,
+      "adj_size": -7213,
+      "adj_age": 4508,
+      "adjusted_value": 1054471.0,
+      "gross_pct": 1.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 139030,
+      "market_value": 1237176.0,
+      "adj_land": -76588.0,
+      "adj_size": -11281,
+      "adj_age": 22170,
+      "adjusted_value": 1171477.0,
+      "gross_pct": 8.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 141713,
+      "market_value": 901000.0,
+      "adj_land": 53991.0,
+      "adj_size": 8551,
+      "adj_age": 3487,
+      "adjusted_value": 967029.0,
+      "gross_pct": 7.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 138769,
+      "market_value": 886037.0,
+      "adj_land": 63043.0,
+      "adj_size": -8603,
+      "adj_age": -13710,
+      "adjusted_value": 926767.0,
+      "gross_pct": 9.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 139090,
+      "market_value": 925478.0,
+      "adj_land": -64651.0,
+      "adj_size": -7475,
+      "adj_age": 5090,
+      "adjusted_value": 858442.0,
+      "gross_pct": 8.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 139071,
+      "market_value": 1071636.0,
+      "adj_land": -53987.0,
+      "adj_size": 16020,
+      "adj_age": 16453,
+      "adjusted_value": 1050122.0,
+      "gross_pct": 8.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 139129,
+      "market_value": 1083234.0,
+      "adj_land": 53688.0,
+      "adj_size": -22490,
+      "adj_age": 10612,
+      "adjusted_value": 1125044.0,
+      "gross_pct": 8.0,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 37,
+      "usable": 35
+    }
+  ],
+  "seconds": 0.07
+}

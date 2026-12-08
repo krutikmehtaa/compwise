@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 575816,
+  "address": "8300  DULCET DR",
+  "hood_cd": "J3600",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    574839,
+    574840,
+    575866,
+    574823,
+    575932,
+    575695,
+    575808,
+    486220,
+    486247,
+    486244,
+    485965,
+    485968
+  ],
+  "market_value": 393999.0,
+  "median_adjusted": 403846.0,
+  "gap": -0.02499244921941426,
+  "comparison": [
+    {
+      "prop_id": 574839,
+      "market_value": 401317.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 401317.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 574840,
+      "market_value": 406253.0,
+      "adj_land": 1108.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 407361.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 575866,
+      "market_value": 460566.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 460566.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 574823,
+      "market_value": 409154.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": -2779,
+      "adjusted_value": 406375.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 575932,
+      "market_value": 448662.0,
+      "adj_land": 1903.0,
+      "adj_size": 0,
+      "adj_age": -3193,
+      "adjusted_value": 447372.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 575695,
+      "market_value": 466688.0,
+      "adj_land": 951.0,
+      "adj_size": 0,
+      "adj_age": -6728,
+      "adjusted_value": 460911.0,
+      "gross_pct": 1.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 575808,
+      "market_value": 417399.0,
+      "adj_land": 1167.0,
+      "adj_size": 0,
+      "adj_age": -5746,
+      "adjusted_value": 412820.0,
+      "gross_pct": 1.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 486220,
+      "market_value": 387691.0,
+      "adj_land": 1087.0,
+      "adj_size": -171,
+      "adj_age": 7726,
+      "adjusted_value": 396333.0,
+      "gross_pct": 2.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 486247,
+      "market_value": 351973.0,
+      "adj_land": 27059.0,
+      "adj_size": -164,
+      "adj_age": 7433,
+      "adjusted_value": 386301.0,
+      "gross_pct": 9.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 486244,
+      "market_value": 365460.0,
+      "adj_land": 27059.0,
+      "adj_size": -1208,
+      "adj_age": 7838,
+      "adjusted_value": 399149.0,
+      "gross_pct": 9.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 485965,
+      "market_value": 339918.0,
+      "adj_land": 0.0,
+      "adj_size": -2057,
+      "adj_age": 6260,
+      "adjusted_value": 344121.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 485968,
+      "market_value": 383620.0,
+      "adj_land": 816.0,
+      "adj_size": -2495,
+      "adj_age": 7596,
+      "adjusted_value": 389537.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 129,
+      "usable": 129
+    }
+  ],
+  "seconds": 0.07
+}

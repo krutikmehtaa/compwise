@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 328801,
+  "address": "7111  WHISPERING WINDS DR",
+  "hood_cd": "J3100",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    329058,
+    325949,
+    325991,
+    326006,
+    334255,
+    329020,
+    329271,
+    325916,
+    326011,
+    333998,
+    328989,
+    333529
+  ],
+  "market_value": 417911.0,
+  "median_adjusted": 407721.5,
+  "gap": 0.024381985638090405,
+  "comparison": [
+    {
+      "prop_id": 329058,
+      "market_value": 405605.0,
+      "adj_land": 2438.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 408043.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 325949,
+      "market_value": 407450.0,
+      "adj_land": 5051.0,
+      "adj_size": -136,
+      "adj_age": -7427,
+      "adjusted_value": 404938.0,
+      "gross_pct": 3.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 325991,
+      "market_value": 425199.0,
+      "adj_land": -12698.0,
+      "adj_size": -136,
+      "adj_age": -7427,
+      "adjusted_value": 404938.0,
+      "gross_pct": 4.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 326006,
+      "market_value": 422661.0,
+      "adj_land": 288.0,
+      "adj_size": 144,
+      "adj_age": -9807,
+      "adjusted_value": 413286.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 334255,
+      "market_value": 412691.0,
+      "adj_land": -2247.0,
+      "adj_size": -269,
+      "adj_age": 0,
+      "adjusted_value": 410175.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 329020,
+      "market_value": 422796.0,
+      "adj_land": -6614.0,
+      "adj_size": 278,
+      "adj_age": 3787,
+      "adjusted_value": 420247.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 329271,
+      "market_value": 416029.0,
+      "adj_land": 3426.0,
+      "adj_size": 283,
+      "adj_age": -5779,
+      "adjusted_value": 413959.0,
+      "gross_pct": 2.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 325916,
+      "market_value": 411769.0,
+      "adj_land": 2734.0,
+      "adj_size": 276,
+      "adj_age": 7508,
+      "adjusted_value": 422287.0,
+      "gross_pct": 2.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 326011,
+      "market_value": 400000.0,
+      "adj_land": -808.0,
+      "adj_size": 253,
+      "adj_age": -6895,
+      "adjusted_value": 392550.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333998,
+      "market_value": 398795.0,
+      "adj_land": -1144.0,
+      "adj_size": -250,
+      "adj_age": -6833,
+      "adjusted_value": 390568.0,
+      "gross_pct": 2.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 328989,
+      "market_value": 365184.0,
+      "adj_land": -1034.0,
+      "adj_size": 303,
+      "adj_age": 2747,
+      "adjusted_value": 367200.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333529,
+      "market_value": 407803.0,
+      "adj_land": 5605.0,
+      "adj_size": -410,
+      "adj_age": -5598,
+      "adjusted_value": 407400.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 447,
+      "usable": 443
+    }
+  ],
+  "seconds": 0.07
+}

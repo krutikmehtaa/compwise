@@ -1,0 +1,125 @@
+{
+  "subject_prop_id": 513919,
+  "address": "933  PALOS VERDES",
+  "hood_cd": "T2440",
+  "outcome": "case",
+  "reason": null,
+  "tier": 3,
+  "comps": [
+    737840,
+    534581,
+    846866,
+    513848,
+    534592,
+    513903,
+    576805
+  ],
+  "market_value": 1990870.0,
+  "median_adjusted": 1661528.0,
+  "gap": 0.16542617046818728,
+  "comparison": [
+    {
+      "prop_id": 737840,
+      "market_value": 2022419.0,
+      "adj_land": -54005.0,
+      "adj_size": -62980,
+      "adj_other": 26564,
+      "adjusted_value": 1931998.0,
+      "gross_pct": 7.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534581,
+      "market_value": 1294048.0,
+      "adj_land": 260725.0,
+      "adj_size": 54626,
+      "adj_other": 52129,
+      "adjusted_value": 1661528.0,
+      "gross_pct": 28.4,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 846866,
+      "market_value": 1383287.0,
+      "adj_land": 108375.0,
+      "adj_size": 63948,
+      "adj_other": 32932,
+      "adjusted_value": 1588542.0,
+      "gross_pct": 14.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513848,
+      "market_value": 1524052.0,
+      "adj_land": 5455.0,
+      "adj_size": 94398,
+      "adj_other": 102384,
+      "adjusted_value": 1726289.0,
+      "gross_pct": 13.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534592,
+      "market_value": 1342000.0,
+      "adj_land": 251971.0,
+      "adj_size": 138443,
+      "adj_other": 43291,
+      "adjusted_value": 1775705.0,
+      "gross_pct": 32.3,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513903,
+      "market_value": 1435783.0,
+      "adj_land": -2059.0,
+      "adj_size": 139497,
+      "adj_other": 31692,
+      "adjusted_value": 1604913.0,
+      "gross_pct": 12.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 576805,
+      "market_value": 1488275.0,
+      "adj_land": -37724.0,
+      "adj_size": 147918,
+      "adj_other": 34480,
+      "adjusted_value": 1632949.0,
+      "gross_pct": 14.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 0,
+      "usable": 0
+    },
+    {
+      "tier": 2,
+      "found": 2,
+      "usable": 2
+    },
+    {
+      "tier": 3,
+      "found": 8,
+      "usable": 7
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 0.23
+}

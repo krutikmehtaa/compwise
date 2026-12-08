@@ -1,0 +1,235 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 513996,
+  "address": "920  PALOS VERDES",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    }
+  ],
+  "queue": [
+    513949
+  ],
+  "decisions": {
+    "513949": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Second living unit detected: improvements show two separate dwellings on the property. Main dwelling: 3027.5 sf (1 FAM DWELLING, detail 1st floor) built 2001. Second dwelling: 910 sf (1 FAM DWELLING, detail 1st floor) built 2009. Evidence of two distinct dwelling improvements with HVAC for the second unit; therefore not a single-family comparability per R6 rule.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 513949
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 513949,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Second living unit detected: improvements show two separate dwellings on the property. Main dwelling: 3027.5 sf (1 FAM DWELLING, detail 1st floor) built 2001. Second dwelling: 910 sf (1 FAM DWELLING, detail 1st floor) built 2009. Evidence of two distinct dwelling improvements with HVAC for the second unit; therefore not a single-family comparability per R6 rule."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    513997,
+    513942,
+    513930,
+    534575,
+    534594,
+    534574,
+    513925,
+    513973,
+    534595,
+    534577,
+    513908,
+    534584
+  ],
+  "comparison": [
+    {
+      "prop_id": 513997,
+      "market_value": 978206.0,
+      "adj_land": -100582.0,
+      "adj_size": 0,
+      "adj_age": 6575,
+      "adjusted_value": 884199.0,
+      "gross_pct": 11.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513942,
+      "market_value": 967426.0,
+      "adj_land": -31257.0,
+      "adj_size": 257,
+      "adj_age": -3873,
+      "adjusted_value": 932553.0,
+      "gross_pct": 3.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513930,
+      "market_value": 731336.0,
+      "adj_land": 205608.0,
+      "adj_size": -1284,
+      "adj_age": 7761,
+      "adjusted_value": 943421.0,
+      "gross_pct": 29.4,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534575,
+      "market_value": 684287.0,
+      "adj_land": 245138.0,
+      "adj_size": 1522,
+      "adj_age": -3805,
+      "adjusted_value": 927142.0,
+      "gross_pct": 36.6,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534594,
+      "market_value": 680192.0,
+      "adj_land": 249355.0,
+      "adj_size": 2352,
+      "adj_age": -7613,
+      "adjusted_value": 924286.0,
+      "gross_pct": 38.1,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534574,
+      "market_value": 870089.0,
+      "adj_land": 198323.0,
+      "adj_size": 4522,
+      "adj_age": 0,
+      "adjusted_value": 1072934.0,
+      "gross_pct": 23.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513925,
+      "market_value": 1073724.0,
+      "adj_land": 50862.0,
+      "adj_size": -6424,
+      "adj_age": 0,
+      "adjusted_value": 1118162.0,
+      "gross_pct": 5.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513973,
+      "market_value": 755463.0,
+      "adj_land": 175943.0,
+      "adj_size": -5074,
+      "adj_age": 7650,
+      "adjusted_value": 933982.0,
+      "gross_pct": 25.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534595,
+      "market_value": 836353.0,
+      "adj_land": 259156.0,
+      "adj_size": -7250,
+      "adj_age": -16399,
+      "adjusted_value": 1071860.0,
+      "gross_pct": 33.8,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534577,
+      "market_value": 803446.0,
+      "adj_land": 270787.0,
+      "adj_size": -7392,
+      "adj_age": 5254,
+      "adjusted_value": 1072095.0,
+      "gross_pct": 35.3,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513908,
+      "market_value": 1027493.0,
+      "adj_land": -107369.0,
+      "adj_size": -6239,
+      "adj_age": -11137,
+      "adjusted_value": 902748.0,
+      "gross_pct": 12.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534584,
+      "market_value": 806414.0,
+      "adj_land": 255889.0,
+      "adj_size": -9368,
+      "adj_age": 0,
+      "adjusted_value": 1052935.0,
+      "gross_pct": 32.9,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 938701.5,
+  "gap": -0.04562385894404078,
+  "market_value": 897743.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 3,
+  "input_tokens": 8325,
+  "output_tokens": 2605,
+  "seconds": 18.0
+}

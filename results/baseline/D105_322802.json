@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 322802,
+  "address": "504  SEMINOLE DR",
+  "hood_cd": "J2600",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    322804,
+    316532,
+    322799,
+    322805,
+    320499,
+    320600,
+    320446,
+    320536,
+    320444,
+    320651,
+    320656,
+    320657
+  ],
+  "market_value": 294260.0,
+  "median_adjusted": 322452.0,
+  "gap": -0.09580642968803099,
+  "comparison": [
+    {
+      "prop_id": 322804,
+      "market_value": 292665.0,
+      "adj_land": 600.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 293265.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 316532,
+      "market_value": 317837.0,
+      "adj_land": -2149.0,
+      "adj_size": 0,
+      "adj_age": 3286,
+      "adjusted_value": 318974.0,
+      "gross_pct": 1.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 322799,
+      "market_value": 328723.0,
+      "adj_land": 612.0,
+      "adj_size": 135,
+      "adj_age": 0,
+      "adjusted_value": 329470.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 322805,
+      "market_value": 330239.0,
+      "adj_land": 815.0,
+      "adj_size": 137,
+      "adj_age": 1249,
+      "adjusted_value": 332440.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 320499,
+      "market_value": 299919.0,
+      "adj_land": -2176.0,
+      "adj_size": 201,
+      "adj_age": -916,
+      "adjusted_value": 297028.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 320600,
+      "market_value": 296291.0,
+      "adj_land": 1127.0,
+      "adj_size": 201,
+      "adj_age": 1825,
+      "adjusted_value": 299444.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 320446,
+      "market_value": 327631.0,
+      "adj_land": 1155.0,
+      "adj_size": 270,
+      "adj_age": 3679,
+      "adjusted_value": 332735.0,
+      "gross_pct": 1.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 320536,
+      "market_value": 290236.0,
+      "adj_land": 1369.0,
+      "adj_size": -280,
+      "adj_age": 2563,
+      "adjusted_value": 293888.0,
+      "gross_pct": 1.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 320444,
+      "market_value": 325621.0,
+      "adj_land": 1200.0,
+      "adj_size": -919,
+      "adj_age": 3620,
+      "adjusted_value": 329522.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 320651,
+      "market_value": 360738.0,
+      "adj_land": -31275.0,
+      "adj_size": -1072,
+      "adj_age": 1233,
+      "adjusted_value": 329624.0,
+      "gross_pct": 9.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 320656,
+      "market_value": 315826.0,
+      "adj_land": -33404.0,
+      "adj_size": -663,
+      "adj_age": -763,
+      "adjusted_value": 280996.0,
+      "gross_pct": 11.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 320657,
+      "market_value": 359432.0,
+      "adj_land": -31220.0,
+      "adj_size": -1061,
+      "adj_age": -1221,
+      "adjusted_value": 325930.0,
+      "gross_pct": 9.3,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 99,
+      "usable": 99
+    }
+  ],
+  "seconds": 0.1
+}

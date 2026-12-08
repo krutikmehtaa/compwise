@@ -1,0 +1,367 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 495500,
+  "address": "9200  CAMELBACK DR",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "abstain",
+      "reason": "A3",
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "abstain",
+      "reason": "A3",
+      "tier": 1
+    }
+  ],
+  "queue": [
+    495418,
+    495281,
+    563916,
+    495318,
+    495302,
+    563912,
+    521562
+  ],
+  "decisions": {
+    "495418": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Two separate dwellings on the lot: 1st dwelling (2017) and a second dwelling (2024) with 1F/2F areas of 814 and 581 sq ft, plus separate attached garage/storage, indicating a second living unit beyond subject. This makes it not a suitable comp.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    },
+    "495281": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 106,417 sqft, which is about 2.28x subject's lot (46,566 sqft). This is more than 2x, so not a proper comp.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "563916": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Two main dwellings on the same lot (two SFRs: 1st 4066/1467 sq ft and 2nd 814/581 sq ft). This is a second living unit on the property.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6",
+        "R7"
+      ]
+    },
+    "495318": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 140,002 sqft, about 3x subject's lot (46,566). Single-family dwelling; too large lot for comparability.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "495302": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 109,292 sqft, about 2.35x subject's lot. This is more than 2x the subject's lot, not a good comp.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "563912": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 128,414 sqft, ~2.76x subject's lot; single dwelling; too large to be a reliable comp.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "521562": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 141,788 sqft, ~3.04x subject's lot; single-family dwelling; too large for comparability.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 495418
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 495281
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 563916
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 495318
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 495302
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 563912
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 521562
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 495418,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Two separate dwellings on the lot: 1st dwelling (2017) and a second dwelling (2024) with 1F/2F areas of 814 and 581 sq ft, plus separate attached garage/storage, indicating a second living unit beyond subject. This makes it not a suitable comp."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 495281,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 106,417 sqft, which is about 2.28x subject's lot (46,566 sqft). This is more than 2x, so not a proper comp."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 563916,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Two main dwellings on the same lot (two SFRs: 1st 4066/1467 sq ft and 2nd 814/581 sq ft). This is a second living unit on the property."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 495318,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 140,002 sqft, about 3x subject's lot (46,566). Single-family dwelling; too large lot for comparability."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 495302,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 109,292 sqft, about 2.35x subject's lot. This is more than 2x the subject's lot, not a good comp."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 563912,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 128,414 sqft, ~2.76x subject's lot; single dwelling; too large to be a reliable comp."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 521562,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 141,788 sqft, ~3.04x subject's lot; single-family dwelling; too large for comparability."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    495499,
+    495487,
+    375100,
+    495296,
+    495406,
+    495413,
+    495421,
+    495291,
+    495488,
+    495425
+  ],
+  "comparison": [
+    {
+      "prop_id": 495499,
+      "market_value": 3172000.0,
+      "adj_land": -16961.0,
+      "adj_size": 0,
+      "adj_age": 16168,
+      "adjusted_value": 3171207.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495487,
+      "market_value": 3269556.0,
+      "adj_land": 7180.0,
+      "adj_size": -2212,
+      "adj_age": -69540,
+      "adjusted_value": 3204984.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 375100,
+      "market_value": 3039989.0,
+      "adj_land": 134315.0,
+      "adj_size": 8680,
+      "adj_age": -81803,
+      "adjusted_value": 3101181.0,
+      "gross_pct": 7.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 495296,
+      "market_value": 3010895.0,
+      "adj_land": 100042.0,
+      "adj_size": 20293,
+      "adj_age": 47181,
+      "adjusted_value": 3178411.0,
+      "gross_pct": 5.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495406,
+      "market_value": 3057576.0,
+      "adj_land": 4085.0,
+      "adj_size": -41793,
+      "adj_age": 30468,
+      "adjusted_value": 3050336.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495413,
+      "market_value": 2495680.0,
+      "adj_land": 3342.0,
+      "adj_size": -27761,
+      "adj_age": 48039,
+      "adjusted_value": 2519300.0,
+      "gross_pct": 3.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 495421,
+      "market_value": 2749618.0,
+      "adj_land": 106738.0,
+      "adj_size": -64126,
+      "adj_age": 39544,
+      "adjusted_value": 2831774.0,
+      "gross_pct": 7.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495291,
+      "market_value": 2786917.0,
+      "adj_land": 119335.0,
+      "adj_size": -72832,
+      "adj_age": -54721,
+      "adjusted_value": 2778699.0,
+      "gross_pct": 8.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495488,
+      "market_value": 2705800.0,
+      "adj_land": 7304.0,
+      "adj_size": -64443,
+      "adj_age": 11749,
+      "adjusted_value": 2660410.0,
+      "gross_pct": 3.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495425,
+      "market_value": 2930080.0,
+      "adj_land": 256889.0,
+      "adj_size": -124927,
+      "adj_age": 82436,
+      "adjusted_value": 3144478.0,
+      "gross_pct": 15.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 3075758.5,
+  "gap": 0.04958241379289034,
+  "market_value": 3236218.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 15,
+  "input_tokens": 229822,
+  "output_tokens": 6515,
+  "seconds": 43.37
+}

@@ -1,0 +1,327 @@
+{
+  "subject_prop_id": 235217,
+  "address": "602 W CROSLIN ST",
+  "hood_cd": "Y7000",
+  "outcome": "abstain",
+  "reason": "A2",
+  "tier": 1,
+  "comps": [
+    228942,
+    230031,
+    230049,
+    230052,
+    230066,
+    230064,
+    230144,
+    228907,
+    230142,
+    233959,
+    228915,
+    235207
+  ],
+  "market_value": 299156.0,
+  "median_adjusted": 277423.5,
+  "gap": 0.0726460442043616,
+  "comparison": [
+    {
+      "prop_id": 228942,
+      "market_value": 265599.0,
+      "adj_land": 80.0,
+      "adj_size": 0,
+      "adj_age": -1125,
+      "adjusted_value": 264554.0,
+      "gross_pct": 0.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230031,
+      "market_value": 278843.0,
+      "adj_land": -26509.0,
+      "adj_size": -256,
+      "adj_age": -1287,
+      "adjusted_value": 250791.0,
+      "gross_pct": 10.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230049,
+      "market_value": 281684.0,
+      "adj_land": 15987.0,
+      "adj_size": 1730,
+      "adj_age": -3529,
+      "adjusted_value": 295872.0,
+      "gross_pct": 7.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230052,
+      "market_value": 296742.0,
+      "adj_land": 4266.0,
+      "adj_size": 2720,
+      "adj_age": -3662,
+      "adjusted_value": 300066.0,
+      "gross_pct": 3.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230066,
+      "market_value": 252720.0,
+      "adj_land": 2334.0,
+      "adj_size": 1355,
+      "adj_age": -1824,
+      "adjusted_value": 254585.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230064,
+      "market_value": 294138.0,
+      "adj_land": 2456.0,
+      "adj_size": 2589,
+      "adj_age": -4357,
+      "adjusted_value": 294826.0,
+      "gross_pct": 3.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230144,
+      "market_value": 314267.0,
+      "adj_land": -8949.0,
+      "adj_size": -3121,
+      "adj_age": -959,
+      "adjusted_value": 301238.0,
+      "gross_pct": 4.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 228907,
+      "market_value": 257383.0,
+      "adj_land": 1787.0,
+      "adj_size": -1842,
+      "adj_age": -2486,
+      "adjusted_value": 254842.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230142,
+      "market_value": 335713.0,
+      "adj_land": -37920.0,
+      "adj_size": 4462,
+      "adj_age": -883,
+      "adjusted_value": 301372.0,
+      "gross_pct": 12.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233959,
+      "market_value": 258841.0,
+      "adj_land": 2355.0,
+      "adj_size": -2430,
+      "adj_age": 2070,
+      "adjusted_value": 260836.0,
+      "gross_pct": 2.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 228915,
+      "market_value": 289254.0,
+      "adj_land": 6942.0,
+      "adj_size": -4639,
+      "adj_age": -3470,
+      "adjusted_value": 288087.0,
+      "gross_pct": 5.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235207,
+      "market_value": 260627.0,
+      "adj_land": 1341.0,
+      "adj_size": 3216,
+      "adj_age": 1576,
+      "adjusted_value": 266760.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 15,
+      "usable": 15
+    },
+    {
+      "sensitivity": 0.571,
+      "stands": false
+    }
+  ],
+  "seconds": 12.32,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 235217,
+    "address": "602 W CROSLIN ST",
+    "neighborhood": "Y7000",
+    "living_area_sqft": 832.0,
+    "year_built": 1950,
+    "tcad_market_value": 299156.0,
+    "outcome": "abstain",
+    "reason": "A2",
+    "reason_meaning": "the result changes under the sensitivity check",
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 277423.5,
+    "gap_pct": 7.3,
+    "comparables": [
+      {
+        "prop_id": 228942,
+        "market_value": 265599.0,
+        "adj_land": 80.0,
+        "adj_size": 0,
+        "adj_age": -1125,
+        "adjusted_value": 264554.0,
+        "gross_pct": 0.5,
+        "flags": []
+      },
+      {
+        "prop_id": 230031,
+        "market_value": 278843.0,
+        "adj_land": -26509.0,
+        "adj_size": -256,
+        "adj_age": -1287,
+        "adjusted_value": 250791.0,
+        "gross_pct": 10.1,
+        "flags": []
+      },
+      {
+        "prop_id": 230049,
+        "market_value": 281684.0,
+        "adj_land": 15987.0,
+        "adj_size": 1730,
+        "adj_age": -3529,
+        "adjusted_value": 295872.0,
+        "gross_pct": 7.5,
+        "flags": []
+      },
+      {
+        "prop_id": 230052,
+        "market_value": 296742.0,
+        "adj_land": 4266.0,
+        "adj_size": 2720,
+        "adj_age": -3662,
+        "adjusted_value": 300066.0,
+        "gross_pct": 3.6,
+        "flags": []
+      },
+      {
+        "prop_id": 230066,
+        "market_value": 252720.0,
+        "adj_land": 2334.0,
+        "adj_size": 1355,
+        "adj_age": -1824,
+        "adjusted_value": 254585.0,
+        "gross_pct": 2.2,
+        "flags": []
+      },
+      {
+        "prop_id": 230064,
+        "market_value": 294138.0,
+        "adj_land": 2456.0,
+        "adj_size": 2589,
+        "adj_age": -4357,
+        "adjusted_value": 294826.0,
+        "gross_pct": 3.2,
+        "flags": []
+      },
+      {
+        "prop_id": 230144,
+        "market_value": 314267.0,
+        "adj_land": -8949.0,
+        "adj_size": -3121,
+        "adj_age": -959,
+        "adjusted_value": 301238.0,
+        "gross_pct": 4.1,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 228907,
+        "market_value": 257383.0,
+        "adj_land": 1787.0,
+        "adj_size": -1842,
+        "adj_age": -2486,
+        "adjusted_value": 254842.0,
+        "gross_pct": 2.4,
+        "flags": []
+      },
+      {
+        "prop_id": 230142,
+        "market_value": 335713.0,
+        "adj_land": -37920.0,
+        "adj_size": 4462,
+        "adj_age": -883,
+        "adjusted_value": 301372.0,
+        "gross_pct": 12.9,
+        "flags": []
+      },
+      {
+        "prop_id": 233959,
+        "market_value": 258841.0,
+        "adj_land": 2355.0,
+        "adj_size": -2430,
+        "adj_age": 2070,
+        "adjusted_value": 260836.0,
+        "gross_pct": 2.6,
+        "flags": []
+      },
+      {
+        "prop_id": 228915,
+        "market_value": 289254.0,
+        "adj_land": 6942.0,
+        "adj_size": -4639,
+        "adj_age": -3470,
+        "adjusted_value": 288087.0,
+        "gross_pct": 5.2,
+        "flags": []
+      },
+      {
+        "prop_id": 235207,
+        "market_value": 260627.0,
+        "adj_land": 1341.0,
+        "adj_size": 3216,
+        "adj_age": 1576,
+        "adjusted_value": 266760.0,
+        "gross_pct": 2.4,
+        "flags": []
+      }
+    ],
+    "sensitivity": {
+      "reruns": 14,
+      "pct_keeping_5pct_gap": 57,
+      "lowest_gap_pct": 3.7
+    }
+  },
+  "summary": "From 2026 TCAD records, the subject property at 602 W CROSLIN ST (ID 235217) has a tcad_market_value of 299156.0 and a median_adjusted_value of 277423.5. The reported gap_pct is 7.3%. The abstain outcome reflects A2: the result changes under the sensitivity check. Sensitivity runs included 14 reruns, with pct_keeping_5pct_gap at 57% and the lowest_gap_pct at 3.7%. Comparables used in the assessment include prop_id 228942 with adjusted_value 264554.0, prop_id 230052 with adjusted_value 300066.0, and prop_id 230144 with adjusted_value 301238.0. These two or three comparables illustrate a range of adjusted values around the subject and help explain why the value is considered sensitive relative to similar homes. The figures come from 2026 TCAD records.",
+  "summary_outcome": "abstain",
+  "model_calls": 1,
+  "input_tokens": 1182,
+  "output_tokens": 2640
+}

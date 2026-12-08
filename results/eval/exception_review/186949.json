@@ -1,0 +1,118 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 186949,
+  "address": "18904  WHITE RIM TRL",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "case",
+      "reason": null,
+      "tier": 3
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "case",
+      "reason": null,
+      "tier": 3
+    }
+  ],
+  "queue": [],
+  "decisions": {},
+  "trace": [],
+  "outcome": "case",
+  "reason": null,
+  "tier": 3,
+  "comps": [
+    186997,
+    186994,
+    459362,
+    182130,
+    186980
+  ],
+  "comparison": [
+    {
+      "prop_id": 186997,
+      "market_value": 614749.0,
+      "adj_land": -76636.0,
+      "adj_size": -2868,
+      "adj_age": 63254,
+      "adjusted_value": 598499.0,
+      "gross_pct": 23.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186994,
+      "market_value": 661752.0,
+      "adj_land": -25196.0,
+      "adj_size": -27816,
+      "adj_age": 8294,
+      "adjusted_value": 617034.0,
+      "gross_pct": 9.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 459362,
+      "market_value": 673647.0,
+      "adj_land": -101778.0,
+      "adj_size": -28959,
+      "adj_age": 31502,
+      "adjusted_value": 574412.0,
+      "gross_pct": 24.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 182130,
+      "market_value": 585915.0,
+      "adj_land": 47293.0,
+      "adj_size": -39606,
+      "adj_age": 20568,
+      "adjusted_value": 614170.0,
+      "gross_pct": 18.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186980,
+      "market_value": 849784.0,
+      "adj_land": -186021.0,
+      "adj_size": -48359,
+      "adj_age": -8838,
+      "adjusted_value": 606566.0,
+      "gross_pct": 28.6,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 499177,
+      "market_value": 427696.0,
+      "adj_land": 121844.0,
+      "adj_size": 65231,
+      "adj_age": 13108,
+      "adjusted_value": 627879.0,
+      "gross_pct": 46.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": "R10"
+    }
+  ],
+  "median_adjusted": 606566.0,
+  "gap": 0.058557118334176636,
+  "market_value": 644294.0,
+  "sensitivity_ran": true,
+  "overrides": [],
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.17
+}

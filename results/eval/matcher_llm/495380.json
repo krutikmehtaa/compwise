@@ -1,0 +1,256 @@
+{
+  "subject_prop_id": 495380,
+  "address": "457  BRANDON WAY",
+  "hood_cd": "N2000",
+  "outcome": "case",
+  "reason": null,
+  "tier": 2,
+  "comps": [
+    495476,
+    495397,
+    495503,
+    495423,
+    495505,
+    495390,
+    375115,
+    495289
+  ],
+  "market_value": 4075158.0,
+  "median_adjusted": 3670527.5,
+  "gap": 0.09929197837237232,
+  "comparison": [
+    {
+      "prop_id": 495476,
+      "market_value": 3896818.0,
+      "adj_land": -50887.0,
+      "adj_size": 18859,
+      "adj_age": 23663,
+      "adjusted_value": 3888453.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495397,
+      "market_value": 3100000.0,
+      "adj_land": -20484.0,
+      "adj_size": 20813,
+      "adj_age": 15998,
+      "adjusted_value": 3116327.0,
+      "gross_pct": 1.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 495503,
+      "market_value": 3685894.0,
+      "adj_land": -55097.0,
+      "adj_size": -77152,
+      "adj_age": 21511,
+      "adjusted_value": 3575156.0,
+      "gross_pct": 4.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 495423,
+      "market_value": 3456227.0,
+      "adj_land": 200286.0,
+      "adj_size": 118391,
+      "adj_age": 130610,
+      "adjusted_value": 3905514.0,
+      "gross_pct": 13.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495505,
+      "market_value": 4248683.0,
+      "adj_land": -12273.0,
+      "adj_size": -165300,
+      "adj_age": 55135,
+      "adjusted_value": 4126245.0,
+      "gross_pct": 5.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495390,
+      "market_value": 3400000.0,
+      "adj_land": 75979.0,
+      "adj_size": 226477,
+      "adj_age": 19963,
+      "adjusted_value": 3722419.0,
+      "gross_pct": 9.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 375115,
+      "market_value": 3675000.0,
+      "adj_land": -101249.0,
+      "adj_size": -199656,
+      "adj_age": 125644,
+      "adjusted_value": 3499739.0,
+      "gross_pct": 11.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 495289,
+      "market_value": 3589000.0,
+      "adj_land": -285110.0,
+      "adj_size": 278262,
+      "adj_age": 36484,
+      "adjusted_value": 3618636.0,
+      "gross_pct": 16.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 4,
+      "usable": 4
+    },
+    {
+      "tier": 2,
+      "found": 9,
+      "usable": 8
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 17.55,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 495380,
+    "address": "457  BRANDON WAY",
+    "neighborhood": "N2000",
+    "living_area_sqft": 9422.0,
+    "year_built": 2008,
+    "tcad_market_value": 4075158.0,
+    "outcome": "case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 2,
+    "median_adjusted_value": 3670527.5,
+    "gap_pct": 9.9,
+    "comparables": [
+      {
+        "prop_id": 495476,
+        "market_value": 3896818.0,
+        "adj_land": -50887.0,
+        "adj_size": 18859,
+        "adj_age": 23663,
+        "adjusted_value": 3888453.0,
+        "gross_pct": 2.4,
+        "flags": []
+      },
+      {
+        "prop_id": 495397,
+        "market_value": 3100000.0,
+        "adj_land": -20484.0,
+        "adj_size": 20813,
+        "adj_age": 15998,
+        "adjusted_value": 3116327.0,
+        "gross_pct": 1.8,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 495503,
+        "market_value": 3685894.0,
+        "adj_land": -55097.0,
+        "adj_size": -77152,
+        "adj_age": 21511,
+        "adjusted_value": 3575156.0,
+        "gross_pct": 4.2,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 495423,
+        "market_value": 3456227.0,
+        "adj_land": 200286.0,
+        "adj_size": 118391,
+        "adj_age": 130610,
+        "adjusted_value": 3905514.0,
+        "gross_pct": 13.0,
+        "flags": []
+      },
+      {
+        "prop_id": 495505,
+        "market_value": 4248683.0,
+        "adj_land": -12273.0,
+        "adj_size": -165300,
+        "adj_age": 55135,
+        "adjusted_value": 4126245.0,
+        "gross_pct": 5.5,
+        "flags": []
+      },
+      {
+        "prop_id": 495390,
+        "market_value": 3400000.0,
+        "adj_land": 75979.0,
+        "adj_size": 226477,
+        "adj_age": 19963,
+        "adjusted_value": 3722419.0,
+        "gross_pct": 9.5,
+        "flags": []
+      },
+      {
+        "prop_id": 375115,
+        "market_value": 3675000.0,
+        "adj_land": -101249.0,
+        "adj_size": -199656,
+        "adj_age": 125644,
+        "adjusted_value": 3499739.0,
+        "gross_pct": 11.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 495289,
+        "market_value": 3589000.0,
+        "adj_land": -285110.0,
+        "adj_size": 278262,
+        "adj_age": 36484,
+        "adjusted_value": 3618636.0,
+        "gross_pct": 16.7,
+        "flags": [
+          "F3"
+        ]
+      }
+    ],
+    "sensitivity": {
+      "reruns": 10,
+      "pct_keeping_5pct_gap": 100,
+      "lowest_gap_pct": 8.7
+    }
+  },
+  "summary": "Subject property 495380 at 457 BRANDON WAY, N2000, built in 2008 with living area 9422.0 sq ft has tcad_market_value 4075158.0. The case outcome is case because the gap_pct is 9.9%, which exceeds the case_gap_pct rule of 5%. The median_adjusted_value is 3670527.5, and the gap indicates the subject\u2019s value is out of line with similar homes under this unequal-appraisal comparison. Comparables used include 495476 (market_value 3896818.0; adjusted_value 3888453.0), 495423 (market_value 3456227.0; adjusted_value 3905514.0), and 495390 (market_value 3400000.0; adjusted_value 3722419.0). These three exemplars show how values for similar properties compare, with adjusted values around 3.7 to 3.9 million while the subject\u2019s value sits higher. Figures come from 2026 TCAD records.",
+  "summary_outcome": "case",
+  "model_calls": 1,
+  "input_tokens": 927,
+  "output_tokens": 3146
+}

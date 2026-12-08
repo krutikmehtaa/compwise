@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 317251,
+  "address": "5258  MEADOW CREEK DR",
+  "hood_cd": "J2500",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    316820,
+    319514,
+    319446,
+    319507,
+    319371,
+    323095,
+    323103,
+    319732,
+    319331,
+    317020,
+    323057,
+    323034
+  ],
+  "market_value": 334208.0,
+  "median_adjusted": 326310.5,
+  "gap": 0.023630493584833396,
+  "comparison": [
+    {
+      "prop_id": 316820,
+      "market_value": 340282.0,
+      "adj_land": -570.0,
+      "adj_size": -595,
+      "adj_age": 1104,
+      "adjusted_value": 340221.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 319514,
+      "market_value": 337988.0,
+      "adj_land": -9.0,
+      "adj_size": -1656,
+      "adj_age": 3259,
+      "adjusted_value": 339582.0,
+      "gross_pct": 1.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 319446,
+      "market_value": 360952.0,
+      "adj_land": -13010.0,
+      "adj_size": 2245,
+      "adj_age": 0,
+      "adjusted_value": 350187.0,
+      "gross_pct": 4.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 319507,
+      "market_value": 361551.0,
+      "adj_land": -10110.0,
+      "adj_size": 3101,
+      "adj_age": 0,
+      "adjusted_value": 354542.0,
+      "gross_pct": 3.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 319371,
+      "market_value": 300245.0,
+      "adj_land": 3573.0,
+      "adj_size": 2074,
+      "adj_age": 2234,
+      "adjusted_value": 308126.0,
+      "gross_pct": 2.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 323095,
+      "market_value": 321353.0,
+      "adj_land": -21346.0,
+      "adj_size": -3136,
+      "adj_age": 3533,
+      "adjusted_value": 300404.0,
+      "gross_pct": 8.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 323103,
+      "market_value": 315367.0,
+      "adj_land": -10083.0,
+      "adj_size": 3958,
+      "adj_age": 3797,
+      "adjusted_value": 313039.0,
+      "gross_pct": 5.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 319732,
+      "market_value": 314628.0,
+      "adj_land": -12910.0,
+      "adj_size": 3896,
+      "adj_age": 0,
+      "adjusted_value": 305614.0,
+      "gross_pct": 5.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 319331,
+      "market_value": 316504.0,
+      "adj_land": -6259.0,
+      "adj_size": -3932,
+      "adj_age": 3236,
+      "adjusted_value": 309549.0,
+      "gross_pct": 4.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 317020,
+      "market_value": 358144.0,
+      "adj_land": 5405.0,
+      "adj_size": -7456,
+      "adj_age": 2684,
+      "adjusted_value": 358777.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 323057,
+      "market_value": 327957.0,
+      "adj_land": 10828.0,
+      "adj_size": 7224,
+      "adj_age": 5472,
+      "adjusted_value": 351481.0,
+      "gross_pct": 7.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 323034,
+      "market_value": 301363.0,
+      "adj_land": 964.0,
+      "adj_size": 5726,
+      "adj_age": 3649,
+      "adjusted_value": 311702.0,
+      "gross_pct": 3.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 14,
+      "usable": 14
+    }
+  ],
+  "seconds": 0.06
+}

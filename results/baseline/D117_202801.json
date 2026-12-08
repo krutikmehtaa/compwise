@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 202801,
+  "address": "1413 S REDONDO DR",
+  "hood_cd": "E5100",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    202793,
+    204779,
+    204898,
+    204937,
+    204866,
+    204868,
+    202864,
+    204805,
+    205560,
+    204891,
+    204926,
+    202908
+  ],
+  "market_value": 289466.0,
+  "median_adjusted": 290380.0,
+  "gap": -0.0031575383637456557,
+  "comparison": [
+    {
+      "prop_id": 202793,
+      "market_value": 288463.0,
+      "adj_land": -935.0,
+      "adj_size": 614,
+      "adj_age": 623,
+      "adjusted_value": 288765.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 204779,
+      "market_value": 238741.0,
+      "adj_land": 50477.0,
+      "adj_size": 631,
+      "adj_age": 1279,
+      "adjusted_value": 291128.0,
+      "gross_pct": 21.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 204898,
+      "market_value": 238565.0,
+      "adj_land": 50545.0,
+      "adj_size": 630,
+      "adj_age": 1915,
+      "adjusted_value": 291655.0,
+      "gross_pct": 22.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 204937,
+      "market_value": 228330.0,
+      "adj_land": 32007.0,
+      "adj_size": -562,
+      "adj_age": 0,
+      "adjusted_value": 259775.0,
+      "gross_pct": 14.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 204866,
+      "market_value": 247864.0,
+      "adj_land": 42026.0,
+      "adj_size": -1036,
+      "adj_age": 1292,
+      "adjusted_value": 290146.0,
+      "gross_pct": 17.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 204868,
+      "market_value": 243971.0,
+      "adj_land": 47359.0,
+      "adj_size": -1610,
+      "adj_age": 1321,
+      "adjusted_value": 291041.0,
+      "gross_pct": 20.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 202864,
+      "market_value": 251160.0,
+      "adj_land": 40464.0,
+      "adj_size": -2026,
+      "adj_age": 0,
+      "adjusted_value": 289598.0,
+      "gross_pct": 16.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 204805,
+      "market_value": 265558.0,
+      "adj_land": 22715.0,
+      "adj_size": 2341,
+      "adj_age": 0,
+      "adjusted_value": 290614.0,
+      "gross_pct": 9.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 205560,
+      "market_value": 255887.0,
+      "adj_land": 38403.0,
+      "adj_size": -2457,
+      "adj_age": -690,
+      "adjusted_value": 291143.0,
+      "gross_pct": 16.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 204891,
+      "market_value": 235159.0,
+      "adj_land": 38684.0,
+      "adj_size": 2033,
+      "adj_age": 971,
+      "adjusted_value": 276847.0,
+      "gross_pct": 17.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 204926,
+      "market_value": 242029.0,
+      "adj_land": 45876.0,
+      "adj_size": 2622,
+      "adj_age": 1253,
+      "adjusted_value": 291780.0,
+      "gross_pct": 20.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 202908,
+      "market_value": 226178.0,
+      "adj_land": 36344.0,
+      "adj_size": -1513,
+      "adj_age": -373,
+      "adjusted_value": 260636.0,
+      "gross_pct": 16.9,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 26,
+      "usable": 26
+    }
+  ],
+  "seconds": 0.07
+}

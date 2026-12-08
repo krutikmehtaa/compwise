@@ -1,0 +1,164 @@
+{
+  "subject_prop_id": 102648,
+  "address": "1607  NORRIS DR",
+  "hood_cd": "L2000",
+  "outcome": "abstain",
+  "reason": "A2",
+  "tier": 1,
+  "comps": [
+    104007,
+    303371,
+    102623,
+    103266,
+    102337,
+    302193,
+    103911,
+    104005,
+    103900,
+    100354
+  ],
+  "market_value": 822613.0,
+  "median_adjusted": 781180.0,
+  "gap": 0.050367548288198706,
+  "comparison": [
+    {
+      "prop_id": 104007,
+      "market_value": 983000.0,
+      "adj_land": -194386.0,
+      "adj_size": 101,
+      "adj_age": 0,
+      "adjusted_value": 788715.0,
+      "gross_pct": 19.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 303371,
+      "market_value": 809788.0,
+      "adj_land": -88782.0,
+      "adj_size": 293,
+      "adj_age": -625,
+      "adjusted_value": 720674.0,
+      "gross_pct": 11.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 102623,
+      "market_value": 772519.0,
+      "adj_land": 50424.0,
+      "adj_size": -1523,
+      "adj_age": 0,
+      "adjusted_value": 821420.0,
+      "gross_pct": 6.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 103266,
+      "market_value": 669341.0,
+      "adj_land": 54078.0,
+      "adj_size": 2795,
+      "adj_age": 0,
+      "adjusted_value": 726214.0,
+      "gross_pct": 8.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 102337,
+      "market_value": 733043.0,
+      "adj_land": 46891.0,
+      "adj_size": -5075,
+      "adj_age": -1214,
+      "adjusted_value": 773645.0,
+      "gross_pct": 7.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 302193,
+      "market_value": 772155.0,
+      "adj_land": 44551.0,
+      "adj_size": 9122,
+      "adj_age": 4746,
+      "adjusted_value": 830574.0,
+      "gross_pct": 7.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 103911,
+      "market_value": 889094.0,
+      "adj_land": -37500.0,
+      "adj_size": -10253,
+      "adj_age": 0,
+      "adjusted_value": 841341.0,
+      "gross_pct": 5.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 104005,
+      "market_value": 825264.0,
+      "adj_land": 12739.0,
+      "adj_size": 10821,
+      "adj_age": 3590,
+      "adjusted_value": 852414.0,
+      "gross_pct": 3.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 103902,
+      "market_value": 567689.0,
+      "adj_land": 251502.0,
+      "adj_size": 12402,
+      "adj_age": 8035,
+      "adjusted_value": 839628.0,
+      "gross_pct": 47.9,
+      "flags": [],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 103900,
+      "market_value": 695078.0,
+      "adj_land": 50989.0,
+      "adj_size": -5973,
+      "adj_age": -4378,
+      "adjusted_value": 735716.0,
+      "gross_pct": 8.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 100354,
+      "market_value": 673279.0,
+      "adj_land": 33072.0,
+      "adj_size": -3776,
+      "adj_age": -479,
+      "adjusted_value": 702096.0,
+      "gross_pct": 5.5,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 13,
+      "usable": 11
+    },
+    {
+      "sensitivity": 0.417,
+      "stands": false
+    }
+  ],
+  "seconds": 0.1
+}

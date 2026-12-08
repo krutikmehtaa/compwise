@@ -1,0 +1,226 @@
+{
+  "subject_prop_id": 235295,
+  "address": "416  NORTHWAY DR",
+  "hood_cd": "Y7000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    233884,
+    228951,
+    232549,
+    236491,
+    236489,
+    236472,
+    235427,
+    232471
+  ],
+  "market_value": 316348.0,
+  "median_adjusted": 362964.0,
+  "gap": -0.1473567084350146,
+  "comparison": [
+    {
+      "prop_id": 233884,
+      "market_value": 373940.0,
+      "adj_land": 2201.0,
+      "adj_size": 2234,
+      "adj_age": -1444,
+      "adjusted_value": 376931.0,
+      "gross_pct": 1.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 228951,
+      "market_value": 388302.0,
+      "adj_land": -23829.0,
+      "adj_size": 3694,
+      "adj_age": 5311,
+      "adjusted_value": 373478.0,
+      "gross_pct": 8.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232549,
+      "market_value": 397999.0,
+      "adj_land": -19800.0,
+      "adj_size": -4330,
+      "adj_age": -7325,
+      "adjusted_value": 366544.0,
+      "gross_pct": 7.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 236491,
+      "market_value": 344556.0,
+      "adj_land": -28698.0,
+      "adj_size": 3717,
+      "adj_age": -3366,
+      "adjusted_value": 316209.0,
+      "gross_pct": 10.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 236489,
+      "market_value": 403025.0,
+      "adj_land": -31979.0,
+      "adj_size": -6088,
+      "adj_age": -5574,
+      "adjusted_value": 359384.0,
+      "gross_pct": 10.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 236472,
+      "market_value": 377559.0,
+      "adj_land": -17306.0,
+      "adj_size": -6928,
+      "adj_age": -5142,
+      "adjusted_value": 348183.0,
+      "gross_pct": 7.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235427,
+      "market_value": 340871.0,
+      "adj_land": -8378.0,
+      "adj_size": -5888,
+      "adj_age": -5039,
+      "adjusted_value": 321566.0,
+      "gross_pct": 5.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232471,
+      "market_value": 353864.0,
+      "adj_land": 12678.0,
+      "adj_size": 9614,
+      "adj_age": -4045,
+      "adjusted_value": 372111.0,
+      "gross_pct": 7.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 8,
+      "usable": 8
+    }
+  ],
+  "seconds": 11.7,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 235295,
+    "address": "416  NORTHWAY DR",
+    "neighborhood": "Y7000",
+    "living_area_sqft": 1773.0,
+    "year_built": 1959,
+    "tcad_market_value": 316348.0,
+    "outcome": "no_case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 362964.0,
+    "gap_pct": -14.7,
+    "comparables": [
+      {
+        "prop_id": 233884,
+        "market_value": 373940.0,
+        "adj_land": 2201.0,
+        "adj_size": 2234,
+        "adj_age": -1444,
+        "adjusted_value": 376931.0,
+        "gross_pct": 1.6,
+        "flags": []
+      },
+      {
+        "prop_id": 228951,
+        "market_value": 388302.0,
+        "adj_land": -23829.0,
+        "adj_size": 3694,
+        "adj_age": 5311,
+        "adjusted_value": 373478.0,
+        "gross_pct": 8.5,
+        "flags": []
+      },
+      {
+        "prop_id": 232549,
+        "market_value": 397999.0,
+        "adj_land": -19800.0,
+        "adj_size": -4330,
+        "adj_age": -7325,
+        "adjusted_value": 366544.0,
+        "gross_pct": 7.9,
+        "flags": []
+      },
+      {
+        "prop_id": 236491,
+        "market_value": 344556.0,
+        "adj_land": -28698.0,
+        "adj_size": 3717,
+        "adj_age": -3366,
+        "adjusted_value": 316209.0,
+        "gross_pct": 10.4,
+        "flags": []
+      },
+      {
+        "prop_id": 236489,
+        "market_value": 403025.0,
+        "adj_land": -31979.0,
+        "adj_size": -6088,
+        "adj_age": -5574,
+        "adjusted_value": 359384.0,
+        "gross_pct": 10.8,
+        "flags": []
+      },
+      {
+        "prop_id": 236472,
+        "market_value": 377559.0,
+        "adj_land": -17306.0,
+        "adj_size": -6928,
+        "adj_age": -5142,
+        "adjusted_value": 348183.0,
+        "gross_pct": 7.8,
+        "flags": []
+      },
+      {
+        "prop_id": 235427,
+        "market_value": 340871.0,
+        "adj_land": -8378.0,
+        "adj_size": -5888,
+        "adj_age": -5039,
+        "adjusted_value": 321566.0,
+        "gross_pct": 5.7,
+        "flags": []
+      },
+      {
+        "prop_id": 232471,
+        "market_value": 353864.0,
+        "adj_land": 12678.0,
+        "adj_size": 9614,
+        "adj_age": -4045,
+        "adjusted_value": 372111.0,
+        "gross_pct": 7.4,
+        "flags": []
+      }
+    ]
+  },
+  "summary": "These figures come from 2026 TCAD records. The subject property at 416 NORTHWAY DR (ID 235295) has tcad_market_value of 316348.0. The median adjusted value is 362964.0, with a gap_pct of -14.7%. To gauge consistency with similar homes, eight comparables are shown, for example: prop_id 233884 with adjusted_value 376931.0, prop_id 228951 with adjusted_value 373478.0, and prop_id 232549 with adjusted_value 366544.0. Other comparables include prop_id 236491 (316209.0), 236489 (359384.0), 236472 (348183.0), 235427 (321566.0), and 232471 (372111.0). The adjusted values of these comparables range from 316209.0 to 376931.0, and several are at or above the subject\u2019s value, while the subject\u2019s value remains below the median. Overall, the data do not indicate a case where the home\u2019s value is out of line with similar homes.",
+  "summary_outcome": "no_case",
+  "model_calls": 1,
+  "input_tokens": 866,
+  "output_tokens": 2578
+}

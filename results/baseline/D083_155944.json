@@ -1,0 +1,173 @@
+{
+  "subject_prop_id": 155944,
+  "address": "205  DUNKELD DR",
+  "hood_cd": "Q18000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    155334,
+    156138,
+    356665,
+    475128,
+    356668,
+    157354,
+    156168,
+    155332,
+    157367,
+    157393,
+    157559,
+    156053
+  ],
+  "market_value": 470081.0,
+  "median_adjusted": 460559.0,
+  "gap": 0.02025608352603062,
+  "comparison": [
+    {
+      "prop_id": 155334,
+      "market_value": 398846.0,
+      "adj_land": 10167.0,
+      "adj_size": 421,
+      "adj_age": -3288,
+      "adjusted_value": 406146.0,
+      "gross_pct": 3.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 156138,
+      "market_value": 464811.0,
+      "adj_land": -37961.0,
+      "adj_size": 2984,
+      "adj_age": 17330,
+      "adjusted_value": 447164.0,
+      "gross_pct": 12.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 356665,
+      "market_value": 494703.0,
+      "adj_land": 3291.0,
+      "adj_size": -3711,
+      "adj_age": 4177,
+      "adjusted_value": 498460.0,
+      "gross_pct": 2.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 475128,
+      "market_value": 484537.0,
+      "adj_land": -27586.0,
+      "adj_size": 4063,
+      "adj_age": 3767,
+      "adjusted_value": 464781.0,
+      "gross_pct": 7.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 356668,
+      "market_value": 489000.0,
+      "adj_land": 4007.0,
+      "adj_size": -6417,
+      "adj_age": -4128,
+      "adjusted_value": 482462.0,
+      "gross_pct": 3.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 157354,
+      "market_value": 476259.0,
+      "adj_land": -23636.0,
+      "adj_size": -8692,
+      "adj_age": -3724,
+      "adjusted_value": 440207.0,
+      "gross_pct": 7.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 156168,
+      "market_value": 477661.0,
+      "adj_land": -23503.0,
+      "adj_size": -8880,
+      "adj_age": -14956,
+      "adjusted_value": 430322.0,
+      "gross_pct": 9.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 155332,
+      "market_value": 484151.0,
+      "adj_land": 9803.0,
+      "adj_size": 11245,
+      "adj_age": -16548,
+      "adjusted_value": 488651.0,
+      "gross_pct": 7.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 157367,
+      "market_value": 486532.0,
+      "adj_land": 6084.0,
+      "adj_size": -11131,
+      "adj_age": -12371,
+      "adjusted_value": 469114.0,
+      "gross_pct": 6.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 157393,
+      "market_value": 449291.0,
+      "adj_land": -5677.0,
+      "adj_size": 12182,
+      "adj_age": -10901,
+      "adjusted_value": 444895.0,
+      "gross_pct": 6.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 157559,
+      "market_value": 469642.0,
+      "adj_land": -785.0,
+      "adj_size": -12520,
+      "adj_age": 0,
+      "adjusted_value": 456337.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 156053,
+      "market_value": 529520.0,
+      "adj_land": -5567.0,
+      "adj_size": 15280,
+      "adj_age": -4437,
+      "adjusted_value": 534796.0,
+      "gross_pct": 4.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 55,
+      "usable": 39
+    }
+  ],
+  "seconds": 0.06
+}

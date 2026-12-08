@@ -1,0 +1,260 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 553026,
+  "address": "2713  KINNEY OAKS CT",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    }
+  ],
+  "queue": [
+    303198,
+    305826
+  ],
+  "decisions": {
+    "303198": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 7,463 sq ft vs subject 3,419 sq ft; ratio ~2.18x, exceeding 2x threshold. This makes the lot much larger than subject and not a fair comparator.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "305826": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 7,460 sq ft vs subject 3,419 sq ft; ratio ~2.18x, exceeding 2x threshold. This makes the lot much larger than subject and not a fair comparator.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 303198
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 303198
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 303198,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 7,463 sq ft vs subject 3,419 sq ft; ratio ~2.18x, exceeding 2x threshold. This makes the lot much larger than subject and not a fair comparator."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 305826
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 305826
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 305826,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 7,460 sq ft vs subject 3,419 sq ft; ratio ~2.18x, exceeding 2x threshold. This makes the lot much larger than subject and not a fair comparator."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    553033,
+    553084,
+    553041,
+    553020,
+    553023,
+    553082,
+    553085,
+    553077,
+    553039,
+    553035,
+    553036,
+    553040
+  ],
+  "comparison": [
+    {
+      "prop_id": 553033,
+      "market_value": 673750.0,
+      "adj_land": 1887.0,
+      "adj_size": 0,
+      "adj_age": -4112,
+      "adjusted_value": 671525.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553084,
+      "market_value": 604420.0,
+      "adj_land": 1887.0,
+      "adj_size": 0,
+      "adj_age": -3419,
+      "adjusted_value": 602888.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553041,
+      "market_value": 680868.0,
+      "adj_land": 610.0,
+      "adj_size": -1006,
+      "adj_age": -4171,
+      "adjusted_value": 676301.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553020,
+      "market_value": 610652.0,
+      "adj_land": 610.0,
+      "adj_size": 1898,
+      "adj_age": 0,
+      "adjusted_value": 613160.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553023,
+      "market_value": 596255.0,
+      "adj_land": 0.0,
+      "adj_size": 1816,
+      "adj_age": 0,
+      "adjusted_value": 598071.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553082,
+      "market_value": 699696.0,
+      "adj_land": 639.0,
+      "adj_size": 2385,
+      "adj_age": -4359,
+      "adjusted_value": 698361.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553085,
+      "market_value": 698448.0,
+      "adj_land": 1887.0,
+      "adj_size": 2385,
+      "adj_age": -4359,
+      "adjusted_value": 698361.0,
+      "gross_pct": 1.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553077,
+      "market_value": 696711.0,
+      "adj_land": -6966.0,
+      "adj_size": 3631,
+      "adj_age": -4254,
+      "adjusted_value": 689122.0,
+      "gross_pct": 2.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553039,
+      "market_value": 706461.0,
+      "adj_land": -7981.0,
+      "adj_size": 4776,
+      "adj_age": -4341,
+      "adjusted_value": 698915.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553035,
+      "market_value": 702908.0,
+      "adj_land": 1887.0,
+      "adj_size": -9891,
+      "adj_age": -4404,
+      "adjusted_value": 690500.0,
+      "gross_pct": 2.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553036,
+      "market_value": 698269.0,
+      "adj_land": 1887.0,
+      "adj_size": 14426,
+      "adj_age": -4358,
+      "adjusted_value": 710224.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553040,
+      "market_value": 615239.0,
+      "adj_land": -522.0,
+      "adj_size": -14614,
+      "adj_age": -3503,
+      "adjusted_value": 596600.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 682711.5,
+  "gap": -0.1241269104237263,
+  "market_value": 607326.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 7,
+  "input_tokens": 22245,
+  "output_tokens": 2193,
+  "seconds": 17.14
+}

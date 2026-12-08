@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 881611,
+  "address": "11105  UKAOMA WAY",
+  "hood_cd": "C13000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    881605,
+    881618,
+    881626,
+    881656,
+    888711,
+    888721,
+    888727,
+    864546,
+    864548,
+    864560,
+    864606,
+    864609
+  ],
+  "market_value": 385809.0,
+  "median_adjusted": 392289.0,
+  "gap": -0.0167958756794165,
+  "comparison": [
+    {
+      "prop_id": 881605,
+      "market_value": 385809.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 385809.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 881618,
+      "market_value": 398919.0,
+      "adj_land": -150.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 398769.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 881626,
+      "market_value": 371000.0,
+      "adj_land": 338.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 371338.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 881656,
+      "market_value": 373284.0,
+      "adj_land": -7814.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 365470.0,
+      "gross_pct": 2.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 888711,
+      "market_value": 414042.0,
+      "adj_land": -7965.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 406077.0,
+      "gross_pct": 1.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 888721,
+      "market_value": 374010.0,
+      "adj_land": -5785.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 368225.0,
+      "gross_pct": 1.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 888727,
+      "market_value": 383902.0,
+      "adj_land": -16485.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 367417.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 864546,
+      "market_value": 410349.0,
+      "adj_land": -939.0,
+      "adj_size": 0,
+      "adj_age": 2922,
+      "adjusted_value": 412332.0,
+      "gross_pct": 0.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 864548,
+      "market_value": 397356.0,
+      "adj_land": -939.0,
+      "adj_size": 0,
+      "adj_age": 2793,
+      "adjusted_value": 399210.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 864560,
+      "market_value": 398258.0,
+      "adj_land": -1841.0,
+      "adj_size": 0,
+      "adj_age": 2793,
+      "adjusted_value": 399210.0,
+      "gross_pct": 1.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 864606,
+      "market_value": 354000.0,
+      "adj_land": -789.0,
+      "adj_size": 0,
+      "adj_age": 2360,
+      "adjusted_value": 355571.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 864609,
+      "market_value": 397243.0,
+      "adj_land": -826.0,
+      "adj_size": 0,
+      "adj_age": 2793,
+      "adjusted_value": 399210.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 214,
+      "usable": 213
+    }
+  ],
+  "seconds": 0.08
+}

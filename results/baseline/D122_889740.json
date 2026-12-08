@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 889740,
+  "address": "912  DURNESS DR",
+  "hood_cd": "A1800",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    889722,
+    889725,
+    889729,
+    889785,
+    889788,
+    889793,
+    889756,
+    889762,
+    929058,
+    929063,
+    929081,
+    929067
+  ],
+  "market_value": 407000.0,
+  "median_adjusted": 413957.0,
+  "gap": -0.017093366093366095,
+  "comparison": [
+    {
+      "prop_id": 889722,
+      "market_value": 443473.0,
+      "adj_land": 125.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 443598.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 889725,
+      "market_value": 466106.0,
+      "adj_land": 125.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 466231.0,
+      "gross_pct": 0.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 889729,
+      "market_value": 415000.0,
+      "adj_land": 125.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 415125.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 889785,
+      "market_value": 443473.0,
+      "adj_land": 125.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 443598.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 889788,
+      "market_value": 400000.0,
+      "adj_land": 114.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 400114.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 889793,
+      "market_value": 398283.0,
+      "adj_land": 125.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 398408.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 889756,
+      "market_value": 447317.0,
+      "adj_land": -87.0,
+      "adj_size": 0,
+      "adj_age": -3449,
+      "adjusted_value": 443781.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 889762,
+      "market_value": 446925.0,
+      "adj_land": 305.0,
+      "adj_size": 0,
+      "adj_age": -3449,
+      "adjusted_value": 443781.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 929058,
+      "market_value": 401373.0,
+      "adj_land": 316.0,
+      "adj_size": 0,
+      "adj_age": -2993,
+      "adjusted_value": 398696.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 929063,
+      "market_value": 405000.0,
+      "adj_land": 125.0,
+      "adj_size": 0,
+      "adj_age": -3028,
+      "adjusted_value": 402097.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 929081,
+      "market_value": 315000.0,
+      "adj_land": -54.0,
+      "adj_size": 0,
+      "adj_age": -2126,
+      "adjusted_value": 312820.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 929067,
+      "market_value": 419000.0,
+      "adj_land": 125.0,
+      "adj_size": 0,
+      "adj_age": -6336,
+      "adjusted_value": 412789.0,
+      "gross_pct": 1.5,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 32,
+      "usable": 31
+    }
+  ],
+  "seconds": 0.07
+}

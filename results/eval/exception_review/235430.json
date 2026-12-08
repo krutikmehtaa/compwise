@@ -1,0 +1,182 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 235430,
+  "address": "7605  EAST CREST DR",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "abstain",
+      "reason": "A3",
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "abstain",
+      "reason": "A3",
+      "tier": 1
+    }
+  ],
+  "queue": [],
+  "decisions": {},
+  "trace": [],
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    231437,
+    232456,
+    232465,
+    234091,
+    232551,
+    232470,
+    232514,
+    231456,
+    232459,
+    232453,
+    232519,
+    232367
+  ],
+  "comparison": [
+    {
+      "prop_id": 231437,
+      "market_value": 280792.0,
+      "adj_land": 11558.0,
+      "adj_size": 59,
+      "adj_age": -1216,
+      "adjusted_value": 291193.0,
+      "gross_pct": 4.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232456,
+      "market_value": 329035.0,
+      "adj_land": 15670.0,
+      "adj_size": 221,
+      "adj_age": 2263,
+      "adjusted_value": 347189.0,
+      "gross_pct": 5.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232465,
+      "market_value": 326019.0,
+      "adj_land": 12028.0,
+      "adj_size": 312,
+      "adj_age": 1065,
+      "adjusted_value": 339424.0,
+      "gross_pct": 4.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 234091,
+      "market_value": 291487.0,
+      "adj_land": -9044.0,
+      "adj_size": 249,
+      "adj_age": -509,
+      "adjusted_value": 282183.0,
+      "gross_pct": 3.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232551,
+      "market_value": 308868.0,
+      "adj_land": -8245.0,
+      "adj_size": 406,
+      "adj_age": 691,
+      "adjusted_value": 301720.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232470,
+      "market_value": 324805.0,
+      "adj_land": 12981.0,
+      "adj_size": 729,
+      "adj_age": -2125,
+      "adjusted_value": 336390.0,
+      "gross_pct": 4.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232514,
+      "market_value": 329635.0,
+      "adj_land": 15054.0,
+      "adj_size": -766,
+      "adj_age": 2263,
+      "adjusted_value": 346186.0,
+      "gross_pct": 5.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 231456,
+      "market_value": 331654.0,
+      "adj_land": 13357.0,
+      "adj_size": 779,
+      "adj_age": -3404,
+      "adjusted_value": 342386.0,
+      "gross_pct": 5.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232459,
+      "market_value": 326748.0,
+      "adj_land": 13776.0,
+      "adj_size": -947,
+      "adj_age": 1090,
+      "adjusted_value": 340667.0,
+      "gross_pct": 4.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232453,
+      "market_value": 289125.0,
+      "adj_land": 14719.0,
+      "adj_size": -628,
+      "adj_age": 1446,
+      "adjusted_value": 304662.0,
+      "gross_pct": 5.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232519,
+      "market_value": 319320.0,
+      "adj_land": 14392.0,
+      "adj_size": 1005,
+      "adj_age": 1022,
+      "adjusted_value": 335739.0,
+      "gross_pct": 5.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232367,
+      "market_value": 325866.0,
+      "adj_land": 11449.0,
+      "adj_size": 1040,
+      "adj_age": -4230,
+      "adjusted_value": 334125.0,
+      "gross_pct": 5.1,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 336064.5,
+  "gap": 0.011106729951535874,
+  "market_value": 339839.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.27
+}

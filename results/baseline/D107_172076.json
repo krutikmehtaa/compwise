@@ -1,0 +1,175 @@
+{
+  "subject_prop_id": 172076,
+  "address": "9430  SPRING HOLLOW DR",
+  "hood_cd": "U1320",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    174734,
+    176243,
+    172331,
+    171942,
+    172177,
+    174354,
+    174698,
+    174627,
+    172077,
+    172349,
+    176256,
+    794309
+  ],
+  "market_value": 692382.0,
+  "median_adjusted": 659910.0,
+  "gap": 0.046898966177630265,
+  "comparison": [
+    {
+      "prop_id": 174734,
+      "market_value": 675700.0,
+      "adj_land": 0.0,
+      "adj_size": -114,
+      "adj_age": -11028,
+      "adjusted_value": 664558.0,
+      "gross_pct": 1.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 176243,
+      "market_value": 726096.0,
+      "adj_land": -60000.0,
+      "adj_size": 220,
+      "adj_age": -5322,
+      "adjusted_value": 660994.0,
+      "gross_pct": 9.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 172331,
+      "market_value": 679118.0,
+      "adj_land": 0.0,
+      "adj_size": 346,
+      "adj_age": -11165,
+      "adjusted_value": 668299.0,
+      "gross_pct": 1.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 171942,
+      "market_value": 709291.0,
+      "adj_land": 0.0,
+      "adj_size": -382,
+      "adj_age": -15465,
+      "adjusted_value": 693444.0,
+      "gross_pct": 2.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 172177,
+      "market_value": 713255.0,
+      "adj_land": 0.0,
+      "adj_size": -516,
+      "adj_age": -3133,
+      "adjusted_value": 709606.0,
+      "gross_pct": 0.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 174354,
+      "market_value": 668561.0,
+      "adj_land": 0.0,
+      "adj_size": 666,
+      "adj_age": 0,
+      "adjusted_value": 669227.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 174698,
+      "market_value": 724101.0,
+      "adj_land": -100000.0,
+      "adj_size": 556,
+      "adj_age": -4482,
+      "adjusted_value": 620175.0,
+      "gross_pct": 14.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 174627,
+      "market_value": 656649.0,
+      "adj_land": 0.0,
+      "adj_size": 636,
+      "adj_age": -7699,
+      "adjusted_value": 649586.0,
+      "gross_pct": 1.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 172077,
+      "market_value": 597028.0,
+      "adj_land": 0.0,
+      "adj_size": 652,
+      "adj_age": 0,
+      "adjusted_value": 597680.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 172349,
+      "market_value": 668684.0,
+      "adj_land": 0.0,
+      "adj_size": 889,
+      "adj_age": -10747,
+      "adjusted_value": 658826.0,
+      "gross_pct": 1.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 176256,
+      "market_value": 594803.0,
+      "adj_land": 0.0,
+      "adj_size": -720,
+      "adj_age": -3896,
+      "adjusted_value": 590187.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 794309,
+      "market_value": 601802.0,
+      "adj_land": 0.0,
+      "adj_size": 835,
+      "adj_age": -10090,
+      "adjusted_value": 592547.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 225,
+      "usable": 222
+    }
+  ],
+  "seconds": 0.12
+}

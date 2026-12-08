@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 369818,
+  "address": "13812  RANDALSTONE DR",
+  "hood_cd": "A0520",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    369822,
+    369852,
+    369854,
+    369956,
+    369977,
+    369980,
+    369987,
+    369955,
+    264936,
+    264962,
+    369825,
+    369829
+  ],
+  "market_value": 245373.0,
+  "median_adjusted": 268178.5,
+  "gap": -0.09294217375179828,
+  "comparison": [
+    {
+      "prop_id": 369822,
+      "market_value": 266994.0,
+      "adj_land": 102.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 267096.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 369852,
+      "market_value": 266994.0,
+      "adj_land": 102.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 267096.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 369854,
+      "market_value": 267606.0,
+      "adj_land": 102.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 267708.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 369956,
+      "market_value": 268027.0,
+      "adj_land": 622.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 268649.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 369977,
+      "market_value": 271699.0,
+      "adj_land": 245.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 271944.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 369980,
+      "market_value": 279697.0,
+      "adj_land": -1630.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 278067.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 369987,
+      "market_value": 271677.0,
+      "adj_land": -3028.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 268649.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 369955,
+      "market_value": 269721.0,
+      "adj_land": 116.0,
+      "adj_size": 0,
+      "adj_age": 1670,
+      "adjusted_value": 271507.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 264936,
+      "market_value": 270564.0,
+      "adj_land": 737.0,
+      "adj_size": -552,
+      "adj_age": -6740,
+      "adjusted_value": 264009.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 264962,
+      "market_value": 271278.0,
+      "adj_land": 1108.0,
+      "adj_size": -556,
+      "adj_age": -6783,
+      "adjusted_value": 265047.0,
+      "gross_pct": 3.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 369825,
+      "market_value": 249381.0,
+      "adj_land": 102.0,
+      "adj_size": -958,
+      "adj_age": 0,
+      "adjusted_value": 248525.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 369829,
+      "market_value": 271882.0,
+      "adj_land": 337.0,
+      "adj_size": -1244,
+      "adj_age": 0,
+      "adjusted_value": 270975.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 91,
+      "usable": 90
+    }
+  ],
+  "seconds": 0.07
+}

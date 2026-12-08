@@ -1,0 +1,2487 @@
+{
+  "subject_id": 534585,
+  "rules_version": "1.0",
+  "data_year": 2026,
+  "subject_profile": {
+    "prop_id": 534585,
+    "hood_cd": "T2440",
+    "class_cd": "R4",
+    "condition_cd": "A",
+    "living_area": 3152.0,
+    "yr_built": 2010,
+    "lot_sqft": 52968.0,
+    "baths": 3.5,
+    "has_pool": true,
+    "n_main_buildings": 1,
+    "n_second_units": 0,
+    "pct_complete": 100.0,
+    "ineligible_codes": []
+  },
+  "subject_value_context": {
+    "market_value": 872284.0,
+    "appraised_value": 872284.0
+  },
+  "limits": {
+    "max_model_turns": 24,
+    "max_tool_calls": 32,
+    "max_seconds": 120,
+    "max_errors": 3
+  },
+  "status": "awaiting_homeowner_review",
+  "outcome": "case",
+  "reason": null,
+  "model_turns": 6,
+  "tool_calls": 6,
+  "errors_in_row": 0,
+  "searched": {
+    "1": {
+      "found": 4,
+      "usable": 2,
+      "ranked_ids": [
+        513908,
+        534595,
+        534594,
+        513920
+      ]
+    },
+    "2": {
+      "found": 45,
+      "usable": 32,
+      "ranked_ids": [
+        513972,
+        513939,
+        513935,
+        513954,
+        809887,
+        513965,
+        513909,
+        534584,
+        513908,
+        534577,
+        534595,
+        513973,
+        513925,
+        513956,
+        513923,
+        513980,
+        513949,
+        513877,
+        513930,
+        513884,
+        513996,
+        513997,
+        513942,
+        534575,
+        534594,
+        534574,
+        513943,
+        513865,
+        513880,
+        513928,
+        513920,
+        513864,
+        514015,
+        534599,
+        513961,
+        513955,
+        514008,
+        513952,
+        534586,
+        513875,
+        513974,
+        534569,
+        513863,
+        513948,
+        513860
+      ]
+    }
+  },
+  "seen": {
+    "513908": {
+      "prop_id": 513908,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3064.5,
+      "yr_built": 2006,
+      "lot_sqft": 181645.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "534595": {
+      "prop_id": 534595,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3053.5,
+      "yr_built": 2006,
+      "lot_sqft": 51575.0,
+      "baths": 3.0,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "534594": {
+      "prop_id": 534594,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2994.5,
+      "yr_built": 2005,
+      "lot_sqft": 54842.0,
+      "baths": 3.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513920": {
+      "prop_id": 513920,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2887.0,
+      "yr_built": 2009,
+      "lot_sqft": 133729.0,
+      "baths": 2.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513972": {
+      "prop_id": 513972,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3152.0,
+      "yr_built": 2002,
+      "lot_sqft": 55756.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513939": {
+      "prop_id": 513939,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3141.0,
+      "yr_built": 2001,
+      "lot_sqft": 114127.0,
+      "baths": 2.5,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513935": {
+      "prop_id": 513935,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3171.0,
+      "yr_built": 2001,
+      "lot_sqft": 81021.0,
+      "baths": 3.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513954": {
+      "prop_id": 513954,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3106.0,
+      "yr_built": 2001,
+      "lot_sqft": 51400.0,
+      "baths": 2.5,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "809887": {
+      "prop_id": 809887,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3101.0,
+      "yr_built": 2003,
+      "lot_sqft": 49789.0,
+      "baths": 2.5,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513965": {
+      "prop_id": 513965,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3209.5,
+      "yr_built": 2000,
+      "lot_sqft": 56628.0,
+      "baths": 3.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513909": {
+      "prop_id": 513909,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3081.5,
+      "yr_built": 2002,
+      "lot_sqft": 162914.0,
+      "baths": 3.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "534584": {
+      "prop_id": 534584,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3069.0,
+      "yr_built": 2003,
+      "lot_sqft": 52664.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "534577": {
+      "prop_id": 534577,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3056.0,
+      "yr_built": 2002,
+      "lot_sqft": 47698.0,
+      "baths": 3.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513973": {
+      "prop_id": 513973,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3053.5,
+      "yr_built": 2001,
+      "lot_sqft": 54450.0,
+      "baths": 2.5,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513925": {
+      "prop_id": 513925,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3047.0,
+      "yr_built": 2003,
+      "lot_sqft": 128502.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513956": {
+      "prop_id": 513956,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3262.0,
+      "yr_built": 2002,
+      "lot_sqft": 62726.0,
+      "baths": 3.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513923": {
+      "prop_id": 513923,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3270.0,
+      "yr_built": 2001,
+      "lot_sqft": 119790.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513980": {
+      "prop_id": 513980,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3272.0,
+      "yr_built": 2001,
+      "lot_sqft": 53143.0,
+      "baths": 3.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513949": {
+      "prop_id": 513949,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3027.5,
+      "yr_built": 2001,
+      "lot_sqft": 57499.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 2,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R6"
+      ]
+    },
+    "513877": {
+      "prop_id": 513877,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3280.0,
+      "yr_built": 2001,
+      "lot_sqft": 93218.0,
+      "baths": 3.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513930": {
+      "prop_id": 513930,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3023.0,
+      "yr_built": 2001,
+      "lot_sqft": 72309.0,
+      "baths": 3.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513884": {
+      "prop_id": 513884,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "G",
+      "living_area": 3290.5,
+      "yr_built": 2001,
+      "lot_sqft": 131115.0,
+      "baths": 3.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513996": {
+      "prop_id": 513996,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3013.0,
+      "yr_built": 2003,
+      "lot_sqft": 110642.0,
+      "baths": 3.0,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513997": {
+      "prop_id": 513997,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3013.0,
+      "yr_built": 2001,
+      "lot_sqft": 156380.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513942": {
+      "prop_id": 513942,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3011.0,
+      "yr_built": 2004,
+      "lot_sqft": 122839.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "534575": {
+      "prop_id": 534575,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3001.0,
+      "yr_built": 2004,
+      "lot_sqft": 56497.0,
+      "baths": 3.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "534574": {
+      "prop_id": 534574,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2987.0,
+      "yr_built": 2003,
+      "lot_sqft": 48482.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513943": {
+      "prop_id": 513943,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3319.0,
+      "yr_built": 2001,
+      "lot_sqft": 97138.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513865": {
+      "prop_id": 513865,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3349.0,
+      "yr_built": 2000,
+      "lot_sqft": 57499.0,
+      "baths": 3.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513880": {
+      "prop_id": 513880,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2927.0,
+      "yr_built": 2003,
+      "lot_sqft": 133729.0,
+      "baths": 3.0,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513928": {
+      "prop_id": 513928,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2909.0,
+      "yr_built": 2003,
+      "lot_sqft": 78843.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513864": {
+      "prop_id": 513864,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2887.0,
+      "yr_built": 2000,
+      "lot_sqft": 64904.0,
+      "baths": 2.5,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "514015": {
+      "prop_id": 514015,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2873.5,
+      "yr_built": 2004,
+      "lot_sqft": 155509.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "534599": {
+      "prop_id": 534599,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2848.0,
+      "yr_built": 2004,
+      "lot_sqft": 48351.0,
+      "baths": 3.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513961": {
+      "prop_id": 513961,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2846.0,
+      "yr_built": 2000,
+      "lot_sqft": 53143.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513955": {
+      "prop_id": 513955,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2825.0,
+      "yr_built": 2000,
+      "lot_sqft": 54014.0,
+      "baths": 3.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "514008": {
+      "prop_id": 514008,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2805.0,
+      "yr_built": 2001,
+      "lot_sqft": 85813.0,
+      "baths": 3.0,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513952": {
+      "prop_id": 513952,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2788.0,
+      "yr_built": 2002,
+      "lot_sqft": 69260.0,
+      "baths": 3.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "534586": {
+      "prop_id": 534586,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 3541.0,
+      "yr_built": 2004,
+      "lot_sqft": 50355.0,
+      "baths": 3.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513875": {
+      "prop_id": 513875,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2756.0,
+      "yr_built": 2000,
+      "lot_sqft": 57499.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513974": {
+      "prop_id": 513974,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2723.0,
+      "yr_built": 2001,
+      "lot_sqft": 50094.0,
+      "baths": 2.5,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "534569": {
+      "prop_id": 534569,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2696.0,
+      "yr_built": 2003,
+      "lot_sqft": 50834.0,
+      "baths": 3.0,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513863": {
+      "prop_id": 513863,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2692.0,
+      "yr_built": 2001,
+      "lot_sqft": 63597.0,
+      "baths": 3.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513948": {
+      "prop_id": 513948,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2692.0,
+      "yr_built": 2000,
+      "lot_sqft": 56192.0,
+      "baths": 2.5,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "513860": {
+      "prop_id": 513860,
+      "hood_cd": "T2440",
+      "class_cd": "R4",
+      "condition_cd": "A",
+      "living_area": 2679.0,
+      "yr_built": 2003,
+      "lot_sqft": 71874.0,
+      "baths": 2.5,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    }
+  },
+  "inspected": [],
+  "decisions": {
+    "513972": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 candidate 1: no warnings; living area 3152, pool present, good fit."
+    },
+    "513939": {
+      "decision": "reject",
+      "code": "R7",
+      "note": "R7 warning observed; skip based on physical flags."
+    },
+    "513935": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 candidate 3: no warnings; strong size and pool."
+    },
+    "513954": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 candidate 4: no warnings; good size; no pool is acceptable."
+    },
+    "809887": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 candidate 5: no warnings; suitable size; no pool."
+    },
+    "513965": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 candidate 6: no warnings; large lot; good features."
+    },
+    "513909": {
+      "decision": "reject",
+      "code": "R7",
+      "note": "R7 warning observed; skip."
+    },
+    "534584": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 candidate 8: no warnings; strong match; pool present."
+    },
+    "513908": {
+      "decision": "reject",
+      "code": "R7",
+      "note": "R7 warning observed; skip."
+    },
+    "534577": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 candidate 10: no warnings; good size; pool."
+    },
+    "534595": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 candidate 11: no warnings; good size; pool."
+    },
+    "513973": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 candidate 12: no warnings; good match."
+    },
+    "513925": {
+      "decision": "reject",
+      "code": "R7",
+      "note": "R7 warning observed; skip."
+    },
+    "513956": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 candidate 14: no warnings; large living area; good fit."
+    },
+    "513923": {
+      "decision": "reject",
+      "code": "R7",
+      "note": "R7 warning observed; skip."
+    },
+    "513980": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 candidate 16: no warnings; good fit."
+    },
+    "513949": {
+      "decision": "reject",
+      "code": "R6",
+      "note": "R6 warning: two main buildings on the lot; reject."
+    },
+    "513877": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 candidate 18: no warnings; strong overall."
+    }
+  },
+  "comparison": {
+    "rows": [
+      {
+        "prop_id": 513972,
+        "market_value": 894916.0,
+        "adj_land": -83459.0,
+        "adj_size": 0,
+        "adj_age": 41404,
+        "adjusted_value": 852861.0,
+        "gross_pct": 14.0,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513935,
+        "market_value": 718223.0,
+        "adj_land": -71149.0,
+        "adj_size": -2116,
+        "adj_age": 31785,
+        "adjusted_value": 676743.0,
+        "gross_pct": 14.6,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513954,
+        "market_value": 738852.0,
+        "adj_land": 4704.0,
+        "adj_size": 6659,
+        "adj_age": 40469,
+        "adjusted_value": 790684.0,
+        "gross_pct": 7.0,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 809887,
+        "market_value": 699715.0,
+        "adj_land": -61555.0,
+        "adj_size": 5662,
+        "adj_age": 24098,
+        "adjusted_value": 667920.0,
+        "gross_pct": 13.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513965,
+        "market_value": 813055.0,
+        "adj_land": -86184.0,
+        "adj_size": -7757,
+        "adj_age": 43297,
+        "adjusted_value": 762411.0,
+        "gross_pct": 16.9,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 534584,
+        "market_value": 806414.0,
+        "adj_land": 912.0,
+        "adj_size": 13885,
+        "adj_age": 35940,
+        "adjusted_value": 857151.0,
+        "gross_pct": 6.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 534577,
+        "market_value": 803446.0,
+        "adj_land": 15810.0,
+        "adj_size": 16503,
+        "adj_age": 42028,
+        "adjusted_value": 877787.0,
+        "gross_pct": 9.3,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 534595,
+        "market_value": 836353.0,
+        "adj_land": 4179.0,
+        "adj_size": 17633,
+        "adj_age": 21865,
+        "adjusted_value": 880030.0,
+        "gross_pct": 5.2,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 513973,
+        "market_value": 755463.0,
+        "adj_land": -79034.0,
+        "adj_size": 12340,
+        "adj_age": 34427,
+        "adjusted_value": 723196.0,
+        "gross_pct": 16.7,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513956,
+        "market_value": 825707.0,
+        "adj_land": -25411.0,
+        "adj_size": -17076,
+        "adj_age": 40511,
+        "adjusted_value": 823731.0,
+        "gross_pct": 10.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513980,
+        "market_value": 803058.0,
+        "adj_land": -74132.0,
+        "adj_size": -15954,
+        "adj_age": 39152,
+        "adjusted_value": 752124.0,
+        "gross_pct": 16.1,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      },
+      {
+        "prop_id": 513877,
+        "market_value": 852956.0,
+        "adj_land": -101641.0,
+        "adj_size": -17850,
+        "adj_age": 41167,
+        "adjusted_value": 774632.0,
+        "gross_pct": 18.8,
+        "flags": [
+          "F3"
+        ],
+        "rejected": null
+      }
+    ],
+    "kept": [
+      513972,
+      513935,
+      513954,
+      809887,
+      513965,
+      534584,
+      534577,
+      534595,
+      513973,
+      513956,
+      513980,
+      513877
+    ],
+    "indicated_value": 782658.0,
+    "gap": 0.1027486460831564,
+    "subject_prop_id": 534585,
+    "subject_market_value": 872284.0,
+    "outcome": "case_pending_sensitivity",
+    "reason": null,
+    "source": "every figure comes from homes.<column> for the prop_id on its row"
+  },
+  "sensitivity": {
+    "alternatives": [
+      [
+        "drop 513972",
+        0.11194977782465344
+      ],
+      [
+        "drop 513935",
+        0.09354751434165937
+      ],
+      [
+        "drop 513954",
+        0.11194977782465344
+      ],
+      [
+        "drop 809887",
+        0.09354751434165937
+      ],
+      [
+        "drop 513965",
+        0.09354751434165937
+      ],
+      [
+        "drop 534584",
+        0.11194977782465344
+      ],
+      [
+        "drop 534577",
+        0.11194977782465344
+      ],
+      [
+        "drop 534595",
+        0.11194977782465344
+      ],
+      [
+        "drop 513973",
+        0.09354751434165937
+      ],
+      [
+        "drop 513956",
+        0.11194977782465344
+      ],
+      [
+        "drop 513980",
+        0.09354751434165937
+      ],
+      [
+        "drop 513877",
+        0.09354751434165937
+      ],
+      [
+        "k = 0.5",
+        0.0995409751869804
+      ],
+      [
+        "no age adjustment",
+        0.14954303873509087
+      ]
+    ],
+    "share_holding": 1.0,
+    "case_stands": true
+  },
+  "review_variant": null,
+  "approved_at": null,
+  "corrections": [],
+  "prior_result": null,
+  "model_usage": {
+    "calls": 6,
+    "input_tokens": 57657,
+    "output_tokens": 7918
+  },
+  "elapsed_seconds": 60.761,
+  "trace": [
+    {
+      "tool": "search_roll",
+      "arguments": {
+        "subject_prop_id": 534585,
+        "tier": 1
+      },
+      "ok": true,
+      "result": {
+        "subject_prop_id": 534585,
+        "filters": {
+          "tier": 1,
+          "hood_cd": "T2440",
+          "class_cd": "R4",
+          "conditions": [
+            "A"
+          ],
+          "area_min": 2837,
+          "area_max": 3467,
+          "year_min": 2005,
+          "year_max": 2015
+        },
+        "n_found": 4,
+        "candidates": [
+          {
+            "prop_id": 513908,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3064.5,
+            "yr_built": 2006,
+            "lot_sqft": 181645.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 534595,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3053.5,
+            "yr_built": 2006,
+            "lot_sqft": 51575.0,
+            "baths": 3.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 534594,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2994.5,
+            "yr_built": 2005,
+            "lot_sqft": 54842.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513920,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2887.0,
+            "yr_built": 2009,
+            "lot_sqft": 133729.0,
+            "baths": 2.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          }
+        ],
+        "n_usable": 2
+      }
+    },
+    {
+      "tool": "search_roll",
+      "arguments": {
+        "subject_prop_id": 534585,
+        "tier": 2
+      },
+      "ok": true,
+      "result": {
+        "subject_prop_id": 534585,
+        "filters": {
+          "tier": 2,
+          "hood_cd": "T2440",
+          "class_cd": "R4",
+          "conditions": [
+            "F",
+            "A",
+            "G"
+          ],
+          "area_min": 2679,
+          "area_max": 3625,
+          "year_min": 2000,
+          "year_max": 2020
+        },
+        "n_found": 45,
+        "candidates": [
+          {
+            "prop_id": 513972,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3152.0,
+            "yr_built": 2002,
+            "lot_sqft": 55756.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513939,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3141.0,
+            "yr_built": 2001,
+            "lot_sqft": 114127.0,
+            "baths": 2.5,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 513935,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3171.0,
+            "yr_built": 2001,
+            "lot_sqft": 81021.0,
+            "baths": 3.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513954,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3106.0,
+            "yr_built": 2001,
+            "lot_sqft": 51400.0,
+            "baths": 2.5,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 809887,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3101.0,
+            "yr_built": 2003,
+            "lot_sqft": 49789.0,
+            "baths": 2.5,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513965,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3209.5,
+            "yr_built": 2000,
+            "lot_sqft": 56628.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513909,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3081.5,
+            "yr_built": 2002,
+            "lot_sqft": 162914.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 534584,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3069.0,
+            "yr_built": 2003,
+            "lot_sqft": 52664.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513908,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3064.5,
+            "yr_built": 2006,
+            "lot_sqft": 181645.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 534577,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3056.0,
+            "yr_built": 2002,
+            "lot_sqft": 47698.0,
+            "baths": 3.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 534595,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3053.5,
+            "yr_built": 2006,
+            "lot_sqft": 51575.0,
+            "baths": 3.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513973,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3053.5,
+            "yr_built": 2001,
+            "lot_sqft": 54450.0,
+            "baths": 2.5,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513925,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3047.0,
+            "yr_built": 2003,
+            "lot_sqft": 128502.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 513956,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3262.0,
+            "yr_built": 2002,
+            "lot_sqft": 62726.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513923,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3270.0,
+            "yr_built": 2001,
+            "lot_sqft": 119790.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 513980,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3272.0,
+            "yr_built": 2001,
+            "lot_sqft": 53143.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513949,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3027.5,
+            "yr_built": 2001,
+            "lot_sqft": 57499.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 2,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R6"
+            ]
+          },
+          {
+            "prop_id": 513877,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3280.0,
+            "yr_built": 2001,
+            "lot_sqft": 93218.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513930,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3023.0,
+            "yr_built": 2001,
+            "lot_sqft": 72309.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513884,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "G",
+            "living_area": 3290.5,
+            "yr_built": 2001,
+            "lot_sqft": 131115.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 513996,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3013.0,
+            "yr_built": 2003,
+            "lot_sqft": 110642.0,
+            "baths": 3.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 513997,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3013.0,
+            "yr_built": 2001,
+            "lot_sqft": 156380.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 513942,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3011.0,
+            "yr_built": 2004,
+            "lot_sqft": 122839.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 534575,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3001.0,
+            "yr_built": 2004,
+            "lot_sqft": 56497.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 534594,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2994.5,
+            "yr_built": 2005,
+            "lot_sqft": 54842.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 534574,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2987.0,
+            "yr_built": 2003,
+            "lot_sqft": 48482.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513943,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3319.0,
+            "yr_built": 2001,
+            "lot_sqft": 97138.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513865,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3349.0,
+            "yr_built": 2000,
+            "lot_sqft": 57499.0,
+            "baths": 3.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513880,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2927.0,
+            "yr_built": 2003,
+            "lot_sqft": 133729.0,
+            "baths": 3.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 513928,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2909.0,
+            "yr_built": 2003,
+            "lot_sqft": 78843.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513920,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2887.0,
+            "yr_built": 2009,
+            "lot_sqft": 133729.0,
+            "baths": 2.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 513864,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2887.0,
+            "yr_built": 2000,
+            "lot_sqft": 64904.0,
+            "baths": 2.5,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 514015,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2873.5,
+            "yr_built": 2004,
+            "lot_sqft": 155509.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 534599,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2848.0,
+            "yr_built": 2004,
+            "lot_sqft": 48351.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513961,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2846.0,
+            "yr_built": 2000,
+            "lot_sqft": 53143.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513955,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2825.0,
+            "yr_built": 2000,
+            "lot_sqft": 54014.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 514008,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2805.0,
+            "yr_built": 2001,
+            "lot_sqft": 85813.0,
+            "baths": 3.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513952,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2788.0,
+            "yr_built": 2002,
+            "lot_sqft": 69260.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 534586,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 3541.0,
+            "yr_built": 2004,
+            "lot_sqft": 50355.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513875,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2756.0,
+            "yr_built": 2000,
+            "lot_sqft": 57499.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513974,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2723.0,
+            "yr_built": 2001,
+            "lot_sqft": 50094.0,
+            "baths": 2.5,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 534569,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2696.0,
+            "yr_built": 2003,
+            "lot_sqft": 50834.0,
+            "baths": 3.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513863,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2692.0,
+            "yr_built": 2001,
+            "lot_sqft": 63597.0,
+            "baths": 3.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513948,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2692.0,
+            "yr_built": 2000,
+            "lot_sqft": 56192.0,
+            "baths": 2.5,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 513860,
+            "hood_cd": "T2440",
+            "class_cd": "R4",
+            "condition_cd": "A",
+            "living_area": 2679.0,
+            "yr_built": 2003,
+            "lot_sqft": 71874.0,
+            "baths": 2.5,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          }
+        ],
+        "n_usable": 32
+      }
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 513972,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 1: no warnings; living area 3152, pool present, good fit."
+          },
+          {
+            "prop_id": 513939,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning observed; skip based on physical flags."
+          },
+          {
+            "prop_id": 513935,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 3: no warnings; strong size and pool."
+          },
+          {
+            "prop_id": 513954,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 4: no warnings; good size; no pool is acceptable."
+          },
+          {
+            "prop_id": 809887,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 5: no warnings; suitable size; no pool."
+          },
+          {
+            "prop_id": 513965,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 6: no warnings; large lot; good features."
+          },
+          {
+            "prop_id": 513909,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning observed; skip."
+          },
+          {
+            "prop_id": 534584,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 8: no warnings; strong match; pool present."
+          },
+          {
+            "prop_id": 513908,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning observed; skip."
+          },
+          {
+            "prop_id": 534577,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 10: no warnings; good size; pool."
+          },
+          {
+            "prop_id": 534595,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 11: no warnings; good size; pool."
+          },
+          {
+            "prop_id": 513973,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 12: no warnings; good match."
+          },
+          {
+            "prop_id": 513925,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning observed; skip."
+          },
+          {
+            "prop_id": 513956,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 14: no warnings; large living area; good fit."
+          },
+          {
+            "prop_id": 513923,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning observed; skip."
+          },
+          {
+            "prop_id": 513980,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 16: no warnings; good fit."
+          },
+          {
+            "prop_id": 513949,
+            "decision": "reject",
+            "code": "R6",
+            "note": "R6 warning: two main buildings on the lot; reject."
+          },
+          {
+            "prop_id": 513877,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 18: no warnings; strong overall."
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 513972,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 1: no warnings; living area 3152, pool present, good fit."
+          },
+          {
+            "prop_id": 513939,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning observed; skip based on physical flags."
+          },
+          {
+            "prop_id": 513935,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 3: no warnings; strong size and pool."
+          },
+          {
+            "prop_id": 513954,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 4: no warnings; good size; no pool is acceptable."
+          },
+          {
+            "prop_id": 809887,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 5: no warnings; suitable size; no pool."
+          },
+          {
+            "prop_id": 513965,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 6: no warnings; large lot; good features."
+          },
+          {
+            "prop_id": 513909,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning observed; skip."
+          },
+          {
+            "prop_id": 534584,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 8: no warnings; strong match; pool present."
+          },
+          {
+            "prop_id": 513908,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning observed; skip."
+          },
+          {
+            "prop_id": 534577,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 10: no warnings; good size; pool."
+          },
+          {
+            "prop_id": 534595,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 11: no warnings; good size; pool."
+          },
+          {
+            "prop_id": 513973,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 12: no warnings; good match."
+          },
+          {
+            "prop_id": 513925,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning observed; skip."
+          },
+          {
+            "prop_id": 513956,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 14: no warnings; large living area; good fit."
+          },
+          {
+            "prop_id": 513923,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning observed; skip."
+          },
+          {
+            "prop_id": 513980,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 16: no warnings; good fit."
+          },
+          {
+            "prop_id": 513949,
+            "decision": "reject",
+            "code": "R6",
+            "note": "R6 warning: two main buildings on the lot; reject."
+          },
+          {
+            "prop_id": 513877,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 candidate 18: no warnings; strong overall."
+          }
+        ]
+      }
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 534585,
+        "comp_prop_ids": [
+          513972,
+          513935,
+          513954,
+          809887,
+          513965,
+          534584,
+          534577,
+          534595,
+          513973,
+          513956,
+          513980,
+          513877
+        ]
+      },
+      "ok": true,
+      "result": {
+        "rows": [
+          {
+            "prop_id": 513972,
+            "market_value": 894916.0,
+            "adj_land": -83459.0,
+            "adj_size": 0,
+            "adj_age": 41404,
+            "adjusted_value": 852861.0,
+            "gross_pct": 14.0,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 513935,
+            "market_value": 718223.0,
+            "adj_land": -71149.0,
+            "adj_size": -2116,
+            "adj_age": 31785,
+            "adjusted_value": 676743.0,
+            "gross_pct": 14.6,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 513954,
+            "market_value": 738852.0,
+            "adj_land": 4704.0,
+            "adj_size": 6659,
+            "adj_age": 40469,
+            "adjusted_value": 790684.0,
+            "gross_pct": 7.0,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 809887,
+            "market_value": 699715.0,
+            "adj_land": -61555.0,
+            "adj_size": 5662,
+            "adj_age": 24098,
+            "adjusted_value": 667920.0,
+            "gross_pct": 13.1,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 513965,
+            "market_value": 813055.0,
+            "adj_land": -86184.0,
+            "adj_size": -7757,
+            "adj_age": 43297,
+            "adjusted_value": 762411.0,
+            "gross_pct": 16.9,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 534584,
+            "market_value": 806414.0,
+            "adj_land": 912.0,
+            "adj_size": 13885,
+            "adj_age": 35940,
+            "adjusted_value": 857151.0,
+            "gross_pct": 6.3,
+            "flags": [],
+            "rejected": null
+          },
+          {
+            "prop_id": 534577,
+            "market_value": 803446.0,
+            "adj_land": 15810.0,
+            "adj_size": 16503,
+            "adj_age": 42028,
+            "adjusted_value": 877787.0,
+            "gross_pct": 9.3,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 534595,
+            "market_value": 836353.0,
+            "adj_land": 4179.0,
+            "adj_size": 17633,
+            "adj_age": 21865,
+            "adjusted_value": 880030.0,
+            "gross_pct": 5.2,
+            "flags": [],
+            "rejected": null
+          },
+          {
+            "prop_id": 513973,
+            "market_value": 755463.0,
+            "adj_land": -79034.0,
+            "adj_size": 12340,
+            "adj_age": 34427,
+            "adjusted_value": 723196.0,
+            "gross_pct": 16.7,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 513956,
+            "market_value": 825707.0,
+            "adj_land": -25411.0,
+            "adj_size": -17076,
+            "adj_age": 40511,
+            "adjusted_value": 823731.0,
+            "gross_pct": 10.1,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 513980,
+            "market_value": 803058.0,
+            "adj_land": -74132.0,
+            "adj_size": -15954,
+            "adj_age": 39152,
+            "adjusted_value": 752124.0,
+            "gross_pct": 16.1,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          },
+          {
+            "prop_id": 513877,
+            "market_value": 852956.0,
+            "adj_land": -101641.0,
+            "adj_size": -17850,
+            "adj_age": 41167,
+            "adjusted_value": 774632.0,
+            "gross_pct": 18.8,
+            "flags": [
+              "F3"
+            ],
+            "rejected": null
+          }
+        ],
+        "kept": [
+          513972,
+          513935,
+          513954,
+          809887,
+          513965,
+          534584,
+          534577,
+          534595,
+          513973,
+          513956,
+          513980,
+          513877
+        ],
+        "indicated_value": 782658.0,
+        "gap": 0.1027486460831564,
+        "subject_prop_id": 534585,
+        "subject_market_value": 872284.0,
+        "outcome": "case_pending_sensitivity",
+        "reason": null,
+        "source": "every figure comes from homes.<column> for the prop_id on its row"
+      }
+    },
+    {
+      "tool": "sensitivity_check",
+      "arguments": {
+        "subject_prop_id": 534585,
+        "comp_prop_ids": [
+          513972,
+          513935,
+          513954,
+          809887,
+          513965,
+          534584,
+          534577,
+          534595,
+          513973,
+          513956,
+          513980,
+          513877
+        ],
+        "tier": 2
+      },
+      "ok": true,
+      "result": {
+        "alternatives": [
+          [
+            "drop 513972",
+            0.11194977782465344
+          ],
+          [
+            "drop 513935",
+            0.09354751434165937
+          ],
+          [
+            "drop 513954",
+            0.11194977782465344
+          ],
+          [
+            "drop 809887",
+            0.09354751434165937
+          ],
+          [
+            "drop 513965",
+            0.09354751434165937
+          ],
+          [
+            "drop 534584",
+            0.11194977782465344
+          ],
+          [
+            "drop 534577",
+            0.11194977782465344
+          ],
+          [
+            "drop 534595",
+            0.11194977782465344
+          ],
+          [
+            "drop 513973",
+            0.09354751434165937
+          ],
+          [
+            "drop 513956",
+            0.11194977782465344
+          ],
+          [
+            "drop 513980",
+            0.09354751434165937
+          ],
+          [
+            "drop 513877",
+            0.09354751434165937
+          ],
+          [
+            "k = 0.5",
+            0.0995409751869804
+          ],
+          [
+            "no age adjustment",
+            0.14954303873509087
+          ]
+        ],
+        "share_holding": 1.0,
+        "case_stands": true
+      }
+    },
+    {
+      "tool": "finish_case",
+      "arguments": {},
+      "ok": true,
+      "result": {
+        "outcome": "case",
+        "reason": null,
+        "status": "awaiting_homeowner_review"
+      }
+    }
+  ]
+}

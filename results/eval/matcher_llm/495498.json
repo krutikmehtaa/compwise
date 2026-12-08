@@ -1,0 +1,319 @@
+{
+  "subject_prop_id": 495498,
+  "address": "9108  CAMELBACK DR",
+  "hood_cd": "N2000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 2,
+  "comps": [
+    495414,
+    495408,
+    495405,
+    495317,
+    495411,
+    495407,
+    495430,
+    495309,
+    495410,
+    495471,
+    375094,
+    495307
+  ],
+  "market_value": 3238710.0,
+  "median_adjusted": 3473563.5,
+  "gap": -0.07251451966986856,
+  "comparison": [
+    {
+      "prop_id": 495414,
+      "market_value": 3443154.0,
+      "adj_land": 27236.0,
+      "adj_size": 1783,
+      "adj_age": 191222,
+      "adjusted_value": 3663395.0,
+      "gross_pct": 6.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495408,
+      "market_value": 3049896.0,
+      "adj_land": -76262.0,
+      "adj_size": -5053,
+      "adj_age": 42464,
+      "adjusted_value": 3011045.0,
+      "gross_pct": 4.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495405,
+      "market_value": 3188696.0,
+      "adj_land": 25627.0,
+      "adj_size": 6433,
+      "adj_age": 82808,
+      "adjusted_value": 3303564.0,
+      "gross_pct": 3.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495317,
+      "market_value": 3513607.0,
+      "adj_land": 79873.0,
+      "adj_size": 51436,
+      "adj_age": -20353,
+      "adjusted_value": 3624563.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495411,
+      "market_value": 3331426.0,
+      "adj_land": 15846.0,
+      "adj_size": 51977,
+      "adj_age": 17891,
+      "adjusted_value": 3417140.0,
+      "gross_pct": 2.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495407,
+      "market_value": 3235000.0,
+      "adj_land": -7924.0,
+      "adj_size": -49434,
+      "adj_age": 133512,
+      "adjusted_value": 3311154.0,
+      "gross_pct": 5.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495430,
+      "market_value": 2550300.0,
+      "adj_land": 277234.0,
+      "adj_size": 78418,
+      "adj_age": 25387,
+      "adjusted_value": 2931339.0,
+      "gross_pct": 14.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495309,
+      "market_value": 3382777.0,
+      "adj_land": 153339.0,
+      "adj_size": -115062,
+      "adj_age": 39559,
+      "adjusted_value": 3460613.0,
+      "gross_pct": 9.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495410,
+      "market_value": 3200000.0,
+      "adj_land": 22284.0,
+      "adj_size": 147742,
+      "adj_age": 116488,
+      "adjusted_value": 3486514.0,
+      "gross_pct": 9.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495471,
+      "market_value": 3251846.0,
+      "adj_land": 20303.0,
+      "adj_size": 180847,
+      "adj_age": 85699,
+      "adjusted_value": 3538695.0,
+      "gross_pct": 8.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 375094,
+      "market_value": 3205780.0,
+      "adj_land": 154133.0,
+      "adj_size": 225763,
+      "adj_age": 126122,
+      "adjusted_value": 3711798.0,
+      "gross_pct": 15.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495307,
+      "market_value": 3541552.0,
+      "adj_land": 119634.0,
+      "adj_size": -214118,
+      "adj_age": 189271,
+      "adjusted_value": 3636339.0,
+      "gross_pct": 14.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 9,
+      "usable": 7
+    },
+    {
+      "tier": 2,
+      "found": 21,
+      "usable": 16
+    }
+  ],
+  "seconds": 14.62,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 495498,
+    "address": "9108  CAMELBACK DR",
+    "neighborhood": "N2000",
+    "living_area_sqft": 6978.0,
+    "year_built": 2022,
+    "tcad_market_value": 3238710.0,
+    "outcome": "no_case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 2,
+    "median_adjusted_value": 3473563.5,
+    "gap_pct": -7.3,
+    "comparables": [
+      {
+        "prop_id": 495414,
+        "market_value": 3443154.0,
+        "adj_land": 27236.0,
+        "adj_size": 1783,
+        "adj_age": 191222,
+        "adjusted_value": 3663395.0,
+        "gross_pct": 6.4,
+        "flags": []
+      },
+      {
+        "prop_id": 495408,
+        "market_value": 3049896.0,
+        "adj_land": -76262.0,
+        "adj_size": -5053,
+        "adj_age": 42464,
+        "adjusted_value": 3011045.0,
+        "gross_pct": 4.1,
+        "flags": []
+      },
+      {
+        "prop_id": 495405,
+        "market_value": 3188696.0,
+        "adj_land": 25627.0,
+        "adj_size": 6433,
+        "adj_age": 82808,
+        "adjusted_value": 3303564.0,
+        "gross_pct": 3.6,
+        "flags": []
+      },
+      {
+        "prop_id": 495317,
+        "market_value": 3513607.0,
+        "adj_land": 79873.0,
+        "adj_size": 51436,
+        "adj_age": -20353,
+        "adjusted_value": 3624563.0,
+        "gross_pct": 4.3,
+        "flags": []
+      },
+      {
+        "prop_id": 495411,
+        "market_value": 3331426.0,
+        "adj_land": 15846.0,
+        "adj_size": 51977,
+        "adj_age": 17891,
+        "adjusted_value": 3417140.0,
+        "gross_pct": 2.6,
+        "flags": []
+      },
+      {
+        "prop_id": 495407,
+        "market_value": 3235000.0,
+        "adj_land": -7924.0,
+        "adj_size": -49434,
+        "adj_age": 133512,
+        "adjusted_value": 3311154.0,
+        "gross_pct": 5.9,
+        "flags": []
+      },
+      {
+        "prop_id": 495430,
+        "market_value": 2550300.0,
+        "adj_land": 277234.0,
+        "adj_size": 78418,
+        "adj_age": 25387,
+        "adjusted_value": 2931339.0,
+        "gross_pct": 14.9,
+        "flags": []
+      },
+      {
+        "prop_id": 495309,
+        "market_value": 3382777.0,
+        "adj_land": 153339.0,
+        "adj_size": -115062,
+        "adj_age": 39559,
+        "adjusted_value": 3460613.0,
+        "gross_pct": 9.1,
+        "flags": []
+      },
+      {
+        "prop_id": 495410,
+        "market_value": 3200000.0,
+        "adj_land": 22284.0,
+        "adj_size": 147742,
+        "adj_age": 116488,
+        "adjusted_value": 3486514.0,
+        "gross_pct": 9.0,
+        "flags": []
+      },
+      {
+        "prop_id": 495471,
+        "market_value": 3251846.0,
+        "adj_land": 20303.0,
+        "adj_size": 180847,
+        "adj_age": 85699,
+        "adjusted_value": 3538695.0,
+        "gross_pct": 8.8,
+        "flags": []
+      },
+      {
+        "prop_id": 375094,
+        "market_value": 3205780.0,
+        "adj_land": 154133.0,
+        "adj_size": 225763,
+        "adj_age": 126122,
+        "adjusted_value": 3711798.0,
+        "gross_pct": 15.8,
+        "flags": []
+      },
+      {
+        "prop_id": 495307,
+        "market_value": 3541552.0,
+        "adj_land": 119634.0,
+        "adj_size": -214118,
+        "adj_age": 189271,
+        "adjusted_value": 3636339.0,
+        "gross_pct": 14.8,
+        "flags": []
+      }
+    ]
+  },
+  "summary": "Plain English explanation: The case result is no_case. For 9108 CAMELBACK DR (N2000), the CompWise comparison indicates the home's value is not out of line with similar homes. The median adjusted value is 3473563.5 and the gap_pct is -7.3. The subject property's TCAD market value is 3238710.0. Two or three comparables that support this assessment are property IDs 495414 with adjusted_value 3663395.0, 495405 with adjusted_value 3303564.0, and 495317 with adjusted_value 3624563.0. Additional comparables also exist in the dataset, such as 495408, 495411, 495307, but the key comparables listed show adjusted values in the 3.0 to 3.6 million range. All figures come from 2026 TCAD records.",
+  "summary_outcome": "no_case",
+  "model_calls": 1,
+  "input_tokens": 1170,
+  "output_tokens": 3002
+}

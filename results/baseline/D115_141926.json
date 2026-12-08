@@ -1,0 +1,190 @@
+{
+  "subject_prop_id": 141926,
+  "address": "7134  VALBURN DR",
+  "hood_cd": "X2000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 2,
+  "comps": [
+    141886,
+    423826,
+    141759,
+    423855,
+    141877,
+    141987,
+    138577,
+    423821,
+    423824,
+    423828,
+    141994,
+    138567
+  ],
+  "market_value": 1576000.0,
+  "median_adjusted": 1593319.0,
+  "gap": -0.010989213197969543,
+  "comparison": [
+    {
+      "prop_id": 141886,
+      "market_value": 1474019.0,
+      "adj_land": 7703.0,
+      "adj_size": -1230,
+      "adj_age": -55293,
+      "adjusted_value": 1425199.0,
+      "gross_pct": 4.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 423826,
+      "market_value": 1493888.0,
+      "adj_land": 141741.0,
+      "adj_size": 2374,
+      "adj_age": 16901,
+      "adjusted_value": 1654904.0,
+      "gross_pct": 10.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 141759,
+      "market_value": 1425698.0,
+      "adj_land": -119499.0,
+      "adj_size": -5199,
+      "adj_age": 25782,
+      "adjusted_value": 1326782.0,
+      "gross_pct": 10.6,
+      "flags": [
+        "F2",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 423855,
+      "market_value": 1317772.0,
+      "adj_land": 230666.0,
+      "adj_size": -11218,
+      "adj_age": 60631,
+      "adjusted_value": 1597851.0,
+      "gross_pct": 23.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 141877,
+      "market_value": 1406605.0,
+      "adj_land": 43733.0,
+      "adj_size": -10418,
+      "adj_age": -13196,
+      "adjusted_value": 1426724.0,
+      "gross_pct": 4.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 141987,
+      "market_value": 1381029.0,
+      "adj_land": 115480.0,
+      "adj_size": 30180,
+      "adj_age": -42357,
+      "adjusted_value": 1484332.0,
+      "gross_pct": 13.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 138577,
+      "market_value": 1420751.0,
+      "adj_land": 186545.0,
+      "adj_size": -34844,
+      "adj_age": 16335,
+      "adjusted_value": 1588787.0,
+      "gross_pct": 16.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 423821,
+      "market_value": 1320265.0,
+      "adj_land": 276459.0,
+      "adj_size": -58807,
+      "adj_age": 64493,
+      "adjusted_value": 1602410.0,
+      "gross_pct": 30.3,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 423824,
+      "market_value": 1302016.0,
+      "adj_land": 281387.0,
+      "adj_size": 69144,
+      "adj_age": 31714,
+      "adjusted_value": 1684261.0,
+      "gross_pct": 29.4,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 423828,
+      "market_value": 1493417.0,
+      "adj_land": 37168.0,
+      "adj_size": -56403,
+      "adj_age": 59202,
+      "adjusted_value": 1533384.0,
+      "gross_pct": 10.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 141994,
+      "market_value": 1639484.0,
+      "adj_land": 111499.0,
+      "adj_size": -73827,
+      "adj_age": 9604,
+      "adjusted_value": 1686760.0,
+      "gross_pct": 11.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 138567,
+      "market_value": 1712300.0,
+      "adj_land": 23934.0,
+      "adj_size": -81429,
+      "adj_age": 28370,
+      "adjusted_value": 1683175.0,
+      "gross_pct": 7.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 6,
+      "usable": 6
+    },
+    {
+      "tier": 2,
+      "found": 21,
+      "usable": 19
+    }
+  ],
+  "seconds": 0.08
+}

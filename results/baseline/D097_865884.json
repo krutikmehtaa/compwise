@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 865884,
+  "address": "18517  BANDELIER DR",
+  "hood_cd": "A8830",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    848425,
+    865837,
+    865842,
+    865845,
+    865848,
+    865861,
+    865864,
+    865869,
+    865876,
+    865878,
+    865889,
+    848410
+  ],
+  "market_value": 323030.0,
+  "median_adjusted": 329386.5,
+  "gap": -0.01967773890969879,
+  "comparison": [
+    {
+      "prop_id": 848425,
+      "market_value": 296166.0,
+      "adj_land": 424.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 296590.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 865837,
+      "market_value": 300412.0,
+      "adj_land": 1062.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 301474.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 865842,
+      "market_value": 295593.0,
+      "adj_land": 1062.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 296655.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 865845,
+      "market_value": 329131.0,
+      "adj_land": 1062.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 330193.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 865848,
+      "market_value": 329520.0,
+      "adj_land": 1062.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 330582.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 865861,
+      "market_value": 331256.0,
+      "adj_land": -1063.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 330193.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 865864,
+      "market_value": 297850.0,
+      "adj_land": -1063.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 296787.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 865869,
+      "market_value": 297501.0,
+      "adj_land": -1063.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 296438.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 865876,
+      "market_value": 331256.0,
+      "adj_land": -1063.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 330193.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 865878,
+      "market_value": 333770.0,
+      "adj_land": -3188.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 330582.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 865889,
+      "market_value": 341399.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 341399.0,
+      "gross_pct": 0.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 848410,
+      "market_value": 325954.0,
+      "adj_land": 424.0,
+      "adj_size": 0,
+      "adj_age": 2202,
+      "adjusted_value": 328580.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 333,
+      "usable": 333
+    }
+  ],
+  "seconds": 0.08
+}

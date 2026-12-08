@@ -1,0 +1,323 @@
+{
+  "subject_prop_id": 495389,
+  "address": "609  BRANDON WAY",
+  "hood_cd": "N2000",
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    495306,
+    495383,
+    773910,
+    495401,
+    495387,
+    495304,
+    495391,
+    521612,
+    495315,
+    375099,
+    856961,
+    495376
+  ],
+  "market_value": 3034770.0,
+  "median_adjusted": 2798981.5,
+  "gap": 0.07769567380724075,
+  "comparison": [
+    {
+      "prop_id": 495306,
+      "market_value": 3073117.0,
+      "adj_land": -34386.0,
+      "adj_size": 16466,
+      "adj_age": 0,
+      "adjusted_value": 3055197.0,
+      "gross_pct": 1.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495383,
+      "market_value": 2550000.0,
+      "adj_land": -46188.0,
+      "adj_size": 16897,
+      "adj_age": 0,
+      "adjusted_value": 2520709.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 773910,
+      "market_value": 2581910.0,
+      "adj_land": 125340.0,
+      "adj_size": -25699,
+      "adj_age": 0,
+      "adjusted_value": 2681551.0,
+      "gross_pct": 5.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495401,
+      "market_value": 2975000.0,
+      "adj_land": -128867.0,
+      "adj_size": -35084,
+      "adj_age": -57743,
+      "adjusted_value": 2753306.0,
+      "gross_pct": 7.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495387,
+      "market_value": 2560250.0,
+      "adj_land": -12937.0,
+      "adj_size": -31698,
+      "adj_age": -22895,
+      "adjusted_value": 2492720.0,
+      "gross_pct": 2.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495304,
+      "market_value": 3072116.0,
+      "adj_land": -38358.0,
+      "adj_size": -47087,
+      "adj_age": 0,
+      "adjusted_value": 2986671.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495391,
+      "market_value": 3007808.0,
+      "adj_land": -28371.0,
+      "adj_size": -46999,
+      "adj_age": 0,
+      "adjusted_value": 2932438.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 521612,
+      "market_value": 3189333.0,
+      "adj_land": -117498.0,
+      "adj_size": -61024,
+      "adj_age": 0,
+      "adjusted_value": 3010811.0,
+      "gross_pct": 5.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495315,
+      "market_value": 2823952.0,
+      "adj_land": 119768.0,
+      "adj_size": -68240,
+      "adj_age": -30823,
+      "adjusted_value": 2844657.0,
+      "gross_pct": 7.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 375099,
+      "market_value": 2629168.0,
+      "adj_land": 227.0,
+      "adj_size": -55716,
+      "adj_age": 24537,
+      "adjusted_value": 2598216.0,
+      "gross_pct": 3.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 856961,
+      "market_value": 2420000.0,
+      "adj_land": -102023.0,
+      "adj_size": 57516,
+      "adj_age": -18308,
+      "adjusted_value": 2357185.0,
+      "gross_pct": 7.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495376,
+      "market_value": 3201212.0,
+      "adj_land": -340.0,
+      "adj_size": -139772,
+      "adj_age": -17983,
+      "adjusted_value": 3043117.0,
+      "gross_pct": 4.9,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 28,
+      "usable": 14
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 14.67,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 495389,
+    "address": "609  BRANDON WAY",
+    "neighborhood": "N2000",
+    "living_area_sqft": 6022.0,
+    "year_built": 2004,
+    "tcad_market_value": 3034770.0,
+    "outcome": "case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 2798981.5,
+    "gap_pct": 7.8,
+    "comparables": [
+      {
+        "prop_id": 495306,
+        "market_value": 3073117.0,
+        "adj_land": -34386.0,
+        "adj_size": 16466,
+        "adj_age": 0,
+        "adjusted_value": 3055197.0,
+        "gross_pct": 1.7,
+        "flags": []
+      },
+      {
+        "prop_id": 495383,
+        "market_value": 2550000.0,
+        "adj_land": -46188.0,
+        "adj_size": 16897,
+        "adj_age": 0,
+        "adjusted_value": 2520709.0,
+        "gross_pct": 2.5,
+        "flags": []
+      },
+      {
+        "prop_id": 773910,
+        "market_value": 2581910.0,
+        "adj_land": 125340.0,
+        "adj_size": -25699,
+        "adj_age": 0,
+        "adjusted_value": 2681551.0,
+        "gross_pct": 5.8,
+        "flags": []
+      },
+      {
+        "prop_id": 495401,
+        "market_value": 2975000.0,
+        "adj_land": -128867.0,
+        "adj_size": -35084,
+        "adj_age": -57743,
+        "adjusted_value": 2753306.0,
+        "gross_pct": 7.5,
+        "flags": []
+      },
+      {
+        "prop_id": 495387,
+        "market_value": 2560250.0,
+        "adj_land": -12937.0,
+        "adj_size": -31698,
+        "adj_age": -22895,
+        "adjusted_value": 2492720.0,
+        "gross_pct": 2.6,
+        "flags": []
+      },
+      {
+        "prop_id": 495304,
+        "market_value": 3072116.0,
+        "adj_land": -38358.0,
+        "adj_size": -47087,
+        "adj_age": 0,
+        "adjusted_value": 2986671.0,
+        "gross_pct": 2.8,
+        "flags": []
+      },
+      {
+        "prop_id": 495391,
+        "market_value": 3007808.0,
+        "adj_land": -28371.0,
+        "adj_size": -46999,
+        "adj_age": 0,
+        "adjusted_value": 2932438.0,
+        "gross_pct": 2.5,
+        "flags": []
+      },
+      {
+        "prop_id": 521612,
+        "market_value": 3189333.0,
+        "adj_land": -117498.0,
+        "adj_size": -61024,
+        "adj_age": 0,
+        "adjusted_value": 3010811.0,
+        "gross_pct": 5.6,
+        "flags": []
+      },
+      {
+        "prop_id": 495315,
+        "market_value": 2823952.0,
+        "adj_land": 119768.0,
+        "adj_size": -68240,
+        "adj_age": -30823,
+        "adjusted_value": 2844657.0,
+        "gross_pct": 7.7,
+        "flags": []
+      },
+      {
+        "prop_id": 375099,
+        "market_value": 2629168.0,
+        "adj_land": 227.0,
+        "adj_size": -55716,
+        "adj_age": 24537,
+        "adjusted_value": 2598216.0,
+        "gross_pct": 3.1,
+        "flags": []
+      },
+      {
+        "prop_id": 856961,
+        "market_value": 2420000.0,
+        "adj_land": -102023.0,
+        "adj_size": 57516,
+        "adj_age": -18308,
+        "adjusted_value": 2357185.0,
+        "gross_pct": 7.3,
+        "flags": []
+      },
+      {
+        "prop_id": 495376,
+        "market_value": 3201212.0,
+        "adj_land": -340.0,
+        "adj_size": -139772,
+        "adj_age": -17983,
+        "adjusted_value": 3043117.0,
+        "gross_pct": 4.9,
+        "flags": []
+      }
+    ],
+    "sensitivity": {
+      "reruns": 14,
+      "pct_keeping_5pct_gap": 100,
+      "lowest_gap_pct": 6.3
+    }
+  },
+  "summary": "From 2026 TCAD records, the subject property at 609 BRANDON WAY (Property ID 495389) has tcad_market_value of 3034770.0. The median_adjusted_value is 2798981.5, and the gap_pct is 7.8%, indicating the home's value is out of line with similar homes. Comparables used include Property IDs 495306, 495383, and 773910 with adjusted_value of 3055197.0, 2520709.0, and 2681551.0 respectively. These adjusted values show variation among nearby homes, with the subject\u2019s value higher than some and lower than others; the gap remains notable. These figures come from 2026 TCAD records. The case outcome is that the home's value is out of line with similar homes. The comparison supports the conclusion given the alignment of the median_adjusted_value and the documented gap. Property IDs 495306, 495383, and 773910 are highlighted as representative comparables in this evaluation.",
+  "summary_outcome": "case",
+  "model_calls": 1,
+  "input_tokens": 1191,
+  "output_tokens": 2266
+}

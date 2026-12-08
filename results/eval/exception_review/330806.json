@@ -1,0 +1,186 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 330806,
+  "address": "3208  CENTRALIA CV",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "case",
+      "reason": null,
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "case",
+      "reason": null,
+      "tier": 1
+    }
+  ],
+  "queue": [],
+  "decisions": {},
+  "trace": [],
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    330643,
+    328815,
+    324286,
+    328799,
+    575914,
+    328802,
+    330610,
+    334046,
+    324323,
+    330939,
+    334019,
+    329355
+  ],
+  "comparison": [
+    {
+      "prop_id": 330643,
+      "market_value": 331266.0,
+      "adj_land": 2730.0,
+      "adj_size": 259,
+      "adj_age": -3286,
+      "adjusted_value": 330969.0,
+      "gross_pct": 1.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 328815,
+      "market_value": 341971.0,
+      "adj_land": 2551.0,
+      "adj_size": -282,
+      "adj_age": 6003,
+      "adjusted_value": 350243.0,
+      "gross_pct": 2.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 324286,
+      "market_value": 368106.0,
+      "adj_land": 3883.0,
+      "adj_size": -577,
+      "adj_age": 0,
+      "adjusted_value": 371412.0,
+      "gross_pct": 1.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 328799,
+      "market_value": 375704.0,
+      "adj_land": 2273.0,
+      "adj_size": 605,
+      "adj_age": 7676,
+      "adjusted_value": 386258.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 575914,
+      "market_value": 326000.0,
+      "adj_land": 3841.0,
+      "adj_size": -1065,
+      "adj_age": -1054,
+      "adjusted_value": 327722.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 328802,
+      "market_value": 349588.0,
+      "adj_land": -13863.0,
+      "adj_size": -2059,
+      "adj_age": 4450,
+      "adjusted_value": 338116.0,
+      "gross_pct": 5.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330610,
+      "market_value": 322000.0,
+      "adj_land": 4542.0,
+      "adj_size": 2128,
+      "adj_age": -3062,
+      "adjusted_value": 325608.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 334046,
+      "market_value": 348752.0,
+      "adj_land": 1592.0,
+      "adj_size": 2728,
+      "adj_age": -2518,
+      "adjusted_value": 350554.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324323,
+      "market_value": 325000.0,
+      "adj_land": -1454.0,
+      "adj_size": -2132,
+      "adj_age": -991,
+      "adjusted_value": 320423.0,
+      "gross_pct": 1.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330939,
+      "market_value": 312000.0,
+      "adj_land": 6633.0,
+      "adj_size": 2897,
+      "adj_age": -942,
+      "adjusted_value": 320588.0,
+      "gross_pct": 3.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 334019,
+      "market_value": 302567.0,
+      "adj_land": 3813.0,
+      "adj_size": 2657,
+      "adj_age": -819,
+      "adjusted_value": 308218.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 329355,
+      "market_value": 367208.0,
+      "adj_land": 3310.0,
+      "adj_size": 5229,
+      "adj_age": 1461,
+      "adjusted_value": 377208.0,
+      "gross_pct": 2.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 334542.5,
+  "gap": 0.09961513100348535,
+  "market_value": 371555.0,
+  "sensitivity_ran": true,
+  "overrides": [],
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.63
+}

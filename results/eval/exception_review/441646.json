@@ -1,0 +1,488 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 441646,
+  "address": "13104  NORTH RIDGE CIR",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 3
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 3
+    }
+  ],
+  "queue": [
+    441729,
+    441662,
+    187002,
+    441660,
+    186999,
+    186975,
+    186986,
+    441720
+  ],
+  "decisions": {
+    "441729": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 236,052 sqft (over 2x subject's 66,211) and overall living area 3,993 sqft within a single-family dwelling; this candidate is not comparable due to oversized parcel.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "186986": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Large lot: 308,971 sqft (about 7.1 acres), more than 2x subject\u2019s lot. Property is a 1-family dwelling with two floors; pool present but irrelevant to comparability. Excluded as a usable comp due to oversized parcel.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "186999": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 206,039 sqft (about 4.73 acres) far larger than subject's 66,211 sqft; property is a 1-family dwelling with multiple floors; not comparable due to oversized parcel.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "441720": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 336,283 sqft (~7.7 acres) significantly larger than subject\u2019s 66,211 sqft; improvements show a modern 1-family dwelling with 2 floors, large HVAC, and amenities; excluded as a usable comp due to oversized parcel.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "187002": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 646,082 sqft (~14.8 acres) far larger than subject\u2019s 66,211 sqft; improved dwelling is modern with 2 floors and amenities; not usable as a comp due to oversized parcel.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "441660": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 171,191 sqft (about 3.93 acres) more than 2x subject\u2019s; dwelling is a 1FAM with two floors and garages; not a usable comp due to oversized parcel.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "441662": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Second living unit present: ADU/Poolhouse (1st floor 260 sq ft; 2nd floor 0? Actually ADU building adds a separate living space). Also a large primary dwelling (4187 sq ft) with 2019 addition; not a usable comp due to multiple living units.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6",
+        "R7"
+      ]
+    },
+    "186975": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Second living unit present (n_second_units = 1) with a separate structure and storage; not a pure single-family comparable.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6",
+        "R7"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441729
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441729,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 236,052 sqft (over 2x subject's 66,211) and overall living area 3,993 sqft within a single-family dwelling; this candidate is not comparable due to oversized parcel."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 186986
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 186986
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 186986,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Large lot: 308,971 sqft (about 7.1 acres), more than 2x subject\u2019s lot. Property is a 1-family dwelling with two floors; pool present but irrelevant to comparability. Excluded as a usable comp due to oversized parcel."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 186999
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 186999
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 186999,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 206,039 sqft (about 4.73 acres) far larger than subject's 66,211 sqft; property is a 1-family dwelling with multiple floors; not comparable due to oversized parcel."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441720
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441720
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441720,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 336,283 sqft (~7.7 acres) significantly larger than subject\u2019s 66,211 sqft; improvements show a modern 1-family dwelling with 2 floors, large HVAC, and amenities; excluded as a usable comp due to oversized parcel."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 187002
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 187002
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 187002,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 646,082 sqft (~14.8 acres) far larger than subject\u2019s 66,211 sqft; improved dwelling is modern with 2 floors and amenities; not usable as a comp due to oversized parcel."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441660
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441660
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441660,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 171,191 sqft (about 3.93 acres) more than 2x subject\u2019s; dwelling is a 1FAM with two floors and garages; not a usable comp due to oversized parcel."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441662
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441662
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441662,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Second living unit present: ADU/Poolhouse (1st floor 260 sq ft; 2nd floor 0? Actually ADU building adds a separate living space). Also a large primary dwelling (4187 sq ft) with 2019 addition; not a usable comp due to multiple living units."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 186975
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 186975
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 186975,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Second living unit present (n_second_units = 1) with a separate structure and storage; not a pure single-family comparable."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 3,
+  "comps": [
+    186942,
+    186944,
+    182148,
+    524792,
+    441668,
+    441658,
+    524793,
+    441670,
+    441671,
+    441635,
+    441626,
+    441645
+  ],
+  "comparison": [
+    {
+      "prop_id": 186942,
+      "market_value": 1309812.0,
+      "adj_land": -40755.0,
+      "adj_size": 10755,
+      "adj_age": -168744,
+      "adjusted_value": 1111068.0,
+      "gross_pct": 16.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 186944,
+      "market_value": 960645.0,
+      "adj_land": -45575.0,
+      "adj_size": 47940,
+      "adj_age": 53968,
+      "adjusted_value": 1016978.0,
+      "gross_pct": 15.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 182148,
+      "market_value": 837900.0,
+      "adj_land": -66534.0,
+      "adj_size": 64582,
+      "adj_age": 12545,
+      "adjusted_value": 848493.0,
+      "gross_pct": 17.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 524792,
+      "market_value": 1023000.0,
+      "adj_land": -237257.0,
+      "adj_size": 78965,
+      "adj_age": 25666,
+      "adjusted_value": 890374.0,
+      "gross_pct": 33.4,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441668,
+      "market_value": 760000.0,
+      "adj_land": -75287.0,
+      "adj_size": 68045,
+      "adj_age": 43249,
+      "adjusted_value": 796007.0,
+      "gross_pct": 24.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441658,
+      "market_value": 912177.0,
+      "adj_land": -62428.0,
+      "adj_size": 106127,
+      "adj_age": 91735,
+      "adjusted_value": 1047611.0,
+      "gross_pct": 28.5,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 524793,
+      "market_value": 1178554.0,
+      "adj_land": -242047.0,
+      "adj_size": 119305,
+      "adj_age": 39621,
+      "adjusted_value": 1095433.0,
+      "gross_pct": 34.0,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441670,
+      "market_value": 938470.0,
+      "adj_land": -71968.0,
+      "adj_size": 109235,
+      "adj_age": 72241,
+      "adjusted_value": 1047978.0,
+      "gross_pct": 27.0,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441671,
+      "market_value": 1126436.0,
+      "adj_land": -45508.0,
+      "adj_size": -125436,
+      "adj_age": 93683,
+      "adjusted_value": 1049175.0,
+      "gross_pct": 23.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441635,
+      "market_value": 962896.0,
+      "adj_land": -8635.0,
+      "adj_size": 152491,
+      "adj_age": 32407,
+      "adjusted_value": 1139159.0,
+      "gross_pct": 20.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441626,
+      "market_value": 1112602.0,
+      "adj_land": -136531.0,
+      "adj_size": 156885,
+      "adj_age": 108157,
+      "adjusted_value": 1241113.0,
+      "gross_pct": 36.1,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441645,
+      "market_value": 642000.0,
+      "adj_land": 19680.0,
+      "adj_size": 150746,
+      "adj_age": 62110,
+      "adjusted_value": 874536.0,
+      "gross_pct": 36.2,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 1047794.5,
+  "gap": -0.009023770637042287,
+  "market_value": 1038424.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 24,
+  "input_tokens": 285885,
+  "output_tokens": 5700,
+  "seconds": 55.76
+}

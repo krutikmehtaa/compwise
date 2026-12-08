@@ -1,0 +1,189 @@
+{
+  "subject_prop_id": 762729,
+  "address": "10715  TRAILS END RD",
+  "hood_cd": "T2100",
+  "outcome": "case",
+  "reason": null,
+  "tier": 3,
+  "comps": [
+    441627,
+    186998,
+    186962,
+    441661,
+    441643,
+    186970,
+    186941,
+    187000,
+    186951,
+    441631
+  ],
+  "market_value": 932394.0,
+  "median_adjusted": 864794.5,
+  "gap": 0.07250100279495578,
+  "comparison": [
+    {
+      "prop_id": 441627,
+      "market_value": 726272.0,
+      "adj_land": -34885.0,
+      "adj_size": -602,
+      "adj_other": 142767,
+      "adjusted_value": 833552.0,
+      "gross_pct": 24.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 186998,
+      "market_value": 789071.0,
+      "adj_land": -53953.0,
+      "adj_size": -1969,
+      "adj_other": 92117,
+      "adjusted_value": 825266.0,
+      "gross_pct": 18.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 186962,
+      "market_value": 781163.0,
+      "adj_land": -60779.0,
+      "adj_size": 9057,
+      "adj_other": 73028,
+      "adjusted_value": 802469.0,
+      "gross_pct": 18.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441661,
+      "market_value": 843569.0,
+      "adj_land": -54826.0,
+      "adj_size": -12851,
+      "adj_other": 142767,
+      "adjusted_value": 918659.0,
+      "gross_pct": 24.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441643,
+      "market_value": 714029.0,
+      "adj_land": 33563.0,
+      "adj_size": -19191,
+      "adj_other": 129031,
+      "adjusted_value": 857432.0,
+      "gross_pct": 25.5,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186970,
+      "market_value": 895007.0,
+      "adj_land": -83234.0,
+      "adj_size": -31467,
+      "adj_other": 142767,
+      "adjusted_value": 923073.0,
+      "gross_pct": 28.8,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186941,
+      "market_value": 939901.0,
+      "adj_land": 14242.0,
+      "adj_size": -39318,
+      "adj_other": 107555,
+      "adjusted_value": 1022380.0,
+      "gross_pct": 17.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441637,
+      "market_value": 572345.0,
+      "adj_land": 135574.0,
+      "adj_size": -31915,
+      "adj_other": 131486,
+      "adjusted_value": 807490.0,
+      "gross_pct": 52.2,
+      "flags": [
+        "F2"
+      ],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 441636,
+      "market_value": 545000.0,
+      "adj_land": 135574.0,
+      "adj_size": -31468,
+      "adj_other": 135847,
+      "adjusted_value": 784953.0,
+      "gross_pct": 55.6,
+      "flags": [],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 187000,
+      "market_value": 659000.0,
+      "adj_land": -40941.0,
+      "adj_size": -28307,
+      "adj_other": 96225,
+      "adjusted_value": 685977.0,
+      "gross_pct": 25.1,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186951,
+      "market_value": 911415.0,
+      "adj_land": 16018.0,
+      "adj_size": -55914,
+      "adj_other": 69203,
+      "adjusted_value": 940722.0,
+      "gross_pct": 15.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441631,
+      "market_value": 786037.0,
+      "adj_land": 86190.0,
+      "adj_size": -56453,
+      "adj_other": 56383,
+      "adjusted_value": 872157.0,
+      "gross_pct": 25.3,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 0,
+      "usable": 0
+    },
+    {
+      "tier": 2,
+      "found": 4,
+      "usable": 2
+    },
+    {
+      "tier": 3,
+      "found": 19,
+      "usable": 14
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 0.7
+}

@@ -1,0 +1,439 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 441631,
+  "address": "12810  TRAILS END RD",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "case",
+      "reason": null,
+      "tier": 2
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "case",
+      "reason": null,
+      "tier": 2
+    }
+  ],
+  "queue": [
+    441619,
+    441617,
+    186978,
+    441638,
+    441607,
+    187000,
+    441612,
+    182143
+  ],
+  "decisions": {
+    "441619": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "441619: Lot size 237,838 sqft (5.46 acres) is about 3.44x subject's 69,129 sqft; living area 2,313 sqft; 1-family dwelling; no second unit; R7 applies due to oversized lot.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "441617": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "441617: Lot size 138,521 sqft (~3.18 acres) equals about 2.0x subject; but exact ratio is ~2.003x; qualifies as R7 (lot more than 2x subject). Living area 2,356 sqft; 1 family; no second unit; has attached garage.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "186978": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "186978: Lot size 163,742 sqft (~3.76 acres) is ~2.37x subject's 69,129 sqft; living area 2,357 sqft; 1-family dwelling; no second unit; R7 applies due to oversized lot.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "441638": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "441638: Two distinct living spaces on the property (two 1-family dwelling segments: 1993 main house and 2017 addition) indicating a second dwelling unit; lot size is 113,256 sqft (~1.64x subject), but R6 applies due to second living unit.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    },
+    "441607": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "441607: Lot size 168,142 sqft (~3.86 acres? wait 168k is 3.86 acres). That's about 2.43x subject's lot; R7. Living area 2,372 sqft; 1-family dwelling; has pool.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "441612": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "441612: Lot size 243,500 sqft (~5.59 acres) is 3.52x subject; R7 applies; dwelling is 2,200 sqft living area.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "187000": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "187000: Lot size 169,361 sqft (~3.89 acres) is ~2.45x subject; 1-family dwelling; has pool.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "182143": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "182143: Lot size 880,870 sqft (~20.2 acres) is ~12.8x subject; living area 2,128 sqft; 1-family dwelling; but vastly oversized lot.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441619
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441619
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441617
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441617
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 186978
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 186978
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441638
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441638
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441607
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441607
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 187000
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 187000
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441612
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441612
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 182143
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 182143
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441619,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "441619: Lot size 237,838 sqft (5.46 acres) is about 3.44x subject's 69,129 sqft; living area 2,313 sqft; 1-family dwelling; no second unit; R7 applies due to oversized lot."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441617,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "441617: Lot size 138,521 sqft (~3.18 acres) equals about 2.0x subject; but exact ratio is ~2.003x; qualifies as R7 (lot more than 2x subject). Living area 2,356 sqft; 1 family; no second unit; has attached garage."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 186978,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "186978: Lot size 163,742 sqft (~3.76 acres) is ~2.37x subject's 69,129 sqft; living area 2,357 sqft; 1-family dwelling; no second unit; R7 applies due to oversized lot."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441638,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "441638: Two distinct living spaces on the property (two 1-family dwelling segments: 1993 main house and 2017 addition) indicating a second dwelling unit; lot size is 113,256 sqft (~1.64x subject), but R6 applies due to second living unit."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441607,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "441607: Lot size 168,142 sqft (~3.86 acres? wait 168k is 3.86 acres). That's about 2.43x subject's lot; R7. Living area 2,372 sqft; 1-family dwelling; has pool."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441612,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "441612: Lot size 243,500 sqft (~5.59 acres) is 3.52x subject; R7 applies; dwelling is 2,200 sqft living area."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 187000,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "187000: Lot size 169,361 sqft (~3.89 acres) is ~2.45x subject; 1-family dwelling; has pool."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 182143,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "182143: Lot size 880,870 sqft (~20.2 acres) is ~12.8x subject; living area 2,128 sqft; 1-family dwelling; but vastly oversized lot."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "case",
+  "reason": null,
+  "tier": 2,
+  "comps": [
+    441616,
+    441614,
+    441636,
+    441637,
+    441672,
+    441633,
+    441659,
+    441643
+  ],
+  "comparison": [
+    {
+      "prop_id": 441616,
+      "market_value": 790353.0,
+      "adj_land": -75832.0,
+      "adj_size": -11105,
+      "adj_age": 16954,
+      "adjusted_value": 720370.0,
+      "gross_pct": 13.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441614,
+      "market_value": 841974.0,
+      "adj_land": -98360.0,
+      "adj_size": -15385,
+      "adj_age": 35654,
+      "adjusted_value": 763883.0,
+      "gross_pct": 17.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441636,
+      "market_value": 545000.0,
+      "adj_land": 49384.0,
+      "adj_size": 19427,
+      "adj_age": -4450,
+      "adjusted_value": 609361.0,
+      "gross_pct": 13.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441637,
+      "market_value": 572345.0,
+      "adj_land": 49384.0,
+      "adj_size": 24234,
+      "adj_age": 4723,
+      "adjusted_value": 650686.0,
+      "gross_pct": 13.7,
+      "flags": [
+        "F2",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441672,
+      "market_value": 720428.0,
+      "adj_land": 12289.0,
+      "adj_size": 37320,
+      "adj_age": 23333,
+      "adjusted_value": 793370.0,
+      "gross_pct": 10.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441633,
+      "market_value": 635000.0,
+      "adj_land": -782.0,
+      "adj_size": -40467,
+      "adj_age": -29090,
+      "adjusted_value": 564661.0,
+      "gross_pct": 11.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441659,
+      "market_value": 733267.0,
+      "adj_land": 46425.0,
+      "adj_size": -54449,
+      "adj_age": -50425,
+      "adjusted_value": 674818.0,
+      "gross_pct": 20.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441643,
+      "market_value": 714029.0,
+      "adj_land": -52627.0,
+      "adj_size": 63720,
+      "adj_age": 5120,
+      "adjusted_value": 730242.0,
+      "gross_pct": 17.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 697594.0,
+  "gap": 0.11251760413313877,
+  "market_value": 786037.0,
+  "sensitivity_ran": true,
+  "overrides": [],
+  "model_calls": 25,
+  "input_tokens": 292889,
+  "output_tokens": 5368,
+  "seconds": 48.14
+}

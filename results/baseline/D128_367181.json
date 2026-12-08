@@ -1,0 +1,189 @@
+{
+  "subject_prop_id": 367181,
+  "address": "5701  MIRAMONTE DR",
+  "hood_cd": "U0314",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    156303,
+    375828,
+    439646,
+    160757,
+    158588,
+    158374,
+    158273,
+    439648,
+    439654,
+    367100,
+    367156,
+    367178
+  ],
+  "market_value": 730802.0,
+  "median_adjusted": 777728.0,
+  "gap": -0.0642116469303587,
+  "comparison": [
+    {
+      "prop_id": 156303,
+      "market_value": 765880.0,
+      "adj_land": 27844.0,
+      "adj_size": -810,
+      "adj_age": 16166,
+      "adjusted_value": 809080.0,
+      "gross_pct": 5.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 375828,
+      "market_value": 791838.0,
+      "adj_land": 13812.0,
+      "adj_size": -1676,
+      "adj_age": 3352,
+      "adjusted_value": 807326.0,
+      "gross_pct": 2.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 439646,
+      "market_value": 765086.0,
+      "adj_land": 52239.0,
+      "adj_size": -2917,
+      "adj_age": -10408,
+      "adjusted_value": 804000.0,
+      "gross_pct": 8.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 160757,
+      "market_value": 692593.0,
+      "adj_land": 22020.0,
+      "adj_size": -2993,
+      "adj_age": 7326,
+      "adjusted_value": 718946.0,
+      "gross_pct": 4.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 158588,
+      "market_value": 725135.0,
+      "adj_land": 18960.0,
+      "adj_size": 3570,
+      "adj_age": 10948,
+      "adjusted_value": 758613.0,
+      "gross_pct": 4.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 158374,
+      "market_value": 701532.0,
+      "adj_land": -6276.0,
+      "adj_size": 3078,
+      "adj_age": 2249,
+      "adjusted_value": 700583.0,
+      "gross_pct": 1.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 158273,
+      "market_value": 838824.0,
+      "adj_land": -33567.0,
+      "adj_size": 4909,
+      "adj_age": -13394,
+      "adjusted_value": 796772.0,
+      "gross_pct": 6.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 439648,
+      "market_value": 682995.0,
+      "adj_land": 77049.0,
+      "adj_size": 4433,
+      "adj_age": -5793,
+      "adjusted_value": 758684.0,
+      "gross_pct": 12.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 439654,
+      "market_value": 716521.0,
+      "adj_land": -576.0,
+      "adj_size": 6166,
+      "adj_age": -12277,
+      "adjusted_value": 709834.0,
+      "gross_pct": 2.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 367100,
+      "market_value": 745076.0,
+      "adj_land": -24480.0,
+      "adj_size": -6431,
+      "adj_age": -2502,
+      "adjusted_value": 711663.0,
+      "gross_pct": 4.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 367156,
+      "market_value": 776605.0,
+      "adj_land": 10008.0,
+      "adj_size": 9830,
+      "adj_age": 3162,
+      "adjusted_value": 799605.0,
+      "gross_pct": 3.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 367178,
+      "market_value": 746205.0,
+      "adj_land": 34680.0,
+      "adj_size": 10692,
+      "adj_age": 6210,
+      "adjusted_value": 797787.0,
+      "gross_pct": 6.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 49,
+      "usable": 48
+    }
+  ],
+  "seconds": 0.07
+}

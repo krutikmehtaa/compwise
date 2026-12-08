@@ -1,0 +1,171 @@
+{
+  "subject_prop_id": 235361,
+  "address": "7603  DELAFIELD LN",
+  "hood_cd": "Y7000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    230029,
+    233893,
+    235159,
+    233905,
+    234052,
+    235235,
+    235259,
+    233929,
+    228950,
+    233901,
+    233904,
+    230137
+  ],
+  "market_value": 378117.0,
+  "median_adjusted": 364382.5,
+  "gap": 0.036323413123451206,
+  "comparison": [
+    {
+      "prop_id": 230029,
+      "market_value": 362627.0,
+      "adj_land": 14109.0,
+      "adj_size": 0,
+      "adj_age": 2493,
+      "adjusted_value": 379229.0,
+      "gross_pct": 4.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233893,
+      "market_value": 360466.0,
+      "adj_land": 6504.0,
+      "adj_size": 284,
+      "adj_age": -1149,
+      "adjusted_value": 366105.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235159,
+      "market_value": 362719.0,
+      "adj_land": 6927.0,
+      "adj_size": 388,
+      "adj_age": 1176,
+      "adjusted_value": 371210.0,
+      "gross_pct": 2.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233905,
+      "market_value": 336656.0,
+      "adj_land": 5413.0,
+      "adj_size": 297,
+      "adj_age": -2700,
+      "adjusted_value": 339666.0,
+      "gross_pct": 2.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 234052,
+      "market_value": 294041.0,
+      "adj_land": 31808.0,
+      "adj_size": 243,
+      "adj_age": -2951,
+      "adjusted_value": 323141.0,
+      "gross_pct": 11.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235235,
+      "market_value": 371909.0,
+      "adj_land": -2013.0,
+      "adj_size": 682,
+      "adj_age": 2356,
+      "adjusted_value": 372934.0,
+      "gross_pct": 1.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235259,
+      "market_value": 360079.0,
+      "adj_land": -2652.0,
+      "adj_size": 698,
+      "adj_age": -3161,
+      "adjusted_value": 354964.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233929,
+      "market_value": 285349.0,
+      "adj_land": 43033.0,
+      "adj_size": -561,
+      "adj_age": -3052,
+      "adjusted_value": 324769.0,
+      "gross_pct": 16.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 228950,
+      "market_value": 327561.0,
+      "adj_land": 41901.0,
+      "adj_size": -1336,
+      "adj_age": 1174,
+      "adjusted_value": 369300.0,
+      "gross_pct": 13.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233901,
+      "market_value": 354082.0,
+      "adj_land": 10453.0,
+      "adj_size": 1499,
+      "adj_age": -3374,
+      "adjusted_value": 362660.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233904,
+      "market_value": 367333.0,
+      "adj_land": 16260.0,
+      "adj_size": 1754,
+      "adj_age": -3946,
+      "adjusted_value": 381401.0,
+      "gross_pct": 6.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 230137,
+      "market_value": 352768.0,
+      "adj_land": 11057.0,
+      "adj_size": 1490,
+      "adj_age": -4470,
+      "adjusted_value": 360845.0,
+      "gross_pct": 4.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 97,
+      "usable": 89
+    }
+  ],
+  "seconds": 0.07
+}

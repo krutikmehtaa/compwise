@@ -1,0 +1,199 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 513928,
+  "address": "2001  SPYGLASS HILL",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "abstain",
+      "reason": "A3",
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "abstain",
+      "reason": "A3",
+      "tier": 1
+    }
+  ],
+  "queue": [],
+  "decisions": {},
+  "trace": [],
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    513880,
+    513864,
+    514015,
+    534599,
+    513961,
+    534574,
+    513955,
+    534594,
+    534575,
+    513942,
+    513996,
+    513997
+  ],
+  "comparison": [
+    {
+      "prop_id": 513880,
+      "market_value": 840948.0,
+      "adj_land": -124104.0,
+      "adj_size": -2197,
+      "adj_age": 0,
+      "adjusted_value": 714647.0,
+      "gross_pct": 15.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513864,
+      "market_value": 757189.0,
+      "adj_land": 34848.0,
+      "adj_size": 3295,
+      "adj_age": 12973,
+      "adjusted_value": 808305.0,
+      "gross_pct": 6.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 514015,
+      "market_value": 1108590.0,
+      "adj_land": -288221.0,
+      "adj_size": 5692,
+      "adj_age": -4608,
+      "adjusted_value": 821453.0,
+      "gross_pct": 26.9,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534599,
+      "market_value": 731116.0,
+      "adj_land": 79555.0,
+      "adj_size": 9661,
+      "adj_age": -4511,
+      "adjusted_value": 815821.0,
+      "gross_pct": 12.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513961,
+      "market_value": 762006.0,
+      "adj_land": 65179.0,
+      "adj_size": 10350,
+      "adj_age": 14027,
+      "adjusted_value": 851562.0,
+      "gross_pct": 11.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534574,
+      "market_value": 870089.0,
+      "adj_land": 9050.0,
+      "adj_size": -13567,
+      "adj_age": 0,
+      "adjusted_value": 865572.0,
+      "gross_pct": 2.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513955,
+      "market_value": 715744.0,
+      "adj_land": 62566.0,
+      "adj_size": 12450,
+      "adj_age": 12561,
+      "adjusted_value": 803321.0,
+      "gross_pct": 12.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534594,
+      "market_value": 680192.0,
+      "adj_land": 60082.0,
+      "adj_size": -10869,
+      "adj_age": -7613,
+      "adjusted_value": 721792.0,
+      "gross_pct": 11.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534575,
+      "market_value": 684287.0,
+      "adj_land": 55865.0,
+      "adj_size": -11666,
+      "adj_age": -3805,
+      "adjusted_value": 724681.0,
+      "gross_pct": 10.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513942,
+      "market_value": 967426.0,
+      "adj_land": -220530.0,
+      "adj_size": -13120,
+      "adj_age": -3873,
+      "adjusted_value": 729903.0,
+      "gross_pct": 24.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513996,
+      "market_value": 897743.0,
+      "adj_land": -189273.0,
+      "adj_size": -12042,
+      "adj_age": 0,
+      "adjusted_value": 696428.0,
+      "gross_pct": 22.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513997,
+      "market_value": 978206.0,
+      "adj_land": -289855.0,
+      "adj_size": -11347,
+      "adj_age": 6575,
+      "adjusted_value": 683579.0,
+      "gross_pct": 31.5,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 766612.0,
+  "gap": 0.0014965594761911585,
+  "market_value": 767761.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.43
+}

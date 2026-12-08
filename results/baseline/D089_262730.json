@@ -1,0 +1,173 @@
+{
+  "subject_prop_id": 262730,
+  "address": "1215  OAK SHADOWS CIR",
+  "hood_cd": "W4000P",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    502942,
+    503080,
+    501597,
+    503079,
+    262781,
+    501563,
+    502890,
+    503067,
+    501587,
+    502785,
+    264875,
+    503020
+  ],
+  "market_value": 412624.0,
+  "median_adjusted": 474869.0,
+  "gap": -0.1508516227849083,
+  "comparison": [
+    {
+      "prop_id": 502942,
+      "market_value": 438748.0,
+      "adj_land": 26163.0,
+      "adj_size": 174,
+      "adj_age": 12145,
+      "adjusted_value": 477230.0,
+      "gross_pct": 8.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 503080,
+      "market_value": 449979.0,
+      "adj_land": 17962.0,
+      "adj_size": 175,
+      "adj_age": 15333,
+      "adjusted_value": 483449.0,
+      "gross_pct": 7.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 501597,
+      "market_value": 485720.0,
+      "adj_land": -5351.0,
+      "adj_size": -910,
+      "adj_age": 15955,
+      "adjusted_value": 495414.0,
+      "gross_pct": 4.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 503079,
+      "market_value": 389692.0,
+      "adj_land": 25826.0,
+      "adj_size": -869,
+      "adj_age": 12712,
+      "adjusted_value": 427361.0,
+      "gross_pct": 10.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 262781,
+      "market_value": 458156.0,
+      "adj_land": 26257.0,
+      "adj_size": 1298,
+      "adj_age": 0,
+      "adjusted_value": 485711.0,
+      "gross_pct": 6.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 501563,
+      "market_value": 437573.0,
+      "adj_land": 28990.0,
+      "adj_size": -1217,
+      "adj_age": 3053,
+      "adjusted_value": 468399.0,
+      "gross_pct": 7.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 502890,
+      "market_value": 430808.0,
+      "adj_land": 29207.0,
+      "adj_size": -1360,
+      "adj_age": -14937,
+      "adjusted_value": 443718.0,
+      "gross_pct": 10.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 503067,
+      "market_value": 446002.0,
+      "adj_land": 18948.0,
+      "adj_size": 1395,
+      "adj_age": 15184,
+      "adjusted_value": 481529.0,
+      "gross_pct": 8.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 501587,
+      "market_value": 439176.0,
+      "adj_land": 28769.0,
+      "adj_size": -1570,
+      "adj_age": 6133,
+      "adjusted_value": 472508.0,
+      "gross_pct": 8.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 502785,
+      "market_value": 480938.0,
+      "adj_land": 28863.0,
+      "adj_size": -1784,
+      "adj_age": -13941,
+      "adjusted_value": 494076.0,
+      "gross_pct": 9.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 264875,
+      "market_value": 393716.0,
+      "adj_land": 26395.0,
+      "adj_size": 1488,
+      "adj_age": -10353,
+      "adjusted_value": 411246.0,
+      "gross_pct": 9.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 503020,
+      "market_value": 440335.0,
+      "adj_land": 20197.0,
+      "adj_size": 1894,
+      "adj_age": -14963,
+      "adjusted_value": 447463.0,
+      "gross_pct": 8.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 137,
+      "usable": 137
+    }
+  ],
+  "seconds": 0.07
+}

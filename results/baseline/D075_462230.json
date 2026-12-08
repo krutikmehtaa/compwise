@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 462230,
+  "address": "4300  CUMBRIA LN",
+  "hood_cd": "V0219",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    462213,
+    462234,
+    478568,
+    505099,
+    462051,
+    478570,
+    268442,
+    268463,
+    504834,
+    462067,
+    478596,
+    268466
+  ],
+  "market_value": 585619.0,
+  "median_adjusted": 582994.5,
+  "gap": 0.0044815827355328295,
+  "comparison": [
+    {
+      "prop_id": 462213,
+      "market_value": 600144.0,
+      "adj_land": -6494.0,
+      "adj_size": -322,
+      "adj_age": 0,
+      "adjusted_value": 593328.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 462234,
+      "market_value": 577807.0,
+      "adj_land": 3593.0,
+      "adj_size": -1695,
+      "adj_age": 0,
+      "adjusted_value": 579705.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 478568,
+      "market_value": 584860.0,
+      "adj_land": 4241.0,
+      "adj_size": -2363,
+      "adj_age": 3207,
+      "adjusted_value": 589945.0,
+      "gross_pct": 1.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 505099,
+      "market_value": 519063.0,
+      "adj_land": 10083.0,
+      "adj_size": -2555,
+      "adj_age": 13039,
+      "adjusted_value": 539630.0,
+      "gross_pct": 4.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 462051,
+      "market_value": 565000.0,
+      "adj_land": -32473.0,
+      "adj_size": 2907,
+      "adj_age": 5283,
+      "adjusted_value": 540717.0,
+      "gross_pct": 7.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 478570,
+      "market_value": 610391.0,
+      "adj_land": 5702.0,
+      "adj_size": 4532,
+      "adj_age": 3477,
+      "adjusted_value": 624102.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 268442,
+      "market_value": 560827.0,
+      "adj_land": -7486.0,
+      "adj_size": -3757,
+      "adj_age": 0,
+      "adjusted_value": 549584.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 268463,
+      "market_value": 624854.0,
+      "adj_land": -29276.0,
+      "adj_size": -4786,
+      "adj_age": 3272,
+      "adjusted_value": 594064.0,
+      "gross_pct": 6.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 504834,
+      "market_value": 598153.0,
+      "adj_land": -1004.0,
+      "adj_size": -4809,
+      "adj_age": 9863,
+      "adjusted_value": 602203.0,
+      "gross_pct": 2.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 462067,
+      "market_value": 505996.0,
+      "adj_land": 3629.0,
+      "adj_size": 5245,
+      "adj_age": 4825,
+      "adjusted_value": 519695.0,
+      "gross_pct": 2.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 478596,
+      "market_value": 514701.0,
+      "adj_land": 8295.0,
+      "adj_size": -5425,
+      "adj_age": 7639,
+      "adjusted_value": 525210.0,
+      "gross_pct": 4.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 268466,
+      "market_value": 581758.0,
+      "adj_land": -7414.0,
+      "adj_size": 8880,
+      "adj_age": 3060,
+      "adjusted_value": 586284.0,
+      "gross_pct": 3.3,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 70,
+      "usable": 66
+    }
+  ],
+  "seconds": 0.07
+}

@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 462943,
+  "address": "15511  EMMALEIGHS LN",
+  "hood_cd": "A1800",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    462938,
+    462948,
+    462956,
+    462971,
+    462983,
+    463100,
+    481152,
+    481153,
+    481182,
+    481190,
+    481194,
+    481413
+  ],
+  "market_value": 304206.0,
+  "median_adjusted": 305214.0,
+  "gap": -0.0033135441115559852,
+  "comparison": [
+    {
+      "prop_id": 462938,
+      "market_value": 300857.0,
+      "adj_land": 3349.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 304206.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 462948,
+      "market_value": 307220.0,
+      "adj_land": 2684.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 309904.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 462956,
+      "market_value": 306687.0,
+      "adj_land": 3217.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 309904.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 462971,
+      "market_value": 301248.0,
+      "adj_land": 3966.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 305214.0,
+      "gross_pct": 1.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 462983,
+      "market_value": 267779.0,
+      "adj_land": 3966.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 271745.0,
+      "gross_pct": 1.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 463100,
+      "market_value": 302724.0,
+      "adj_land": 2490.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 305214.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 481152,
+      "market_value": 304360.0,
+      "adj_land": 3966.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 308326.0,
+      "gross_pct": 1.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 481153,
+      "market_value": 301248.0,
+      "adj_land": 3966.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 305214.0,
+      "gross_pct": 1.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 481182,
+      "market_value": 270543.0,
+      "adj_land": 3975.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 274518.0,
+      "gross_pct": 1.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 481190,
+      "market_value": 276207.0,
+      "adj_land": 3796.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 280003.0,
+      "gross_pct": 1.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 481194,
+      "market_value": 301529.0,
+      "adj_land": 3685.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 305214.0,
+      "gross_pct": 1.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 481413,
+      "market_value": 301350.0,
+      "adj_land": 3864.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 305214.0,
+      "gross_pct": 1.3,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 214,
+      "usable": 214
+    }
+  ],
+  "seconds": 0.08
+}

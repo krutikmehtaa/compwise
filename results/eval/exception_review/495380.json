@@ -1,0 +1,185 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 495380,
+  "address": "457  BRANDON WAY",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "case",
+      "reason": null,
+      "tier": 2
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "case",
+      "reason": null,
+      "tier": 2
+    }
+  ],
+  "queue": [
+    959088
+  ],
+  "decisions": {
+    "959088": {
+      "decision": "reject",
+      "code": "R9",
+      "evidence": "Pct_complete 88.0% overall for candidate 959088. Improvements show two 1st-floor segments with 898.0 and 800.0 sq ft at 88% completion, indicating construction not complete, while remaining improvements (2nd floor, porch, garage, HVAC, pool, spa, sport court, etc.) are reported complete. The incomplete status on substantial interior space suggests data may not be fully usable for comparison. Lot size 83,200 sq ft (about 1.91 acres) vs subject's larger lot; candidate has 10,484 living area and 7.5 baths with pool.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R9"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 959088
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 959088
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 959088,
+        "decision": "reject",
+        "code": "R9",
+        "evidence": "Pct_complete 88.0% overall for candidate 959088. Improvements show two 1st-floor segments with 898.0 and 800.0 sq ft at 88% completion, indicating construction not complete, while remaining improvements (2nd floor, porch, garage, HVAC, pool, spa, sport court, etc.) are reported complete. The incomplete status on substantial interior space suggests data may not be fully usable for comparison. Lot size 83,200 sq ft (about 1.91 acres) vs subject's larger lot; candidate has 10,484 living area and 7.5 baths with pool."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "case",
+  "reason": null,
+  "tier": 2,
+  "comps": [
+    495476,
+    495397,
+    495503,
+    495423,
+    495505,
+    495390,
+    375115,
+    495289
+  ],
+  "comparison": [
+    {
+      "prop_id": 495476,
+      "market_value": 3896818.0,
+      "adj_land": -50887.0,
+      "adj_size": 18859,
+      "adj_age": 23663,
+      "adjusted_value": 3888453.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495397,
+      "market_value": 3100000.0,
+      "adj_land": -20484.0,
+      "adj_size": 20813,
+      "adj_age": 15998,
+      "adjusted_value": 3116327.0,
+      "gross_pct": 1.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 495503,
+      "market_value": 3685894.0,
+      "adj_land": -55097.0,
+      "adj_size": -77152,
+      "adj_age": 21511,
+      "adjusted_value": 3575156.0,
+      "gross_pct": 4.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 495423,
+      "market_value": 3456227.0,
+      "adj_land": 200286.0,
+      "adj_size": 118391,
+      "adj_age": 130610,
+      "adjusted_value": 3905514.0,
+      "gross_pct": 13.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495505,
+      "market_value": 4248683.0,
+      "adj_land": -12273.0,
+      "adj_size": -165300,
+      "adj_age": 55135,
+      "adjusted_value": 4126245.0,
+      "gross_pct": 5.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495390,
+      "market_value": 3400000.0,
+      "adj_land": 75979.0,
+      "adj_size": 226477,
+      "adj_age": 19963,
+      "adjusted_value": 3722419.0,
+      "gross_pct": 9.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 375115,
+      "market_value": 3675000.0,
+      "adj_land": -101249.0,
+      "adj_size": -199656,
+      "adj_age": 125644,
+      "adjusted_value": 3499739.0,
+      "gross_pct": 11.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 495289,
+      "market_value": 3589000.0,
+      "adj_land": -285110.0,
+      "adj_size": 278262,
+      "adj_age": 36484,
+      "adjusted_value": 3618636.0,
+      "gross_pct": 16.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 3670527.5,
+  "gap": 0.09929197837237232,
+  "market_value": 4075158.0,
+  "sensitivity_ran": true,
+  "overrides": [],
+  "model_calls": 4,
+  "input_tokens": 11072,
+  "output_tokens": 2164,
+  "seconds": 12.12
+}

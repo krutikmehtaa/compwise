@@ -1,0 +1,73 @@
+{
+  "subject_prop_id": 186364,
+  "address": "16717  TRAILS END CV",
+  "hood_cd": "T2100",
+  "outcome": "abstain",
+  "reason": "A1",
+  "tier": 3,
+  "comps": [
+    186966,
+    186964,
+    186995
+  ],
+  "market_value": 494430.0,
+  "median_adjusted": 522068.0,
+  "gap": -0.055898711647756005,
+  "comparison": [
+    {
+      "prop_id": 186966,
+      "market_value": 561038.0,
+      "adj_land": -89845.0,
+      "adj_size": -9078,
+      "adj_other": 59953,
+      "adjusted_value": 522068.0,
+      "gross_pct": 28.3,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186964,
+      "market_value": 637189.0,
+      "adj_land": -71529.0,
+      "adj_size": -20062,
+      "adj_other": -1584,
+      "adjusted_value": 544014.0,
+      "gross_pct": 14.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 186995,
+      "market_value": 553787.0,
+      "adj_land": -79934.0,
+      "adj_size": -18883,
+      "adj_other": 59953,
+      "adjusted_value": 514923.0,
+      "gross_pct": 28.7,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 1,
+      "usable": 1
+    },
+    {
+      "tier": 2,
+      "found": 3,
+      "usable": 3
+    },
+    {
+      "tier": 3,
+      "found": 4,
+      "usable": 3
+    }
+  ],
+  "seconds": 0.24
+}

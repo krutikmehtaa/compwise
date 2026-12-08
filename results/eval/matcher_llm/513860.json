@@ -1,0 +1,349 @@
+{
+  "subject_prop_id": 513860,
+  "address": "2019  SPYGLASS HILL",
+  "hood_cd": "T2440",
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    513933,
+    513951,
+    513863,
+    513948,
+    534569,
+    513974,
+    513950,
+    513875,
+    513936,
+    534591,
+    534603,
+    513952
+  ],
+  "market_value": 749291.0,
+  "median_adjusted": 683062.0,
+  "gap": 0.08838889029762803,
+  "comparison": [
+    {
+      "prop_id": 513933,
+      "market_value": 681940.0,
+      "adj_land": -6533.0,
+      "adj_size": 873,
+      "adj_age": 3332,
+      "adjusted_value": 679612.0,
+      "gross_pct": 1.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513951,
+      "market_value": 639437.0,
+      "adj_land": 11980.0,
+      "adj_size": 1391,
+      "adj_age": 6185,
+      "adjusted_value": 658993.0,
+      "gross_pct": 3.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513863,
+      "market_value": 708188.0,
+      "adj_land": 20692.0,
+      "adj_size": -1867,
+      "adj_age": 7734,
+      "adjusted_value": 734747.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513948,
+      "market_value": 605131.0,
+      "adj_land": 39205.0,
+      "adj_size": -1459,
+      "adj_age": 9065,
+      "adjusted_value": 651942.0,
+      "gross_pct": 8.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534569,
+      "market_value": 813924.0,
+      "adj_land": -17193.0,
+      "adj_size": -2866,
+      "adj_age": 0,
+      "adjusted_value": 793865.0,
+      "gross_pct": 2.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513974,
+      "market_value": 699613.0,
+      "adj_land": -14418.0,
+      "adj_size": -5543,
+      "adj_age": 6860,
+      "adjusted_value": 686512.0,
+      "gross_pct": 3.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513950,
+      "market_value": 587716.0,
+      "adj_land": 37027.0,
+      "adj_size": 5046,
+      "adj_age": 8477,
+      "adjusted_value": 638266.0,
+      "gross_pct": 8.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513875,
+      "market_value": 659152.0,
+      "adj_land": 35937.0,
+      "adj_size": -9860,
+      "adj_age": 10587,
+      "adjusted_value": 695816.0,
+      "gross_pct": 8.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513936,
+      "market_value": 659641.0,
+      "adj_land": -13068.0,
+      "adj_size": 9853,
+      "adj_age": 0,
+      "adjusted_value": 656426.0,
+      "gross_pct": 3.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534591,
+      "market_value": 771747.0,
+      "adj_land": 70496.0,
+      "adj_size": 16187,
+      "adj_age": 5001,
+      "adjusted_value": 863431.0,
+      "gross_pct": 11.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534603,
+      "market_value": 876379.0,
+      "adj_land": -228838.0,
+      "adj_size": 12703,
+      "adj_age": -6107,
+      "adjusted_value": 654137.0,
+      "gross_pct": 28.3,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513952,
+      "market_value": 764344.0,
+      "adj_land": 6535.0,
+      "adj_size": -16760,
+      "adj_age": 4287,
+      "adjusted_value": 758406.0,
+      "gross_pct": 3.6,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 32,
+      "usable": 31
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 11.65,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 513860,
+    "address": "2019  SPYGLASS HILL",
+    "neighborhood": "T2440",
+    "living_area_sqft": 2679.0,
+    "year_built": 2003,
+    "tcad_market_value": 749291.0,
+    "outcome": "case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 683062.0,
+    "gap_pct": 8.8,
+    "comparables": [
+      {
+        "prop_id": 513933,
+        "market_value": 681940.0,
+        "adj_land": -6533.0,
+        "adj_size": 873,
+        "adj_age": 3332,
+        "adjusted_value": 679612.0,
+        "gross_pct": 1.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513951,
+        "market_value": 639437.0,
+        "adj_land": 11980.0,
+        "adj_size": 1391,
+        "adj_age": 6185,
+        "adjusted_value": 658993.0,
+        "gross_pct": 3.1,
+        "flags": []
+      },
+      {
+        "prop_id": 513863,
+        "market_value": 708188.0,
+        "adj_land": 20692.0,
+        "adj_size": -1867,
+        "adj_age": 7734,
+        "adjusted_value": 734747.0,
+        "gross_pct": 4.3,
+        "flags": []
+      },
+      {
+        "prop_id": 513948,
+        "market_value": 605131.0,
+        "adj_land": 39205.0,
+        "adj_size": -1459,
+        "adj_age": 9065,
+        "adjusted_value": 651942.0,
+        "gross_pct": 8.2,
+        "flags": []
+      },
+      {
+        "prop_id": 534569,
+        "market_value": 813924.0,
+        "adj_land": -17193.0,
+        "adj_size": -2866,
+        "adj_age": 0,
+        "adjusted_value": 793865.0,
+        "gross_pct": 2.5,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513974,
+        "market_value": 699613.0,
+        "adj_land": -14418.0,
+        "adj_size": -5543,
+        "adj_age": 6860,
+        "adjusted_value": 686512.0,
+        "gross_pct": 3.8,
+        "flags": []
+      },
+      {
+        "prop_id": 513950,
+        "market_value": 587716.0,
+        "adj_land": 37027.0,
+        "adj_size": 5046,
+        "adj_age": 8477,
+        "adjusted_value": 638266.0,
+        "gross_pct": 8.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513875,
+        "market_value": 659152.0,
+        "adj_land": 35937.0,
+        "adj_size": -9860,
+        "adj_age": 10587,
+        "adjusted_value": 695816.0,
+        "gross_pct": 8.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513936,
+        "market_value": 659641.0,
+        "adj_land": -13068.0,
+        "adj_size": 9853,
+        "adj_age": 0,
+        "adjusted_value": 656426.0,
+        "gross_pct": 3.5,
+        "flags": []
+      },
+      {
+        "prop_id": 534591,
+        "market_value": 771747.0,
+        "adj_land": 70496.0,
+        "adj_size": 16187,
+        "adj_age": 5001,
+        "adjusted_value": 863431.0,
+        "gross_pct": 11.9,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 534603,
+        "market_value": 876379.0,
+        "adj_land": -228838.0,
+        "adj_size": 12703,
+        "adj_age": -6107,
+        "adjusted_value": 654137.0,
+        "gross_pct": 28.3,
+        "flags": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513952,
+        "market_value": 764344.0,
+        "adj_land": 6535.0,
+        "adj_size": -16760,
+        "adj_age": 4287,
+        "adjusted_value": 758406.0,
+        "gross_pct": 3.6,
+        "flags": []
+      }
+    ],
+    "sensitivity": {
+      "reruns": 14,
+      "pct_keeping_5pct_gap": 100,
+      "lowest_gap_pct": 8.4
+    }
+  },
+  "summary": "From a CompWise unequal-appraisal review based on 2026 TCAD records, the subject property ID 513860 at 2019 SPYGLASS HILL has a tcad_market_value of 749291.0. The median_adjusted_value is 683062.0, and the gap_pct is 8.8, which exceeds the case threshold of 5%. Because of this 8.8% gap, the outcome is case\u2014the home's value is out of line with similar homes.\n\nTwo to three comparables show where values cluster: property 513933 with adjusted_value 679612.0, property 513951 with adjusted_value 658993.0, and property 513863 with adjusted_value 734747.0. Additional comparables include 534569 with adjusted_value 793865.0 and 534603 with adjusted_value 654137.0, illustrating a range around the subject. The sensitivity data note reruns and gaps, but the core finding remains. Figures come from 2026 TCAD records.",
+  "summary_outcome": "case",
+  "model_calls": 1,
+  "input_tokens": 1196,
+  "output_tokens": 2409
+}

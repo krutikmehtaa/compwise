@@ -1,0 +1,184 @@
+{
+  "subject_prop_id": 117679,
+  "address": "6505  CANON WREN DR",
+  "hood_cd": "N22000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    122739,
+    122135,
+    123731,
+    121222,
+    122754,
+    121216,
+    122695,
+    122652,
+    360009,
+    122138,
+    122731
+  ],
+  "market_value": 2152707.0,
+  "median_adjusted": 2180114.0,
+  "gap": -0.012731412124362488,
+  "comparison": [
+    {
+      "prop_id": 122739,
+      "market_value": 2060602.0,
+      "adj_land": -218279.0,
+      "adj_size": 248,
+      "adj_age": 4423,
+      "adjusted_value": 1846994.0,
+      "gross_pct": 10.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 122135,
+      "market_value": 1822442.0,
+      "adj_land": 362651.0,
+      "adj_size": 2872,
+      "adj_age": -7851,
+      "adjusted_value": 2180114.0,
+      "gross_pct": 20.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 123731,
+      "market_value": 1664090.0,
+      "adj_land": 384018.0,
+      "adj_size": -5941,
+      "adj_age": 19443,
+      "adjusted_value": 2061610.0,
+      "gross_pct": 24.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 121222,
+      "market_value": 2791017.0,
+      "adj_land": -280000.0,
+      "adj_size": 13238,
+      "adj_age": 33331,
+      "adjusted_value": 2557586.0,
+      "gross_pct": 11.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 122754,
+      "market_value": 2417278.0,
+      "adj_land": -70000.0,
+      "adj_size": 12921,
+      "adj_age": 47364,
+      "adjusted_value": 2407563.0,
+      "gross_pct": 5.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 121216,
+      "market_value": 3024900.0,
+      "adj_land": -829069.0,
+      "adj_size": 11544,
+      "adj_age": -7958,
+      "adjusted_value": 2199417.0,
+      "gross_pct": 28.1,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 122695,
+      "market_value": 1528471.0,
+      "adj_land": 509386.0,
+      "adj_size": -13650,
+      "adj_age": -25514,
+      "adjusted_value": 1998693.0,
+      "gross_pct": 35.9,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 122129,
+      "market_value": 1524000.0,
+      "adj_land": 723401.0,
+      "adj_size": -21758,
+      "adj_age": -16948,
+      "adjusted_value": 2208695.0,
+      "gross_pct": 50.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 122652,
+      "market_value": 1848707.0,
+      "adj_land": 356619.0,
+      "adj_size": -20678,
+      "adj_age": 40266,
+      "adjusted_value": 2224914.0,
+      "gross_pct": 22.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 360009,
+      "market_value": 1910000.0,
+      "adj_land": 270370.0,
+      "adj_size": -21074,
+      "adj_age": -31215,
+      "adjusted_value": 2128081.0,
+      "gross_pct": 16.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 122138,
+      "market_value": 2166691.0,
+      "adj_land": -51244.0,
+      "adj_size": -19700,
+      "adj_age": -28618,
+      "adjusted_value": 2067129.0,
+      "gross_pct": 4.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 122731,
+      "market_value": 2731036.0,
+      "adj_land": -420000.0,
+      "adj_size": 33360,
+      "adj_age": 45552,
+      "adjusted_value": 2389948.0,
+      "gross_pct": 18.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 39,
+      "usable": 33
+    }
+  ],
+  "seconds": 0.07
+}

@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 319170,
+  "address": "9508  SAN LUCAS DR",
+  "hood_cd": "O12000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    319151,
+    319142,
+    319174,
+    319181,
+    319176,
+    319167,
+    319168,
+    319171,
+    319175,
+    319155,
+    319143
+  ],
+  "market_value": 1511025.0,
+  "median_adjusted": 1612500.0,
+  "gap": -0.06715640045664367,
+  "comparison": [
+    {
+      "prop_id": 319151,
+      "market_value": 1635000.0,
+      "adj_land": 7536.0,
+      "adj_size": 10797,
+      "adj_age": 14806,
+      "adjusted_value": 1668139.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 319142,
+      "market_value": 1549287.0,
+      "adj_land": 8093.0,
+      "adj_size": 13257,
+      "adj_age": 41863,
+      "adjusted_value": 1612500.0,
+      "gross_pct": 4.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 319174,
+      "market_value": 1473588.0,
+      "adj_land": 7028.0,
+      "adj_size": 18391,
+      "adj_age": 0,
+      "adjusted_value": 1499007.0,
+      "gross_pct": 1.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 319181,
+      "market_value": 1491273.0,
+      "adj_land": 16478.0,
+      "adj_size": -18892,
+      "adj_age": 0,
+      "adjusted_value": 1488859.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 319176,
+      "market_value": 1519123.0,
+      "adj_land": 6011.0,
+      "adj_size": -46239,
+      "adj_age": 40896,
+      "adjusted_value": 1519791.0,
+      "gross_pct": 6.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 319167,
+      "market_value": 1664786.0,
+      "adj_land": 13429.0,
+      "adj_size": 60301,
+      "adj_age": 30325,
+      "adjusted_value": 1768841.0,
+      "gross_pct": 6.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 319168,
+      "market_value": 1433794.0,
+      "adj_land": -235.0,
+      "adj_size": 63468,
+      "adj_age": 25432,
+      "adjusted_value": 1522459.0,
+      "gross_pct": 6.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 319171,
+      "market_value": 1587609.0,
+      "adj_land": -1173.0,
+      "adj_size": 87184,
+      "adj_age": 28490,
+      "adjusted_value": 1702110.0,
+      "gross_pct": 7.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 319175,
+      "market_value": 1496984.0,
+      "adj_land": 8855.0,
+      "adj_size": -77615,
+      "adj_age": 40317,
+      "adjusted_value": 1468541.0,
+      "gross_pct": 8.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 319155,
+      "market_value": 1569767.0,
+      "adj_land": 20290.0,
+      "adj_size": 99927,
+      "adj_age": 42843,
+      "adjusted_value": 1732827.0,
+      "gross_pct": 10.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 319143,
+      "market_value": 1673783.0,
+      "adj_land": -3495.0,
+      "adj_size": 130507,
+      "adj_age": 45250,
+      "adjusted_value": 1846045.0,
+      "gross_pct": 10.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 13,
+      "usable": 11
+    }
+  ],
+  "seconds": 0.06
+}

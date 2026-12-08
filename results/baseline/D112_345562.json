@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 345562,
+  "address": "3613  WHITT LOOP",
+  "hood_cd": "I1380",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    345547,
+    345583,
+    345599,
+    466323,
+    342777,
+    466464,
+    345611,
+    466322,
+    345570,
+    345556,
+    466330,
+    342718
+  ],
+  "market_value": 562168.0,
+  "median_adjusted": 571927.0,
+  "gap": -0.0173595793428299,
+  "comparison": [
+    {
+      "prop_id": 345547,
+      "market_value": 555101.0,
+      "adj_land": 0.0,
+      "adj_size": 579,
+      "adj_age": 0,
+      "adjusted_value": 555680.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 345583,
+      "market_value": 545931.0,
+      "adj_land": 0.0,
+      "adj_size": 1013,
+      "adj_age": 2959,
+      "adjusted_value": 549903.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 345599,
+      "market_value": 597970.0,
+      "adj_land": 0.0,
+      "adj_size": 1456,
+      "adj_age": 0,
+      "adjusted_value": 599426.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 466323,
+      "market_value": 560950.0,
+      "adj_land": 0.0,
+      "adj_size": -1291,
+      "adj_age": -3110,
+      "adjusted_value": 556549.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 342777,
+      "market_value": 596247.0,
+      "adj_land": 0.0,
+      "adj_size": -1567,
+      "adj_age": 3462,
+      "adjusted_value": 598142.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 466464,
+      "market_value": 581734.0,
+      "adj_land": 0.0,
+      "adj_size": -1875,
+      "adj_age": 3317,
+      "adjusted_value": 583176.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 345611,
+      "market_value": 579494.0,
+      "adj_land": 0.0,
+      "adj_size": 2010,
+      "adj_age": 0,
+      "adjusted_value": 581504.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 466322,
+      "market_value": 550637.0,
+      "adj_land": 0.0,
+      "adj_size": -2261,
+      "adj_age": 3006,
+      "adjusted_value": 551382.0,
+      "gross_pct": 1.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 345570,
+      "market_value": 556356.0,
+      "adj_land": 0.0,
+      "adj_size": 2930,
+      "adj_age": 3064,
+      "adjusted_value": 562350.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 345556,
+      "market_value": 641448.0,
+      "adj_land": -37500.0,
+      "adj_size": 3659,
+      "adj_age": 0,
+      "adjusted_value": 607607.0,
+      "gross_pct": 6.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 466330,
+      "market_value": 629515.0,
+      "adj_land": 0.0,
+      "adj_size": -3844,
+      "adj_age": 0,
+      "adjusted_value": 625671.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 342718,
+      "market_value": 542585.0,
+      "adj_land": 0.0,
+      "adj_size": -3397,
+      "adj_age": 2926,
+      "adjusted_value": 542114.0,
+      "gross_pct": 1.2,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 120,
+      "usable": 118
+    }
+  ],
+  "seconds": 0.07
+}

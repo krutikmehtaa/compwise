@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 235211,
+  "address": "7409  MARCELL ST",
+  "hood_cd": "Y7000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    235290,
+    235376,
+    235356,
+    230173,
+    234044,
+    235289,
+    234043,
+    232276,
+    235350,
+    233850,
+    235348,
+    230185
+  ],
+  "market_value": 383359.0,
+  "median_adjusted": 378273.0,
+  "gap": 0.013266937778948714,
+  "comparison": [
+    {
+      "prop_id": 235290,
+      "market_value": 338056.0,
+      "adj_land": -6222.0,
+      "adj_size": 0,
+      "adj_other": 6821,
+      "adjusted_value": 338655.0,
+      "gross_pct": 3.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235376,
+      "market_value": 340801.0,
+      "adj_land": 28846.0,
+      "adj_size": 0,
+      "adj_other": 6821,
+      "adjusted_value": 376468.0,
+      "gross_pct": 10.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235356,
+      "market_value": 360982.0,
+      "adj_land": 20143.0,
+      "adj_size": 107,
+      "adj_other": 6821,
+      "adjusted_value": 388053.0,
+      "gross_pct": 7.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230173,
+      "market_value": 311643.0,
+      "adj_land": 46442.0,
+      "adj_size": 347,
+      "adj_other": 4423,
+      "adjusted_value": 362855.0,
+      "gross_pct": 16.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 234044,
+      "market_value": 329250.0,
+      "adj_land": 43076.0,
+      "adj_size": 397,
+      "adj_other": 6821,
+      "adjusted_value": 379544.0,
+      "gross_pct": 15.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235289,
+      "market_value": 391409.0,
+      "adj_land": -6829.0,
+      "adj_size": -489,
+      "adj_other": 1174,
+      "adjusted_value": 385265.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 234043,
+      "market_value": 332200.0,
+      "adj_land": 42584.0,
+      "adj_size": 509,
+      "adj_other": 6821,
+      "adjusted_value": 382114.0,
+      "gross_pct": 15.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232276,
+      "market_value": 373599.0,
+      "adj_land": 634.0,
+      "adj_size": -596,
+      "adj_other": 6821,
+      "adjusted_value": 380458.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235350,
+      "market_value": 367056.0,
+      "adj_land": 16364.0,
+      "adj_size": -644,
+      "adj_other": 6821,
+      "adjusted_value": 389597.0,
+      "gross_pct": 6.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233850,
+      "market_value": 399938.0,
+      "adj_land": 6745.0,
+      "adj_size": -830,
+      "adj_other": -28851,
+      "adjusted_value": 377002.0,
+      "gross_pct": 9.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235348,
+      "market_value": 314382.0,
+      "adj_land": 12453.0,
+      "adj_size": -403,
+      "adj_other": 6821,
+      "adjusted_value": 333253.0,
+      "gross_pct": 6.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230185,
+      "market_value": 324614.0,
+      "adj_land": 44910.0,
+      "adj_size": 781,
+      "adj_other": 2617,
+      "adjusted_value": 372922.0,
+      "gross_pct": 14.9,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 88,
+      "usable": 80
+    }
+  ],
+  "seconds": 0.15
+}

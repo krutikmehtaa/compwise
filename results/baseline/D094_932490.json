@@ -1,0 +1,171 @@
+{
+  "subject_prop_id": 932490,
+  "address": "14221  LYNDORA LN",
+  "hood_cd": "A5850",
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    932453,
+    932464,
+    932475,
+    932502,
+    932590,
+    932603,
+    932607,
+    932439,
+    932446,
+    932504,
+    968442,
+    968374
+  ],
+  "market_value": 383441.0,
+  "median_adjusted": 345542.0,
+  "gap": 0.09883919559984457,
+  "comparison": [
+    {
+      "prop_id": 932453,
+      "market_value": 360435.0,
+      "adj_land": 319.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 360754.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 932464,
+      "market_value": 343052.0,
+      "adj_land": 1466.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 344518.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 932475,
+      "market_value": 374845.0,
+      "adj_land": 3688.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 378533.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 932502,
+      "market_value": 381754.0,
+      "adj_land": 2047.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 383801.0,
+      "gross_pct": 0.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 932590,
+      "market_value": 336309.0,
+      "adj_land": 4066.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 340375.0,
+      "gross_pct": 1.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 932603,
+      "market_value": 336734.0,
+      "adj_land": 4980.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 341714.0,
+      "gross_pct": 1.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 932607,
+      "market_value": 341483.0,
+      "adj_land": -363.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 341120.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 932439,
+      "market_value": 377399.0,
+      "adj_land": 3543.0,
+      "adj_size": 0,
+      "adj_age": 2771,
+      "adjusted_value": 383713.0,
+      "gross_pct": 1.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 932446,
+      "market_value": 334211.0,
+      "adj_land": 3543.0,
+      "adj_size": 0,
+      "adj_age": 2339,
+      "adjusted_value": 340093.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 932504,
+      "market_value": 378938.0,
+      "adj_land": 2004.0,
+      "adj_size": 0,
+      "adj_age": 2771,
+      "adjusted_value": 383713.0,
+      "gross_pct": 1.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 968442,
+      "market_value": 346861.0,
+      "adj_land": 900.0,
+      "adj_size": 0,
+      "adj_age": -2439,
+      "adjusted_value": 345322.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 968374,
+      "market_value": 346184.0,
+      "adj_land": 4516.0,
+      "adj_size": 0,
+      "adj_age": -4938,
+      "adjusted_value": 345762.0,
+      "gross_pct": 2.7,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 710,
+      "usable": 705
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 0.12
+}

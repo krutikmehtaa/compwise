@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 335728,
+  "address": "2204  DOVEHILL DR",
+  "hood_cd": "H0210",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    335596,
+    335719,
+    335726,
+    293591,
+    293607,
+    294908,
+    293494,
+    293555,
+    335178,
+    335427,
+    335435,
+    335438
+  ],
+  "market_value": 283670.0,
+  "median_adjusted": 294214.0,
+  "gap": -0.037169950999400715,
+  "comparison": [
+    {
+      "prop_id": 335596,
+      "market_value": 309912.0,
+      "adj_land": 1039.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 310951.0,
+      "gross_pct": 0.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 335719,
+      "market_value": 291832.0,
+      "adj_land": 1559.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 293391.0,
+      "gross_pct": 0.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 335726,
+      "market_value": 295010.0,
+      "adj_land": 202.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 295212.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 293591,
+      "market_value": 268046.0,
+      "adj_land": -491.0,
+      "adj_size": 0,
+      "adj_age": -4171,
+      "adjusted_value": 263384.0,
+      "gross_pct": 1.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 293607,
+      "market_value": 271748.0,
+      "adj_land": 36.0,
+      "adj_size": 0,
+      "adj_age": -4298,
+      "adjusted_value": 267486.0,
+      "gross_pct": 1.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 294908,
+      "market_value": 294748.0,
+      "adj_land": 400.0,
+      "adj_size": 0,
+      "adj_age": -4999,
+      "adjusted_value": 290149.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 293494,
+      "market_value": 280040.0,
+      "adj_land": 647.0,
+      "adj_size": 0,
+      "adj_age": -6087,
+      "adjusted_value": 274600.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 293555,
+      "market_value": 293038.0,
+      "adj_land": -2614.0,
+      "adj_size": 0,
+      "adj_age": -6477,
+      "adjusted_value": 283947.0,
+      "gross_pct": 3.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 335178,
+      "market_value": 310158.0,
+      "adj_land": 1005.0,
+      "adj_size": 167,
+      "adj_age": 0,
+      "adjusted_value": 311330.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 335427,
+      "market_value": 293806.0,
+      "adj_land": 1079.0,
+      "adj_size": 152,
+      "adj_age": 0,
+      "adjusted_value": 295037.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 335435,
+      "market_value": 296428.0,
+      "adj_land": 1753.0,
+      "adj_size": 155,
+      "adj_age": 0,
+      "adjusted_value": 298336.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 335438,
+      "market_value": 299936.0,
+      "adj_land": 840.0,
+      "adj_size": 157,
+      "adj_age": 0,
+      "adjusted_value": 300933.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 881,
+      "usable": 876
+    }
+  ],
+  "seconds": 0.08
+}

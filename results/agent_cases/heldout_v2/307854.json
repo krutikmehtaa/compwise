@@ -1,0 +1,577 @@
+{
+  "subject_id": 307854,
+  "rules_version": "1.0",
+  "data_year": 2026,
+  "subject_profile": {
+    "prop_id": 307854,
+    "hood_cd": "K3009",
+    "class_cd": "R5",
+    "condition_cd": "G",
+    "living_area": 864.0,
+    "yr_built": 1961,
+    "lot_sqft": 6276.0,
+    "baths": 1.0,
+    "has_pool": false,
+    "n_main_buildings": 1,
+    "n_second_units": 0,
+    "pct_complete": 100.0,
+    "ineligible_codes": []
+  },
+  "subject_value_context": {
+    "market_value": 612786.0,
+    "appraised_value": 612786.0
+  },
+  "limits": {
+    "max_model_turns": 24,
+    "max_tool_calls": 32,
+    "max_seconds": 120,
+    "max_errors": 3
+  },
+  "status": "awaiting_homeowner_review",
+  "outcome": "abstain",
+  "reason": "A1",
+  "model_turns": 8,
+  "tool_calls": 8,
+  "errors_in_row": 0,
+  "searched": {
+    "1": {
+      "found": 1,
+      "usable": 1,
+      "ranked_ids": [
+        305230
+      ]
+    },
+    "2": {
+      "found": 3,
+      "usable": 2,
+      "ranked_ids": [
+        305230,
+        307701,
+        307715
+      ]
+    },
+    "3": {
+      "found": 4,
+      "usable": 3,
+      "ranked_ids": [
+        305230,
+        307701,
+        307715,
+        305231
+      ]
+    }
+  },
+  "seen": {
+    "305230": {
+      "prop_id": 305230,
+      "hood_cd": "K3009",
+      "class_cd": "R5",
+      "condition_cd": "G",
+      "living_area": 864.0,
+      "yr_built": 1961,
+      "lot_sqft": 7258.0,
+      "baths": 1.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "307701": {
+      "prop_id": 307701,
+      "hood_cd": "K3009",
+      "class_cd": "R5",
+      "condition_cd": "G",
+      "living_area": 972.0,
+      "yr_built": 1962,
+      "lot_sqft": 7143.0,
+      "baths": 1.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "307715": {
+      "prop_id": 307715,
+      "hood_cd": "K3009",
+      "class_cd": "R5",
+      "condition_cd": "G",
+      "living_area": 984.0,
+      "yr_built": 1962,
+      "lot_sqft": 12195.0,
+      "baths": 1.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 1,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R6"
+      ]
+    },
+    "305231": {
+      "prop_id": 305231,
+      "hood_cd": "K3009",
+      "class_cd": "R5",
+      "condition_cd": "G",
+      "living_area": 1000.0,
+      "yr_built": 1961,
+      "lot_sqft": 6615.0,
+      "baths": 1.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    }
+  },
+  "inspected": [],
+  "decisions": {
+    "305230": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 Tier-2 candidate: physical match to subject (864 sq ft, 1 bath, built 1961); similar lot size; suitable comparables."
+    },
+    "307701": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 2 Tier-2 candidate: physical match (972 sq ft, 1 bath, built 1962); similar lot size."
+    },
+    "307715": {
+      "decision": "reject",
+      "code": "R6",
+      "note": "Warning R6: second dwelling/units present or potential zoning/permit issue; not selected."
+    },
+    "305231": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 3 candidate: physical match (1000 sq ft, 1 bath, built 1961); close comparability to subject."
+    }
+  },
+  "comparison": {
+    "rows": [
+      {
+        "prop_id": 305230,
+        "market_value": 575183.0,
+        "adj_land": 30572.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 605755.0,
+        "gross_pct": 5.3,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 307701,
+        "market_value": 553159.0,
+        "adj_land": -7230.0,
+        "adj_size": -18506,
+        "adj_age": -1666,
+        "adjusted_value": 525757.0,
+        "gross_pct": 5.0,
+        "flags": [],
+        "rejected": null
+      },
+      {
+        "prop_id": 305231,
+        "market_value": 511198.0,
+        "adj_land": 35389.0,
+        "adj_size": -22740,
+        "adj_age": 0,
+        "adjusted_value": 523847.0,
+        "gross_pct": 11.4,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "kept": [
+      305230,
+      307701,
+      305231
+    ],
+    "indicated_value": 525757.0,
+    "gap": 0.14202184775761847,
+    "subject_prop_id": 307854,
+    "subject_market_value": 612786.0,
+    "outcome": "abstain",
+    "reason": "A1",
+    "source": "every figure comes from homes.<column> for the prop_id on its row"
+  },
+  "sensitivity": null,
+  "review_variant": null,
+  "approved_at": null,
+  "corrections": [],
+  "prior_result": null,
+  "model_usage": {
+    "calls": 8,
+    "input_tokens": 36075,
+    "output_tokens": 4867
+  },
+  "elapsed_seconds": 29.436,
+  "trace": [
+    {
+      "tool": "search_roll",
+      "arguments": {
+        "subject_prop_id": 307854,
+        "tier": 1
+      },
+      "ok": true,
+      "result": {
+        "subject_prop_id": 307854,
+        "filters": {
+          "tier": 1,
+          "hood_cd": "K3009",
+          "class_cd": "R5",
+          "conditions": [
+            "G"
+          ],
+          "area_min": 778,
+          "area_max": 950,
+          "year_min": 1956,
+          "year_max": 1966
+        },
+        "n_found": 1,
+        "candidates": [
+          {
+            "prop_id": 305230,
+            "hood_cd": "K3009",
+            "class_cd": "R5",
+            "condition_cd": "G",
+            "living_area": 864.0,
+            "yr_built": 1961,
+            "lot_sqft": 7258.0,
+            "baths": 1.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          }
+        ],
+        "n_usable": 1
+      }
+    },
+    {
+      "tool": "search_roll",
+      "arguments": {
+        "subject_prop_id": 307854,
+        "tier": 2
+      },
+      "ok": true,
+      "result": {
+        "subject_prop_id": 307854,
+        "filters": {
+          "tier": 2,
+          "hood_cd": "K3009",
+          "class_cd": "R5",
+          "conditions": [
+            "A",
+            "G",
+            "E"
+          ],
+          "area_min": 734,
+          "area_max": 994,
+          "year_min": 1951,
+          "year_max": 1971
+        },
+        "n_found": 3,
+        "candidates": [
+          {
+            "prop_id": 305230,
+            "hood_cd": "K3009",
+            "class_cd": "R5",
+            "condition_cd": "G",
+            "living_area": 864.0,
+            "yr_built": 1961,
+            "lot_sqft": 7258.0,
+            "baths": 1.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 307701,
+            "hood_cd": "K3009",
+            "class_cd": "R5",
+            "condition_cd": "G",
+            "living_area": 972.0,
+            "yr_built": 1962,
+            "lot_sqft": 7143.0,
+            "baths": 1.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 307715,
+            "hood_cd": "K3009",
+            "class_cd": "R5",
+            "condition_cd": "G",
+            "living_area": 984.0,
+            "yr_built": 1962,
+            "lot_sqft": 12195.0,
+            "baths": 1.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 1,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R6"
+            ]
+          }
+        ],
+        "n_usable": 2
+      }
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 305230,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 Tier-2 candidate: physical match to subject (864 sq ft, 1 bath, built 1961); similar lot size; suitable comparables."
+          },
+          {
+            "prop_id": 307701,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 Tier-2 candidate: physical match (972 sq ft, 1 bath, built 1962); similar lot size."
+          },
+          {
+            "prop_id": 307715,
+            "decision": "reject",
+            "code": "R6",
+            "note": "Warning R6: second dwelling/units present or potential zoning/permit issue; not selected."
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 305230,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 Tier-2 candidate: physical match to subject (864 sq ft, 1 bath, built 1961); similar lot size; suitable comparables."
+          },
+          {
+            "prop_id": 307701,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 2 Tier-2 candidate: physical match (972 sq ft, 1 bath, built 1962); similar lot size."
+          },
+          {
+            "prop_id": 307715,
+            "decision": "reject",
+            "code": "R6",
+            "note": "Warning R6: second dwelling/units present or potential zoning/permit issue; not selected."
+          }
+        ]
+      }
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 307854,
+        "comp_prop_ids": [
+          305230,
+          307701
+        ]
+      },
+      "ok": false,
+      "error": "Tier 2 has only 2 usable homes (fewer than 8): call search_roll with tier 3 next"
+    },
+    {
+      "tool": "search_roll",
+      "arguments": {
+        "subject_prop_id": 307854,
+        "tier": 3
+      },
+      "ok": true,
+      "result": {
+        "subject_prop_id": 307854,
+        "filters": {
+          "tier": 3,
+          "hood_cd": "K3009",
+          "class_cd": "R5",
+          "conditions": [
+            "A",
+            "G",
+            "E"
+          ],
+          "area_min": 648,
+          "area_max": 1080,
+          "year_min": 1941,
+          "year_max": 1981
+        },
+        "n_found": 4,
+        "candidates": [
+          {
+            "prop_id": 305230,
+            "hood_cd": "K3009",
+            "class_cd": "R5",
+            "condition_cd": "G",
+            "living_area": 864.0,
+            "yr_built": 1961,
+            "lot_sqft": 7258.0,
+            "baths": 1.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 307701,
+            "hood_cd": "K3009",
+            "class_cd": "R5",
+            "condition_cd": "G",
+            "living_area": 972.0,
+            "yr_built": 1962,
+            "lot_sqft": 7143.0,
+            "baths": 1.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 307715,
+            "hood_cd": "K3009",
+            "class_cd": "R5",
+            "condition_cd": "G",
+            "living_area": 984.0,
+            "yr_built": 1962,
+            "lot_sqft": 12195.0,
+            "baths": 1.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 1,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R6"
+            ]
+          },
+          {
+            "prop_id": 305231,
+            "hood_cd": "K3009",
+            "class_cd": "R5",
+            "condition_cd": "G",
+            "living_area": 1000.0,
+            "yr_built": 1961,
+            "lot_sqft": 6615.0,
+            "baths": 1.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          }
+        ],
+        "n_usable": 3
+      }
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 305231,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 3 candidate: physical match (1000 sq ft, 1 bath, built 1961); close comparability to subject."
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 305231,
+            "decision": "keep",
+            "code": "",
+            "note": "Tier 3 candidate: physical match (1000 sq ft, 1 bath, built 1961); close comparability to subject."
+          }
+        ]
+      }
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 307854,
+        "comp_prop_ids": [
+          305230,
+          307701,
+          305231
+        ]
+      },
+      "ok": true,
+      "result": {
+        "rows": [
+          {
+            "prop_id": 305230,
+            "market_value": 575183.0,
+            "adj_land": 30572.0,
+            "adj_size": 0,
+            "adj_age": 0,
+            "adjusted_value": 605755.0,
+            "gross_pct": 5.3,
+            "flags": [],
+            "rejected": null
+          },
+          {
+            "prop_id": 307701,
+            "market_value": 553159.0,
+            "adj_land": -7230.0,
+            "adj_size": -18506,
+            "adj_age": -1666,
+            "adjusted_value": 525757.0,
+            "gross_pct": 5.0,
+            "flags": [],
+            "rejected": null
+          },
+          {
+            "prop_id": 305231,
+            "market_value": 511198.0,
+            "adj_land": 35389.0,
+            "adj_size": -22740,
+            "adj_age": 0,
+            "adjusted_value": 523847.0,
+            "gross_pct": 11.4,
+            "flags": [],
+            "rejected": null
+          }
+        ],
+        "kept": [
+          305230,
+          307701,
+          305231
+        ],
+        "indicated_value": 525757.0,
+        "gap": 0.14202184775761847,
+        "subject_prop_id": 307854,
+        "subject_market_value": 612786.0,
+        "outcome": "abstain",
+        "reason": "A1",
+        "source": "every figure comes from homes.<column> for the prop_id on its row"
+      }
+    },
+    {
+      "tool": "finish_case",
+      "arguments": {},
+      "ok": true,
+      "result": {
+        "outcome": "abstain",
+        "reason": "A1",
+        "status": "awaiting_homeowner_review"
+      }
+    }
+  ]
+}

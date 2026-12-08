@@ -1,0 +1,325 @@
+{
+  "subject_prop_id": 513952,
+  "address": "2000  SPYGLASS HILL",
+  "hood_cd": "T2440",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    513875,
+    513955,
+    513961,
+    534599,
+    513974,
+    534569,
+    513863,
+    513948,
+    513864,
+    513860,
+    513933
+  ],
+  "market_value": 764344.0,
+  "median_adjusted": 755249.0,
+  "gap": 0.011899092555184577,
+  "comparison": [
+    {
+      "prop_id": 514008,
+      "market_value": 1389816.0,
+      "adj_land": -606931.0,
+      "adj_size": -2711,
+      "adj_age": 4472,
+      "adjusted_value": 784646.0,
+      "gross_pct": 44.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 513875,
+      "market_value": 659152.0,
+      "adj_land": 29402.0,
+      "adj_size": 4098,
+      "adj_age": 7058,
+      "adjusted_value": 699710.0,
+      "gross_pct": 6.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513955,
+      "market_value": 715744.0,
+      "adj_land": 38608.0,
+      "adj_size": -5484,
+      "adj_age": 8374,
+      "adjusted_value": 757242.0,
+      "gross_pct": 7.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513961,
+      "market_value": 762006.0,
+      "adj_land": 41221.0,
+      "adj_size": -9529,
+      "adj_age": 9352,
+      "adjusted_value": 803050.0,
+      "gross_pct": 7.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534599,
+      "market_value": 731116.0,
+      "adj_land": 55597.0,
+      "adj_size": -9503,
+      "adj_age": -9021,
+      "adjusted_value": 768189.0,
+      "gross_pct": 10.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513974,
+      "market_value": 699613.0,
+      "adj_land": -20953.0,
+      "adj_size": 8188,
+      "adj_age": 3430,
+      "adjusted_value": 690278.0,
+      "gross_pct": 4.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534569,
+      "market_value": 813924.0,
+      "adj_land": -23728.0,
+      "adj_size": 15511,
+      "adj_age": -4545,
+      "adjusted_value": 801162.0,
+      "gross_pct": 5.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513863,
+      "market_value": 708188.0,
+      "adj_land": 14157.0,
+      "adj_size": 13790,
+      "adj_age": 3867,
+      "adjusted_value": 740002.0,
+      "gross_pct": 4.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513948,
+      "market_value": 605131.0,
+      "adj_land": 32670.0,
+      "adj_size": 10775,
+      "adj_age": 6043,
+      "adjusted_value": 654619.0,
+      "gross_pct": 8.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513864,
+      "market_value": 757189.0,
+      "adj_land": 10890.0,
+      "adj_size": -14829,
+      "adj_age": 8649,
+      "adjusted_value": 761899.0,
+      "gross_pct": 4.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513860,
+      "market_value": 749291.0,
+      "adj_land": -6535.0,
+      "adj_size": 16564,
+      "adj_age": -4071,
+      "adjusted_value": 755249.0,
+      "gross_pct": 3.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513933,
+      "market_value": 681940.0,
+      "adj_land": -13068.0,
+      "adj_size": 14466,
+      "adj_age": 0,
+      "adjusted_value": 683338.0,
+      "gross_pct": 4.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 41,
+      "usable": 37
+    }
+  ],
+  "seconds": 11.23,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 513952,
+    "address": "2000  SPYGLASS HILL",
+    "neighborhood": "T2440",
+    "living_area_sqft": 2788.0,
+    "year_built": 2002,
+    "tcad_market_value": 764344.0,
+    "outcome": "abstain",
+    "reason": "A3",
+    "reason_meaning": "the gap is under 5%",
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 755249.0,
+    "gap_pct": 1.2,
+    "comparables": [
+      {
+        "prop_id": 513875,
+        "market_value": 659152.0,
+        "adj_land": 29402.0,
+        "adj_size": 4098,
+        "adj_age": 7058,
+        "adjusted_value": 699710.0,
+        "gross_pct": 6.2,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513955,
+        "market_value": 715744.0,
+        "adj_land": 38608.0,
+        "adj_size": -5484,
+        "adj_age": 8374,
+        "adjusted_value": 757242.0,
+        "gross_pct": 7.3,
+        "flags": []
+      },
+      {
+        "prop_id": 513961,
+        "market_value": 762006.0,
+        "adj_land": 41221.0,
+        "adj_size": -9529,
+        "adj_age": 9352,
+        "adjusted_value": 803050.0,
+        "gross_pct": 7.9,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 534599,
+        "market_value": 731116.0,
+        "adj_land": 55597.0,
+        "adj_size": -9503,
+        "adj_age": -9021,
+        "adjusted_value": 768189.0,
+        "gross_pct": 10.1,
+        "flags": []
+      },
+      {
+        "prop_id": 513974,
+        "market_value": 699613.0,
+        "adj_land": -20953.0,
+        "adj_size": 8188,
+        "adj_age": 3430,
+        "adjusted_value": 690278.0,
+        "gross_pct": 4.7,
+        "flags": []
+      },
+      {
+        "prop_id": 534569,
+        "market_value": 813924.0,
+        "adj_land": -23728.0,
+        "adj_size": 15511,
+        "adj_age": -4545,
+        "adjusted_value": 801162.0,
+        "gross_pct": 5.4,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513863,
+        "market_value": 708188.0,
+        "adj_land": 14157.0,
+        "adj_size": 13790,
+        "adj_age": 3867,
+        "adjusted_value": 740002.0,
+        "gross_pct": 4.5,
+        "flags": []
+      },
+      {
+        "prop_id": 513948,
+        "market_value": 605131.0,
+        "adj_land": 32670.0,
+        "adj_size": 10775,
+        "adj_age": 6043,
+        "adjusted_value": 654619.0,
+        "gross_pct": 8.2,
+        "flags": []
+      },
+      {
+        "prop_id": 513864,
+        "market_value": 757189.0,
+        "adj_land": 10890.0,
+        "adj_size": -14829,
+        "adj_age": 8649,
+        "adjusted_value": 761899.0,
+        "gross_pct": 4.5,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513860,
+        "market_value": 749291.0,
+        "adj_land": -6535.0,
+        "adj_size": 16564,
+        "adj_age": -4071,
+        "adjusted_value": 755249.0,
+        "gross_pct": 3.6,
+        "flags": []
+      },
+      {
+        "prop_id": 513933,
+        "market_value": 681940.0,
+        "adj_land": -13068.0,
+        "adj_size": 14466,
+        "adj_age": 0,
+        "adjusted_value": 683338.0,
+        "gross_pct": 4.0,
+        "flags": [
+          "F3"
+        ]
+      }
+    ]
+  },
+  "summary": "You're viewing an abstain outcome in the CompWise unequal-appraisal analysis for property 513952 at 2000 SPYGLASS HILL. The reason A3 notes the gap is under 5% (gap_pct 1.2%). The median adjusted value is 755249.0, and the gap between your property and that median is 1.2%, which is below the 5% threshold used to declare a case. The subject tcad_market_value is 764344.0. Comparable properties used include IDs 513955 (adjusted_value 757242.0), 513961 (adjusted_value 803050.0), and 534599 (adjusted_value 768189.0). This demonstrates how nearby properties compare after adjustments for land, size, and age, within 2026 TCAD data. The summary is designed to document the comparison and its outcome without proposing a tax adjustment or hearing result.",
+  "summary_outcome": "abstain",
+  "model_calls": 1,
+  "input_tokens": 1100,
+  "output_tokens": 2598
+}

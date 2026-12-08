@@ -1,0 +1,177 @@
+{
+  "subject_prop_id": 496075,
+  "address": "6904  HIDEAWAY HOLW",
+  "hood_cd": "U2220",
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    496572,
+    145658,
+    145653,
+    496420,
+    145649,
+    496417,
+    496447,
+    496068,
+    496581,
+    496445,
+    496544,
+    148687
+  ],
+  "market_value": 545376.0,
+  "median_adjusted": 511111.0,
+  "gap": 0.0628282139294725,
+  "comparison": [
+    {
+      "prop_id": 496572,
+      "market_value": 484080.0,
+      "adj_land": -7019.0,
+      "adj_size": -380,
+      "adj_age": 0,
+      "adjusted_value": 476681.0,
+      "gross_pct": 1.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 145658,
+      "market_value": 525657.0,
+      "adj_land": -53614.0,
+      "adj_size": -742,
+      "adj_age": -2264,
+      "adjusted_value": 469037.0,
+      "gross_pct": 10.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 145653,
+      "market_value": 615000.0,
+      "adj_land": -102321.0,
+      "adj_size": 1324,
+      "adj_age": -5340,
+      "adjusted_value": 508663.0,
+      "gross_pct": 17.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 496420,
+      "market_value": 545000.0,
+      "adj_land": -21282.0,
+      "adj_size": -1817,
+      "adj_age": -8342,
+      "adjusted_value": 513559.0,
+      "gross_pct": 5.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 145649,
+      "market_value": 625947.0,
+      "adj_land": -87184.0,
+      "adj_size": -2312,
+      "adj_age": -8793,
+      "adjusted_value": 527658.0,
+      "gross_pct": 15.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 496417,
+      "market_value": 570556.0,
+      "adj_land": -90140.0,
+      "adj_size": -2420,
+      "adj_age": -7043,
+      "adjusted_value": 470953.0,
+      "gross_pct": 17.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 496447,
+      "market_value": 574964.0,
+      "adj_land": -16030.0,
+      "adj_size": -3733,
+      "adj_age": -9398,
+      "adjusted_value": 545803.0,
+      "gross_pct": 5.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 496068,
+      "market_value": 497643.0,
+      "adj_land": 0.0,
+      "adj_size": -3138,
+      "adj_age": 0,
+      "adjusted_value": 494505.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 496581,
+      "market_value": 561202.0,
+      "adj_land": -8929.0,
+      "adj_size": 4434,
+      "adj_age": 3066,
+      "adjusted_value": 559773.0,
+      "gross_pct": 2.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 496445,
+      "market_value": 464666.0,
+      "adj_land": 12583.0,
+      "adj_size": -3378,
+      "adj_age": -6948,
+      "adjusted_value": 466923.0,
+      "gross_pct": 4.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 496544,
+      "market_value": 503615.0,
+      "adj_land": 45660.0,
+      "adj_size": -4590,
+      "adj_age": -12145,
+      "adjusted_value": 532540.0,
+      "gross_pct": 12.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 148687,
+      "market_value": 635129.0,
+      "adj_land": -73962.0,
+      "adj_size": -4938,
+      "adj_age": 0,
+      "adjusted_value": 556229.0,
+      "gross_pct": 12.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 110,
+      "usable": 91
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 0.1
+}

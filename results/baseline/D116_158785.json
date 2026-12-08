@@ -1,0 +1,177 @@
+{
+  "subject_prop_id": 158785,
+  "address": "7104  RED MAPLE CV",
+  "hood_cd": "U2040",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    158782,
+    160917,
+    161012,
+    161018,
+    154851,
+    154765,
+    154893,
+    164450,
+    160999,
+    439755,
+    158789,
+    154950
+  ],
+  "market_value": 879650.0,
+  "median_adjusted": 856131.0,
+  "gap": 0.02673677030637185,
+  "comparison": [
+    {
+      "prop_id": 158782,
+      "market_value": 862298.0,
+      "adj_land": 7756.0,
+      "adj_size": -130,
+      "adj_age": -13339,
+      "adjusted_value": 856585.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 160917,
+      "market_value": 749789.0,
+      "adj_land": 34896.0,
+      "adj_size": 193,
+      "adj_age": 0,
+      "adjusted_value": 784878.0,
+      "gross_pct": 4.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 161012,
+      "market_value": 826129.0,
+      "adj_land": 18518.0,
+      "adj_size": -239,
+      "adj_age": 6161,
+      "adjusted_value": 850569.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 161018,
+      "market_value": 892660.0,
+      "adj_land": 26586.0,
+      "adj_size": -297,
+      "adj_age": 7653,
+      "adjusted_value": 926602.0,
+      "gross_pct": 3.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 154851,
+      "market_value": 883316.0,
+      "adj_land": 30176.0,
+      "adj_size": 293,
+      "adj_age": -11307,
+      "adjusted_value": 902478.0,
+      "gross_pct": 4.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 154765,
+      "market_value": 841464.0,
+      "adj_land": 23555.0,
+      "adj_size": 511,
+      "adj_age": -9853,
+      "adjusted_value": 855677.0,
+      "gross_pct": 4.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 154893,
+      "market_value": 899595.0,
+      "adj_land": 36017.0,
+      "adj_size": 621,
+      "adj_age": -15961,
+      "adjusted_value": 920272.0,
+      "gross_pct": 5.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 164450,
+      "market_value": 865791.0,
+      "adj_land": 28433.0,
+      "adj_size": -555,
+      "adj_age": 17882,
+      "adjusted_value": 911551.0,
+      "gross_pct": 5.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 160999,
+      "market_value": 854169.0,
+      "adj_land": 25372.0,
+      "adj_size": -665,
+      "adj_age": 6859,
+      "adjusted_value": 885735.0,
+      "gross_pct": 3.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 439755,
+      "market_value": 775000.0,
+      "adj_land": 35855.0,
+      "adj_size": 641,
+      "adj_age": -13714,
+      "adjusted_value": 797782.0,
+      "gross_pct": 6.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 158789,
+      "market_value": 773329.0,
+      "adj_land": 34335.0,
+      "adj_size": -1258,
+      "adj_age": 0,
+      "adjusted_value": 806406.0,
+      "gross_pct": 4.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 154950,
+      "market_value": 797944.0,
+      "adj_land": 31648.0,
+      "adj_size": -1529,
+      "adj_age": -11720,
+      "adjusted_value": 816343.0,
+      "gross_pct": 5.6,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 200,
+      "usable": 185
+    }
+  ],
+  "seconds": 0.08
+}

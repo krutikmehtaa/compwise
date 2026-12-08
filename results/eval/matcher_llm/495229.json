@@ -1,0 +1,274 @@
+{
+  "subject_prop_id": 495229,
+  "address": "216  SANOSTEE CV",
+  "hood_cd": "N2000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    375097,
+    495426,
+    495287,
+    495278,
+    495284,
+    495285,
+    495237,
+    375092,
+    375093,
+    495386
+  ],
+  "market_value": 2516052.0,
+  "median_adjusted": 2451370.0,
+  "gap": 0.025707735770166912,
+  "comparison": [
+    {
+      "prop_id": 375097,
+      "market_value": 2325000.0,
+      "adj_land": 22470.0,
+      "adj_size": -26704,
+      "adj_age": 35277,
+      "adjusted_value": 2356043.0,
+      "gross_pct": 3.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495426,
+      "market_value": 2354437.0,
+      "adj_land": 189665.0,
+      "adj_size": -39946,
+      "adj_age": 10786,
+      "adjusted_value": 2514942.0,
+      "gross_pct": 10.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495287,
+      "market_value": 2425772.0,
+      "adj_land": 25988.0,
+      "adj_size": 48572,
+      "adj_age": 9862,
+      "adjusted_value": 2510194.0,
+      "gross_pct": 3.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495278,
+      "market_value": 2777704.0,
+      "adj_land": 24172.0,
+      "adj_size": 65968,
+      "adj_age": -13363,
+      "adjusted_value": 2854481.0,
+      "gross_pct": 3.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495284,
+      "market_value": 2275650.0,
+      "adj_land": 37791.0,
+      "adj_size": -38974,
+      "adj_age": 33916,
+      "adjusted_value": 2308383.0,
+      "gross_pct": 4.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495285,
+      "market_value": 2855375.0,
+      "adj_land": 40628.0,
+      "adj_size": -83555,
+      "adj_age": 42914,
+      "adjusted_value": 2855362.0,
+      "gross_pct": 5.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495237,
+      "market_value": 2475600.0,
+      "adj_land": -136803.0,
+      "adj_size": -59249,
+      "adj_age": 34930,
+      "adjusted_value": 2314478.0,
+      "gross_pct": 9.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 375092,
+      "market_value": 2366045.0,
+      "adj_land": 51976.0,
+      "adj_size": -73099,
+      "adj_age": 47624,
+      "adjusted_value": 2392546.0,
+      "gross_pct": 7.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 375093,
+      "market_value": 2636145.0,
+      "adj_land": 60488.0,
+      "adj_size": 127392,
+      "adj_age": 12311,
+      "adjusted_value": 2836336.0,
+      "gross_pct": 7.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495386,
+      "market_value": 2325000.0,
+      "adj_land": 63211.0,
+      "adj_size": -80379,
+      "adj_age": 18453,
+      "adjusted_value": 2326285.0,
+      "gross_pct": 7.0,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 13,
+      "usable": 10
+    }
+  ],
+  "seconds": 16.17,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 495229,
+    "address": "216  SANOSTEE CV",
+    "neighborhood": "N2000",
+    "living_area_sqft": 4836.0,
+    "year_built": 2006,
+    "tcad_market_value": 2516052.0,
+    "outcome": "abstain",
+    "reason": "A3",
+    "reason_meaning": "the gap is under 5%",
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 2451370.0,
+    "gap_pct": 2.6,
+    "comparables": [
+      {
+        "prop_id": 375097,
+        "market_value": 2325000.0,
+        "adj_land": 22470.0,
+        "adj_size": -26704,
+        "adj_age": 35277,
+        "adjusted_value": 2356043.0,
+        "gross_pct": 3.6,
+        "flags": []
+      },
+      {
+        "prop_id": 495426,
+        "market_value": 2354437.0,
+        "adj_land": 189665.0,
+        "adj_size": -39946,
+        "adj_age": 10786,
+        "adjusted_value": 2514942.0,
+        "gross_pct": 10.2,
+        "flags": []
+      },
+      {
+        "prop_id": 495287,
+        "market_value": 2425772.0,
+        "adj_land": 25988.0,
+        "adj_size": 48572,
+        "adj_age": 9862,
+        "adjusted_value": 2510194.0,
+        "gross_pct": 3.5,
+        "flags": []
+      },
+      {
+        "prop_id": 495278,
+        "market_value": 2777704.0,
+        "adj_land": 24172.0,
+        "adj_size": 65968,
+        "adj_age": -13363,
+        "adjusted_value": 2854481.0,
+        "gross_pct": 3.7,
+        "flags": []
+      },
+      {
+        "prop_id": 495284,
+        "market_value": 2275650.0,
+        "adj_land": 37791.0,
+        "adj_size": -38974,
+        "adj_age": 33916,
+        "adjusted_value": 2308383.0,
+        "gross_pct": 4.9,
+        "flags": []
+      },
+      {
+        "prop_id": 495285,
+        "market_value": 2855375.0,
+        "adj_land": 40628.0,
+        "adj_size": -83555,
+        "adj_age": 42914,
+        "adjusted_value": 2855362.0,
+        "gross_pct": 5.9,
+        "flags": []
+      },
+      {
+        "prop_id": 495237,
+        "market_value": 2475600.0,
+        "adj_land": -136803.0,
+        "adj_size": -59249,
+        "adj_age": 34930,
+        "adjusted_value": 2314478.0,
+        "gross_pct": 9.3,
+        "flags": []
+      },
+      {
+        "prop_id": 375092,
+        "market_value": 2366045.0,
+        "adj_land": 51976.0,
+        "adj_size": -73099,
+        "adj_age": 47624,
+        "adjusted_value": 2392546.0,
+        "gross_pct": 7.3,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 375093,
+        "market_value": 2636145.0,
+        "adj_land": 60488.0,
+        "adj_size": 127392,
+        "adj_age": 12311,
+        "adjusted_value": 2836336.0,
+        "gross_pct": 7.6,
+        "flags": []
+      },
+      {
+        "prop_id": 495386,
+        "market_value": 2325000.0,
+        "adj_land": 63211.0,
+        "adj_size": -80379,
+        "adj_age": 18453,
+        "adjusted_value": 2326285.0,
+        "gross_pct": 7.0,
+        "flags": []
+      }
+    ]
+  },
+  "summary": "From 2026 TCAD records, the median adjusted value is 2451370.0. The gap_pct is 2.6%, so the subject property at 216 SANOSTEE CV (subject_prop_id 495229) with living_area_sqft 4836.0 and year_built 2006, tcad_market_value 2516052.0 is within 5% of the median. Because the gap is under 5% (A3), the outcome is abstain. There are at least five comparables; two or three examples are: prop_id 375097 adjusted_value 2356043.0, prop_id 495426 adjusted_value 2514942.0, and prop_id 495287 adjusted_value 2510194.0. These illustrate the subject's value is in line with similar homes in TCAD records for 2026. All figures come from 2026 TCAD records.",
+  "summary_outcome": "abstain",
+  "model_calls": 1,
+  "input_tokens": 1039,
+  "output_tokens": 3037
+}

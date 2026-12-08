@@ -1,0 +1,171 @@
+{
+  "subject_prop_id": 339375,
+  "address": "7809  CREEKMERE LN",
+  "hood_cd": "J4100",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    339371,
+    339377,
+    341254,
+    341267,
+    341204,
+    485786,
+    343453,
+    485746,
+    339379,
+    341297,
+    485760,
+    339360
+  ],
+  "market_value": 326582.0,
+  "median_adjusted": 363986.0,
+  "gap": -0.11453172556968846,
+  "comparison": [
+    {
+      "prop_id": 339371,
+      "market_value": 369874.0,
+      "adj_land": 866.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 370740.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 339377,
+      "market_value": 370898.0,
+      "adj_land": -1545.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 369353.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 341254,
+      "market_value": 376410.0,
+      "adj_land": 2078.0,
+      "adj_size": -108,
+      "adj_age": 0,
+      "adjusted_value": 378380.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 341267,
+      "market_value": 372181.0,
+      "adj_land": 1299.0,
+      "adj_size": 417,
+      "adj_age": -2861,
+      "adjusted_value": 371036.0,
+      "gross_pct": 1.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 341204,
+      "market_value": 323622.0,
+      "adj_land": 361.0,
+      "adj_size": 410,
+      "adj_age": 0,
+      "adjusted_value": 324393.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 485786,
+      "market_value": 365988.0,
+      "adj_land": 1790.0,
+      "adj_size": -991,
+      "adj_age": -6867,
+      "adjusted_value": 359920.0,
+      "gross_pct": 2.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 343453,
+      "market_value": 369953.0,
+      "adj_land": -188.0,
+      "adj_size": 1329,
+      "adj_age": -6966,
+      "adjusted_value": 364128.0,
+      "gross_pct": 2.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 485746,
+      "market_value": 332706.0,
+      "adj_land": -537.0,
+      "adj_size": 1121,
+      "adj_age": -5087,
+      "adjusted_value": 328203.0,
+      "gross_pct": 2.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 339379,
+      "market_value": 366487.0,
+      "adj_land": -5066.0,
+      "adj_size": 1736,
+      "adj_age": 0,
+      "adjusted_value": 363157.0,
+      "gross_pct": 1.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 341297,
+      "market_value": 375399.0,
+      "adj_land": 203.0,
+      "adj_size": 1924,
+      "adj_age": 0,
+      "adjusted_value": 377526.0,
+      "gross_pct": 0.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 485760,
+      "market_value": 380988.0,
+      "adj_land": -7650.0,
+      "adj_size": -2349,
+      "adj_age": -7145,
+      "adjusted_value": 363844.0,
+      "gross_pct": 4.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 339360,
+      "market_value": 335883.0,
+      "adj_land": -3253.0,
+      "adj_size": -1752,
+      "adj_age": -2044,
+      "adjusted_value": 328834.0,
+      "gross_pct": 2.1,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 92,
+      "usable": 91
+    }
+  ],
+  "seconds": 0.07
+}

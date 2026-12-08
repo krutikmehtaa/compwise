@@ -1,0 +1,181 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 233894,
+  "address": "102 W CROSLIN ST",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "abstain",
+      "reason": "A3",
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "abstain",
+      "reason": "A3",
+      "tier": 1
+    }
+  ],
+  "queue": [],
+  "decisions": {},
+  "trace": [],
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    232649,
+    230045,
+    234042,
+    230059,
+    230079,
+    234071,
+    235285,
+    235214,
+    232377,
+    235294,
+    234006
+  ],
+  "comparison": [
+    {
+      "prop_id": 232649,
+      "market_value": 253946.0,
+      "adj_land": 61582.0,
+      "adj_size": 619,
+      "adj_age": 0,
+      "adjusted_value": 316147.0,
+      "gross_pct": 24.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230045,
+      "market_value": 297818.0,
+      "adj_land": 39600.0,
+      "adj_size": 1644,
+      "adj_age": 2736,
+      "adjusted_value": 341798.0,
+      "gross_pct": 14.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230170,
+      "market_value": 230679.0,
+      "adj_land": 89583.0,
+      "adj_size": 1334,
+      "adj_age": 2222,
+      "adjusted_value": 323818.0,
+      "gross_pct": 40.4,
+      "flags": [],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 234042,
+      "market_value": 314423.0,
+      "adj_land": 30472.0,
+      "adj_size": -2460,
+      "adj_age": 0,
+      "adjusted_value": 342435.0,
+      "gross_pct": 10.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230059,
+      "market_value": 255263.0,
+      "adj_land": 35924.0,
+      "adj_size": 1227,
+      "adj_age": 1350,
+      "adjusted_value": 293764.0,
+      "gross_pct": 15.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230079,
+      "market_value": 296627.0,
+      "adj_land": 36668.0,
+      "adj_size": 2375,
+      "adj_age": 2613,
+      "adjusted_value": 338283.0,
+      "gross_pct": 14.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 234071,
+      "market_value": 304154.0,
+      "adj_land": 27299.0,
+      "adj_size": 2502,
+      "adj_age": -2558,
+      "adjusted_value": 331397.0,
+      "gross_pct": 10.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235285,
+      "market_value": 368724.0,
+      "adj_land": -25632.0,
+      "adj_size": -3045,
+      "adj_age": 0,
+      "adjusted_value": 340047.0,
+      "gross_pct": 7.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235214,
+      "market_value": 312100.0,
+      "adj_land": -14658.0,
+      "adj_size": 1718,
+      "adj_age": 1537,
+      "adjusted_value": 300697.0,
+      "gross_pct": 5.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232377,
+      "market_value": 314166.0,
+      "adj_land": 13134.0,
+      "adj_size": -2549,
+      "adj_age": -4055,
+      "adjusted_value": 320696.0,
+      "gross_pct": 6.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235294,
+      "market_value": 333886.0,
+      "adj_land": 9948.0,
+      "adj_size": -4749,
+      "adj_age": -976,
+      "adjusted_value": 338109.0,
+      "gross_pct": 4.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 234006,
+      "market_value": 337946.0,
+      "adj_land": -2250.0,
+      "adj_size": -4433,
+      "adj_age": -895,
+      "adjusted_value": 330368.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 331397.0,
+  "gap": 0.006865694900625734,
+  "market_value": 333688.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.26
+}

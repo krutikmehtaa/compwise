@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 575174,
+  "address": "8105  SEMINARY RIDGE DR",
+  "hood_cd": "J3100",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    333993,
+    330500,
+    330631,
+    333380,
+    330530,
+    575140,
+    333634,
+    333620,
+    333582,
+    330541,
+    333477,
+    574950
+  ],
+  "market_value": 460496.0,
+  "median_adjusted": 449180.5,
+  "gap": 0.02457241756714499,
+  "comparison": [
+    {
+      "prop_id": 333993,
+      "market_value": 424936.0,
+      "adj_land": 18647.0,
+      "adj_size": 123,
+      "adj_other": 0,
+      "adjusted_value": 443706.0,
+      "gross_pct": 4.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330500,
+      "market_value": 388060.0,
+      "adj_land": 19028.0,
+      "adj_size": 100,
+      "adj_other": 0,
+      "adjusted_value": 407188.0,
+      "gross_pct": 4.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330631,
+      "market_value": 449203.0,
+      "adj_land": 17902.0,
+      "adj_size": 137,
+      "adj_other": 0,
+      "adjusted_value": 467242.0,
+      "gross_pct": 4.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333380,
+      "market_value": 437382.0,
+      "adj_land": 20037.0,
+      "adj_size": -196,
+      "adj_other": 0,
+      "adjusted_value": 457223.0,
+      "gross_pct": 4.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330530,
+      "market_value": 437309.0,
+      "adj_land": 20793.0,
+      "adj_size": 263,
+      "adj_other": 0,
+      "adjusted_value": 458365.0,
+      "gross_pct": 4.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 575140,
+      "market_value": 394430.0,
+      "adj_land": 8496.0,
+      "adj_size": 196,
+      "adj_other": 0,
+      "adjusted_value": 403122.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333634,
+      "market_value": 435052.0,
+      "adj_land": 19861.0,
+      "adj_size": -258,
+      "adj_other": 0,
+      "adjusted_value": 454655.0,
+      "gross_pct": 4.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333620,
+      "market_value": 433270.0,
+      "adj_land": 21787.0,
+      "adj_size": -323,
+      "adj_other": 0,
+      "adjusted_value": 454734.0,
+      "gross_pct": 5.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333582,
+      "market_value": 376795.0,
+      "adj_land": 22274.0,
+      "adj_size": 239,
+      "adj_other": 0,
+      "adjusted_value": 399308.0,
+      "gross_pct": 6.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330541,
+      "market_value": 391664.0,
+      "adj_land": 20846.0,
+      "adj_size": -310,
+      "adj_other": 0,
+      "adjusted_value": 412200.0,
+      "gross_pct": 5.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333477,
+      "market_value": 390259.0,
+      "adj_land": 3540.0,
+      "adj_size": -276,
+      "adj_other": 0,
+      "adjusted_value": 393523.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 574950,
+      "market_value": 443377.0,
+      "adj_land": 15022.0,
+      "adj_size": 396,
+      "adj_other": 0,
+      "adjusted_value": 458795.0,
+      "gross_pct": 3.5,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 590,
+      "usable": 585
+    }
+  ],
+  "seconds": 0.35
+}

@@ -1,0 +1,171 @@
+{
+  "subject_prop_id": 149816,
+  "address": "14708  GREAT EAGLE TRL",
+  "hood_cd": "R38000",
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    146962,
+    146963,
+    149635,
+    147142,
+    149633,
+    143049,
+    143296,
+    146885,
+    146983,
+    143288,
+    146912,
+    143695
+  ],
+  "market_value": 366129.0,
+  "median_adjusted": 345737.0,
+  "gap": 0.05569621636090012,
+  "comparison": [
+    {
+      "prop_id": 146962,
+      "market_value": 341130.0,
+      "adj_land": -1798.0,
+      "adj_size": 446,
+      "adj_age": 5619,
+      "adjusted_value": 345397.0,
+      "gross_pct": 2.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 146963,
+      "market_value": 341101.0,
+      "adj_land": -1769.0,
+      "adj_size": 446,
+      "adj_age": 5619,
+      "adjusted_value": 345397.0,
+      "gross_pct": 2.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 149635,
+      "market_value": 362038.0,
+      "adj_land": -429.0,
+      "adj_size": -1319,
+      "adj_age": 4191,
+      "adjusted_value": 364481.0,
+      "gross_pct": 1.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 147142,
+      "market_value": 386810.0,
+      "adj_land": -2571.0,
+      "adj_size": -2366,
+      "adj_age": -11610,
+      "adjusted_value": 370263.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 149633,
+      "market_value": 365462.0,
+      "adj_land": 54.0,
+      "adj_size": -3000,
+      "adj_age": 4270,
+      "adjusted_value": 366786.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 143049,
+      "market_value": 313519.0,
+      "adj_land": -1843.0,
+      "adj_size": 3884,
+      "adj_age": 0,
+      "adjusted_value": 315560.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 143296,
+      "market_value": 298030.0,
+      "adj_land": -1892.0,
+      "adj_size": 3626,
+      "adj_age": 1441,
+      "adjusted_value": 301205.0,
+      "gross_pct": 2.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 146885,
+      "market_value": 333193.0,
+      "adj_land": -1799.0,
+      "adj_size": -4567,
+      "adj_age": -3587,
+      "adjusted_value": 323240.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 146983,
+      "market_value": 312671.0,
+      "adj_land": -2142.0,
+      "adj_size": 5586,
+      "adj_age": -1585,
+      "adjusted_value": 314530.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 143288,
+      "market_value": 372849.0,
+      "adj_land": -1343.0,
+      "adj_size": -7550,
+      "adj_age": -2195,
+      "adjusted_value": 361761.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 146912,
+      "market_value": 367216.0,
+      "adj_land": -1735.0,
+      "adj_size": -8284,
+      "adj_age": 2134,
+      "adjusted_value": 359331.0,
+      "gross_pct": 3.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 143695,
+      "market_value": 358184.0,
+      "adj_land": -2736.0,
+      "adj_size": -9371,
+      "adj_age": 0,
+      "adjusted_value": 346077.0,
+      "gross_pct": 3.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 43,
+      "usable": 29
+    },
+    {
+      "sensitivity": 0.929,
+      "stands": true
+    }
+  ],
+  "seconds": 0.11
+}

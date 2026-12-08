@@ -1,0 +1,194 @@
+{
+  "subject_prop_id": 100703,
+  "address": "2107  RABB GLEN ST",
+  "hood_cd": "L2000",
+  "outcome": "abstain",
+  "reason": "A5",
+  "tier": 2,
+  "comps": [
+    102299,
+    102474,
+    303343,
+    102527,
+    100725,
+    771695,
+    303346,
+    100578,
+    303355,
+    100726,
+    102601,
+    102513
+  ],
+  "market_value": 725833.0,
+  "median_adjusted": 677389.0,
+  "gap": 0.06674262536974758,
+  "comparison": [
+    {
+      "prop_id": 102299,
+      "market_value": 706000.0,
+      "adj_land": -2972.0,
+      "adj_size": 115,
+      "adj_age": 2778,
+      "adjusted_value": 705921.0,
+      "gross_pct": 0.8,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 102474,
+      "market_value": 747781.0,
+      "adj_land": -137346.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 610435.0,
+      "gross_pct": 18.4,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 303343,
+      "market_value": 643195.0,
+      "adj_land": -4313.0,
+      "adj_size": -987,
+      "adj_age": 284,
+      "adjusted_value": 638179.0,
+      "gross_pct": 0.9,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 102527,
+      "market_value": 634925.0,
+      "adj_land": -1728.0,
+      "adj_size": -842,
+      "adj_age": 0,
+      "adjusted_value": 632355.0,
+      "gross_pct": 0.4,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 100725,
+      "market_value": 687000.0,
+      "adj_land": 3223.0,
+      "adj_size": -3135,
+      "adj_age": -798,
+      "adjusted_value": 686290.0,
+      "gross_pct": 1.0,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 771695,
+      "market_value": 730709.0,
+      "adj_land": 6380.0,
+      "adj_size": -4976,
+      "adj_age": 3800,
+      "adjusted_value": 735913.0,
+      "gross_pct": 2.1,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 303346,
+      "market_value": 717504.0,
+      "adj_land": -77140.0,
+      "adj_size": -1176,
+      "adj_age": 2694,
+      "adjusted_value": 641882.0,
+      "gross_pct": 11.3,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 100578,
+      "market_value": 683000.0,
+      "adj_land": -6220.0,
+      "adj_size": -2984,
+      "adj_age": -5308,
+      "adjusted_value": 668488.0,
+      "gross_pct": 2.1,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 303355,
+      "market_value": 641000.0,
+      "adj_land": -22546.0,
+      "adj_size": -379,
+      "adj_age": -160,
+      "adjusted_value": 617915.0,
+      "gross_pct": 3.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 100726,
+      "market_value": 761486.0,
+      "adj_land": -12431.0,
+      "adj_size": -9145,
+      "adj_age": 0,
+      "adjusted_value": 739910.0,
+      "gross_pct": 2.8,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 102601,
+      "market_value": 707000.0,
+      "adj_land": -18512.0,
+      "adj_size": 7067,
+      "adj_age": 0,
+      "adjusted_value": 695555.0,
+      "gross_pct": 3.6,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 102513,
+      "market_value": 714154.0,
+      "adj_land": 10418.0,
+      "adj_size": 11011,
+      "adj_age": 1141,
+      "adjusted_value": 736724.0,
+      "gross_pct": 3.2,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 3,
+      "usable": 2
+    },
+    {
+      "tier": 2,
+      "found": 26,
+      "usable": 20
+    }
+  ],
+  "seconds": 0.1
+}

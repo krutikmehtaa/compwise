@@ -1,0 +1,184 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 333509,
+  "address": "2404  BROKEN OAK DR",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    }
+  ],
+  "queue": [],
+  "decisions": {},
+  "trace": [],
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    325953,
+    330454,
+    333502,
+    333505,
+    330837,
+    330929,
+    324134,
+    333994,
+    574735,
+    574805,
+    333953,
+    333956
+  ],
+  "comparison": [
+    {
+      "prop_id": 325953,
+      "market_value": 360477.0,
+      "adj_land": 2394.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 362871.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330454,
+      "market_value": 383365.0,
+      "adj_land": 1584.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 384949.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333502,
+      "market_value": 420847.0,
+      "adj_land": 690.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 421537.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333505,
+      "market_value": 417551.0,
+      "adj_land": 2141.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 419692.0,
+      "gross_pct": 0.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330837,
+      "market_value": 435174.0,
+      "adj_land": -15015.0,
+      "adj_size": 0,
+      "adj_age": -1959,
+      "adjusted_value": 418200.0,
+      "gross_pct": 3.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330929,
+      "market_value": 360309.0,
+      "adj_land": 4072.0,
+      "adj_size": 0,
+      "adj_age": -1401,
+      "adjusted_value": 362980.0,
+      "gross_pct": 1.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324134,
+      "market_value": 424736.0,
+      "adj_land": -2777.0,
+      "adj_size": 0,
+      "adj_age": 7906,
+      "adjusted_value": 429865.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333994,
+      "market_value": 411229.0,
+      "adj_land": 776.0,
+      "adj_size": 129,
+      "adj_age": 1877,
+      "adjusted_value": 414011.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 574735,
+      "market_value": 414621.0,
+      "adj_land": -3584.0,
+      "adj_size": 128,
+      "adj_age": 1867,
+      "adjusted_value": 413032.0,
+      "gross_pct": 1.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 574805,
+      "market_value": 415639.0,
+      "adj_land": -18478.0,
+      "adj_size": -118,
+      "adj_age": 3457,
+      "adjusted_value": 400500.0,
+      "gross_pct": 5.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 333953,
+      "market_value": 408237.0,
+      "adj_land": 1793.0,
+      "adj_size": -127,
+      "adj_age": -7429,
+      "adjusted_value": 402474.0,
+      "gross_pct": 2.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333956,
+      "market_value": 406263.0,
+      "adj_land": 3767.0,
+      "adj_size": -127,
+      "adj_age": -7429,
+      "adjusted_value": 402474.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 407753.0,
+  "gap": -0.08577781328220696,
+  "market_value": 375540.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.56
+}

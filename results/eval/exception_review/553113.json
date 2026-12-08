@@ -1,0 +1,184 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 553113,
+  "address": "2606  KINNEY OAKS CT",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "case",
+      "reason": null,
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "case",
+      "reason": null,
+      "tier": 1
+    }
+  ],
+  "queue": [],
+  "decisions": {},
+  "trace": [],
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    553099,
+    553116,
+    553102,
+    552967,
+    552970,
+    553028,
+    553030,
+    553083,
+    553019,
+    553021,
+    553025,
+    552962
+  ],
+  "comparison": [
+    {
+      "prop_id": 553099,
+      "market_value": 646741.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 646741.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553116,
+      "market_value": 773554.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 773554.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553102,
+      "market_value": 773554.0,
+      "adj_land": 0.0,
+      "adj_size": 0,
+      "adj_age": 4974,
+      "adjusted_value": 778528.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 552967,
+      "market_value": 793078.0,
+      "adj_land": 4964.0,
+      "adj_size": -508,
+      "adj_age": -15656,
+      "adjusted_value": 781878.0,
+      "gross_pct": 2.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 552970,
+      "market_value": 681550.0,
+      "adj_land": 7953.0,
+      "adj_size": -6734,
+      "adj_age": -12400,
+      "adjusted_value": 670369.0,
+      "gross_pct": 4.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553028,
+      "market_value": 619744.0,
+      "adj_land": 11639.0,
+      "adj_size": 8323,
+      "adj_age": 0,
+      "adjusted_value": 639706.0,
+      "gross_pct": 3.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553030,
+      "market_value": 647791.0,
+      "adj_land": 11378.0,
+      "adj_size": 8974,
+      "adj_age": 0,
+      "adjusted_value": 668143.0,
+      "gross_pct": 3.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553083,
+      "market_value": 645178.0,
+      "adj_land": 13671.0,
+      "adj_size": 8966,
+      "adj_age": 0,
+      "adjusted_value": 667815.0,
+      "gross_pct": 3.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553019,
+      "market_value": 656674.0,
+      "adj_land": 11842.0,
+      "adj_size": 9193,
+      "adj_age": 3923,
+      "adjusted_value": 681632.0,
+      "gross_pct": 3.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553021,
+      "market_value": 645138.0,
+      "adj_land": 12162.0,
+      "adj_size": 8930,
+      "adj_age": 3811,
+      "adjusted_value": 670041.0,
+      "gross_pct": 3.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 553025,
+      "market_value": 753125.0,
+      "adj_land": 11784.0,
+      "adj_size": 11451,
+      "adj_age": 4887,
+      "adjusted_value": 781247.0,
+      "gross_pct": 3.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 552962,
+      "market_value": 668451.0,
+      "adj_land": 9375.0,
+      "adj_size": 10232,
+      "adj_age": -12050,
+      "adjusted_value": 676008.0,
+      "gross_pct": 4.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 673188.5,
+  "gap": 0.12974595180168416,
+  "market_value": 773554.0,
+  "sensitivity_ran": true,
+  "overrides": [],
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.34
+}

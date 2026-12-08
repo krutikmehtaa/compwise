@@ -1,0 +1,238 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 441688,
+  "address": "18202  NORTH RIM DR",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    }
+  ],
+  "queue": [
+    182147,
+    441644
+  ],
+  "decisions": {
+    "182147": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "ADU (Accessory Dwelling Unit) present: 1st-floor ADU 600 sq ft built 2008; separate living unit in same property; 2nd living unit (n_second_units:1); Overall 2 living units on the site, which distorts comparability.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    },
+    "441644": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "ADU (Accessory Dwelling Unit) present: 392 sq ft ADU on 1st floor; 1984 construction; second living unit on property (n_second_units:1). Impacts comparability for subject with no second unit.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 182147
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 182147
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441644
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441644
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 182147,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "ADU (Accessory Dwelling Unit) present: 1st-floor ADU 600 sq ft built 2008; separate living unit in same property; 2nd living unit (n_second_units:1); Overall 2 living units on the site, which distorts comparability."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441644,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "ADU (Accessory Dwelling Unit) present: 392 sq ft ADU on 1st floor; 1984 construction; second living unit on property (n_second_units:1). Impacts comparability for subject with no second unit."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    441692,
+    186365,
+    441667,
+    441682,
+    441607,
+    441614,
+    441684
+  ],
+  "comparison": [
+    {
+      "prop_id": 441650,
+      "market_value": 765841.0,
+      "adj_land": 317876.0,
+      "adj_size": 3060,
+      "adj_age": 6017,
+      "adjusted_value": 1092794.0,
+      "gross_pct": 42.7,
+      "flags": [],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 441692,
+      "market_value": 808000.0,
+      "adj_land": 117804.0,
+      "adj_size": -9964,
+      "adj_age": -22191,
+      "adjusted_value": 893649.0,
+      "gross_pct": 18.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186365,
+      "market_value": 1408719.0,
+      "adj_land": -90815.0,
+      "adj_size": 52936,
+      "adj_age": 0,
+      "adjusted_value": 1370840.0,
+      "gross_pct": 10.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441667,
+      "market_value": 983827.0,
+      "adj_land": 98952.0,
+      "adj_size": 38841,
+      "adj_age": 6008,
+      "adjusted_value": 1127628.0,
+      "gross_pct": 14.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441682,
+      "market_value": 1190423.0,
+      "adj_land": 108859.0,
+      "adj_size": -56007,
+      "adj_age": 0,
+      "adjusted_value": 1243275.0,
+      "gross_pct": 13.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186376,
+      "market_value": 654000.0,
+      "adj_land": 279285.0,
+      "adj_size": -31793,
+      "adj_age": 4513,
+      "adjusted_value": 906005.0,
+      "gross_pct": 48.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 441607,
+      "market_value": 1031449.0,
+      "adj_land": 206388.0,
+      "adj_size": 62775,
+      "adj_age": -30234,
+      "adjusted_value": 1270378.0,
+      "gross_pct": 29.0,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441614,
+      "market_value": 841974.0,
+      "adj_land": 234248.0,
+      "adj_size": 53723,
+      "adj_age": -23769,
+      "adjusted_value": 1106176.0,
+      "gross_pct": 37.0,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441684,
+      "market_value": 1076248.0,
+      "adj_land": 135139.0,
+      "adj_size": -61130,
+      "adj_age": -14588,
+      "adjusted_value": 1135669.0,
+      "gross_pct": 19.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 1135669.0,
+  "gap": -0.0025981570123754555,
+  "market_value": 1132726.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 7,
+  "input_tokens": 27726,
+  "output_tokens": 2654,
+  "seconds": 17.97
+}

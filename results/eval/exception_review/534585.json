@@ -1,0 +1,420 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 534585,
+  "address": "EL CIELO",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "case",
+      "reason": null,
+      "tier": 2
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "case",
+      "reason": null,
+      "tier": 2
+    }
+  ],
+  "queue": [
+    513939,
+    513909,
+    513908,
+    513925,
+    513923,
+    513949
+  ],
+  "decisions": {
+    "513939": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 114,127 sq ft (2.62 acres) vs subject 52,968 sq ft; qualifies as more than 2x the subject's lot size; improvements show a 1-family dwelling with no second living unit.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513909": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 162,914 sq ft (3.74 acres) vs subject 52,968 sq ft; more than 2x subject's lot size. Improvements indicate a single-family dwelling (1FAM) with 3,081.5 sq ft living area.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513908": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 181,645 sq ft (4.17 acres) vs subject 52,968 sq ft; more than 2x subject's lot size. Improvements show a 1FAM dwelling with 3,064.5 sq ft living area.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513925": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 128,502 sq ft (2.95 acres) vs subject 52,968 sq ft; more than 2x subject's lot size. Improvements show a 1FAM dwelling with 3,047 sq ft living area and pool.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513923": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size 119,790 sq ft (2.75 acres) vs subject 52,968 sq ft; more than 2x subject's lot size. Improvements show a 1FAM dwelling with 3,270 sq ft living area and pool.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513949": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Property has 2 main buildings (n_main_buildings=2). Improvements show a second dwelling (910 sq ft, year 2009) in addition to the primary 3,027.5 sq ft building; indicates a second living unit.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 513939
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 513939
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 513939,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 114,127 sq ft (2.62 acres) vs subject 52,968 sq ft; qualifies as more than 2x the subject's lot size; improvements show a 1-family dwelling with no second living unit."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 513909
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 513909
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 513909,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 162,914 sq ft (3.74 acres) vs subject 52,968 sq ft; more than 2x subject's lot size. Improvements indicate a single-family dwelling (1FAM) with 3,081.5 sq ft living area."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 513908
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 513908
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 513908,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 181,645 sq ft (4.17 acres) vs subject 52,968 sq ft; more than 2x subject's lot size. Improvements show a 1FAM dwelling with 3,064.5 sq ft living area."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 513925
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 513925
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 513925,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 128,502 sq ft (2.95 acres) vs subject 52,968 sq ft; more than 2x subject's lot size. Improvements show a 1FAM dwelling with 3,047 sq ft living area and pool."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 513923
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 513923
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 513923,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size 119,790 sq ft (2.75 acres) vs subject 52,968 sq ft; more than 2x subject's lot size. Improvements show a 1FAM dwelling with 3,270 sq ft living area and pool."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 513949
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 513949
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 513949,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Property has 2 main buildings (n_main_buildings=2). Improvements show a second dwelling (910 sq ft, year 2009) in addition to the primary 3,027.5 sq ft building; indicates a second living unit."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "case",
+  "reason": null,
+  "tier": 2,
+  "comps": [
+    513972,
+    513935,
+    513954,
+    809887,
+    513965,
+    534584,
+    534577,
+    534595,
+    513973,
+    513956,
+    513980,
+    513877
+  ],
+  "comparison": [
+    {
+      "prop_id": 513972,
+      "market_value": 894916.0,
+      "adj_land": -83459.0,
+      "adj_size": 0,
+      "adj_age": 41404,
+      "adjusted_value": 852861.0,
+      "gross_pct": 14.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513935,
+      "market_value": 718223.0,
+      "adj_land": -71149.0,
+      "adj_size": -2116,
+      "adj_age": 31785,
+      "adjusted_value": 676743.0,
+      "gross_pct": 14.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513954,
+      "market_value": 738852.0,
+      "adj_land": 4704.0,
+      "adj_size": 6659,
+      "adj_age": 40469,
+      "adjusted_value": 790684.0,
+      "gross_pct": 7.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 809887,
+      "market_value": 699715.0,
+      "adj_land": -61555.0,
+      "adj_size": 5662,
+      "adj_age": 24098,
+      "adjusted_value": 667920.0,
+      "gross_pct": 13.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513965,
+      "market_value": 813055.0,
+      "adj_land": -86184.0,
+      "adj_size": -7757,
+      "adj_age": 43297,
+      "adjusted_value": 762411.0,
+      "gross_pct": 16.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534584,
+      "market_value": 806414.0,
+      "adj_land": 912.0,
+      "adj_size": 13885,
+      "adj_age": 35940,
+      "adjusted_value": 857151.0,
+      "gross_pct": 6.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534577,
+      "market_value": 803446.0,
+      "adj_land": 15810.0,
+      "adj_size": 16503,
+      "adj_age": 42028,
+      "adjusted_value": 877787.0,
+      "gross_pct": 9.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534595,
+      "market_value": 836353.0,
+      "adj_land": 4179.0,
+      "adj_size": 17633,
+      "adj_age": 21865,
+      "adjusted_value": 880030.0,
+      "gross_pct": 5.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513973,
+      "market_value": 755463.0,
+      "adj_land": -79034.0,
+      "adj_size": 12340,
+      "adj_age": 34427,
+      "adjusted_value": 723196.0,
+      "gross_pct": 16.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513956,
+      "market_value": 825707.0,
+      "adj_land": -25411.0,
+      "adj_size": -17076,
+      "adj_age": 40511,
+      "adjusted_value": 823731.0,
+      "gross_pct": 10.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513980,
+      "market_value": 803058.0,
+      "adj_land": -74132.0,
+      "adj_size": -15954,
+      "adj_age": 39152,
+      "adjusted_value": 752124.0,
+      "gross_pct": 16.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513877,
+      "market_value": 852956.0,
+      "adj_land": -101641.0,
+      "adj_size": -17850,
+      "adj_age": 41167,
+      "adjusted_value": 774632.0,
+      "gross_pct": 18.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 782658.0,
+  "gap": 0.1027486460831564,
+  "market_value": 872284.0,
+  "sensitivity_ran": true,
+  "overrides": [],
+  "model_calls": 19,
+  "input_tokens": 130426,
+  "output_tokens": 4480,
+  "seconds": 38.75
+}

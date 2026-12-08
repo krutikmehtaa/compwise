@@ -1,0 +1,346 @@
+{
+  "subject_prop_id": 534570,
+  "address": "1508  EL CIELO",
+  "hood_cd": "T2440",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    513913,
+    809888,
+    513957,
+    534598,
+    534576,
+    534611,
+    534600,
+    534609,
+    534614,
+    534597,
+    514010,
+    534572
+  ],
+  "market_value": 974967.0,
+  "median_adjusted": 1146090.5,
+  "gap": -0.17551722263420197,
+  "comparison": [
+    {
+      "prop_id": 513913,
+      "market_value": 1184437.0,
+      "adj_land": -44280.0,
+      "adj_size": 3989,
+      "adj_age": 39227,
+      "adjusted_value": 1183373.0,
+      "gross_pct": 7.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 809888,
+      "market_value": 1304372.0,
+      "adj_land": 7185.0,
+      "adj_size": -5315,
+      "adj_age": -47797,
+      "adjusted_value": 1258445.0,
+      "gross_pct": 4.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513957,
+      "market_value": 985239.0,
+      "adj_land": 34127.0,
+      "adj_size": 6153,
+      "adj_age": 13275,
+      "adjusted_value": 1038794.0,
+      "gross_pct": 5.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534598,
+      "market_value": 999651.0,
+      "adj_land": 75306.0,
+      "adj_size": 16055,
+      "adj_age": 35967,
+      "adjusted_value": 1126979.0,
+      "gross_pct": 12.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534576,
+      "market_value": 1009136.0,
+      "adj_land": 77526.0,
+      "adj_size": -25364,
+      "adj_age": -14621,
+      "adjusted_value": 1046677.0,
+      "gross_pct": 11.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534611,
+      "market_value": 1069524.0,
+      "adj_land": -54549.0,
+      "adj_size": -24101,
+      "adj_age": 26374,
+      "adjusted_value": 1017248.0,
+      "gross_pct": 9.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534600,
+      "market_value": 1069957.0,
+      "adj_land": 66288.0,
+      "adj_size": 32923,
+      "adj_age": -31225,
+      "adjusted_value": 1137943.0,
+      "gross_pct": 12.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534609,
+      "market_value": 1222527.0,
+      "adj_land": -45974.0,
+      "adj_size": 35931,
+      "adj_age": 16419,
+      "adjusted_value": 1228903.0,
+      "gross_pct": 8.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534614,
+      "market_value": 1123942.0,
+      "adj_land": -8998.0,
+      "adj_size": 36219,
+      "adj_age": 15186,
+      "adjusted_value": 1166349.0,
+      "gross_pct": 5.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534597,
+      "market_value": 1013387.0,
+      "adj_land": 67203.0,
+      "adj_size": 38841,
+      "adj_age": 21749,
+      "adjusted_value": 1141180.0,
+      "gross_pct": 12.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 514010,
+      "market_value": 1356666.0,
+      "adj_land": -148339.0,
+      "adj_size": -48799,
+      "adj_age": -8527,
+      "adjusted_value": 1151001.0,
+      "gross_pct": 15.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534572,
+      "market_value": 1249496.0,
+      "adj_land": 7024.0,
+      "adj_size": -59268,
+      "adj_age": 27027,
+      "adjusted_value": 1224279.0,
+      "gross_pct": 7.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 29,
+      "usable": 13
+    }
+  ],
+  "seconds": 15.78,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 534570,
+    "address": "1508  EL CIELO",
+    "neighborhood": "T2440",
+    "living_area_sqft": 3756.0,
+    "year_built": 2007,
+    "tcad_market_value": 974967.0,
+    "outcome": "no_case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 1146090.5,
+    "gap_pct": -17.6,
+    "comparables": [
+      {
+        "prop_id": 513913,
+        "market_value": 1184437.0,
+        "adj_land": -44280.0,
+        "adj_size": 3989,
+        "adj_age": 39227,
+        "adjusted_value": 1183373.0,
+        "gross_pct": 7.4,
+        "flags": []
+      },
+      {
+        "prop_id": 809888,
+        "market_value": 1304372.0,
+        "adj_land": 7185.0,
+        "adj_size": -5315,
+        "adj_age": -47797,
+        "adjusted_value": 1258445.0,
+        "gross_pct": 4.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513957,
+        "market_value": 985239.0,
+        "adj_land": 34127.0,
+        "adj_size": 6153,
+        "adj_age": 13275,
+        "adjusted_value": 1038794.0,
+        "gross_pct": 5.4,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 534598,
+        "market_value": 999651.0,
+        "adj_land": 75306.0,
+        "adj_size": 16055,
+        "adj_age": 35967,
+        "adjusted_value": 1126979.0,
+        "gross_pct": 12.7,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 534576,
+        "market_value": 1009136.0,
+        "adj_land": 77526.0,
+        "adj_size": -25364,
+        "adj_age": -14621,
+        "adjusted_value": 1046677.0,
+        "gross_pct": 11.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 534611,
+        "market_value": 1069524.0,
+        "adj_land": -54549.0,
+        "adj_size": -24101,
+        "adj_age": 26374,
+        "adjusted_value": 1017248.0,
+        "gross_pct": 9.8,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 534600,
+        "market_value": 1069957.0,
+        "adj_land": 66288.0,
+        "adj_size": 32923,
+        "adj_age": -31225,
+        "adjusted_value": 1137943.0,
+        "gross_pct": 12.2,
+        "flags": []
+      },
+      {
+        "prop_id": 534609,
+        "market_value": 1222527.0,
+        "adj_land": -45974.0,
+        "adj_size": 35931,
+        "adj_age": 16419,
+        "adjusted_value": 1228903.0,
+        "gross_pct": 8.0,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 534614,
+        "market_value": 1123942.0,
+        "adj_land": -8998.0,
+        "adj_size": 36219,
+        "adj_age": 15186,
+        "adjusted_value": 1166349.0,
+        "gross_pct": 5.4,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 534597,
+        "market_value": 1013387.0,
+        "adj_land": 67203.0,
+        "adj_size": 38841,
+        "adj_age": 21749,
+        "adjusted_value": 1141180.0,
+        "gross_pct": 12.6,
+        "flags": []
+      },
+      {
+        "prop_id": 514010,
+        "market_value": 1356666.0,
+        "adj_land": -148339.0,
+        "adj_size": -48799,
+        "adj_age": -8527,
+        "adjusted_value": 1151001.0,
+        "gross_pct": 15.2,
+        "flags": []
+      },
+      {
+        "prop_id": 534572,
+        "market_value": 1249496.0,
+        "adj_land": 7024.0,
+        "adj_size": -59268,
+        "adj_age": 27027,
+        "adjusted_value": 1224279.0,
+        "gross_pct": 7.5,
+        "flags": [
+          "F3"
+        ]
+      }
+    ]
+  },
+  "summary": "According to 2026 TCAD records, subject property 534570 at 1508 EL CIELO has a tcad_market_value of 974967.0. The median_adjusted_value is 1146090.5, and the gap_pct listed is -17.6. This indicates the subject\u2019s listed value sits below the median adjusted value. In the CompWise comparison, two or three comparables by property ID help place 534570 in context: prop_id 513913 with adjusted_value 1183373.0, prop_id 809888 with adjusted_value 1258445.0, and prop_id 513957 with adjusted_value 1038794.0. These comparables show adjusted values around 1,038,794.0 to 1,258,445.0, illustrating variability among similar homes. Given these figures, the subject\u2019s tcad_market_value of 974967.0 does not appear out of line with similar properties, yielding the outcome no_case. These figures come from 2026 TCAD records.",
+  "summary_outcome": "no_case",
+  "model_calls": 1,
+  "input_tokens": 1191,
+  "output_tokens": 3502
+}

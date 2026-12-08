@@ -1,0 +1,171 @@
+{
+  "subject_prop_id": 513881,
+  "address": "2029  PALOS VERDES",
+  "hood_cd": "T2440",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    514004,
+    534598,
+    513917,
+    513899,
+    513960,
+    513938,
+    513883,
+    513957,
+    513879,
+    534609,
+    513913,
+    534614
+  ],
+  "market_value": 1218787.0,
+  "median_adjusted": 1285155.5,
+  "gap": -0.05445455194385893,
+  "comparison": [
+    {
+      "prop_id": 514004,
+      "market_value": 1232147.0,
+      "adj_land": 72503.0,
+      "adj_size": -557,
+      "adj_other": 232,
+      "adjusted_value": 1304325.0,
+      "gross_pct": 5.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534598,
+      "market_value": 999651.0,
+      "adj_land": 205751.0,
+      "adj_size": -783,
+      "adj_other": 63098,
+      "adjusted_value": 1267717.0,
+      "gross_pct": 27.0,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513917,
+      "market_value": 1319441.0,
+      "adj_land": -170185.0,
+      "adj_size": -1933,
+      "adj_other": 58304,
+      "adjusted_value": 1205627.0,
+      "gross_pct": 17.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513899,
+      "market_value": 1120958.0,
+      "adj_land": -16892.0,
+      "adj_size": 2122,
+      "adj_other": 59291,
+      "adjusted_value": 1165479.0,
+      "gross_pct": 7.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513960,
+      "market_value": 899272.0,
+      "adj_land": 172195.0,
+      "adj_size": -2179,
+      "adj_other": 115679,
+      "adjusted_value": 1184967.0,
+      "gross_pct": 32.3,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513938,
+      "market_value": 1092613.0,
+      "adj_land": 34501.0,
+      "adj_size": -3545,
+      "adj_other": 58503,
+      "adjusted_value": 1182072.0,
+      "gross_pct": 8.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513883,
+      "market_value": 1339171.0,
+      "adj_land": 4705.0,
+      "adj_size": 6292,
+      "adj_other": -47574,
+      "adjusted_value": 1302594.0,
+      "gross_pct": 4.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513957,
+      "market_value": 985239.0,
+      "adj_land": 164572.0,
+      "adj_size": -4949,
+      "adj_other": 69641,
+      "adjusted_value": 1214503.0,
+      "gross_pct": 24.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513879,
+      "market_value": 1292776.0,
+      "adj_land": -3920.0,
+      "adj_size": 6566,
+      "adj_other": 45340,
+      "adjusted_value": 1340762.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534609,
+      "market_value": 1222527.0,
+      "adj_land": 84471.0,
+      "adj_size": 7699,
+      "adj_other": 61075,
+      "adjusted_value": 1375772.0,
+      "gross_pct": 12.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513913,
+      "market_value": 1184437.0,
+      "adj_land": 86165.0,
+      "adj_size": -7453,
+      "adj_other": 95585,
+      "adjusted_value": 1358734.0,
+      "gross_pct": 16.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534614,
+      "market_value": 1123942.0,
+      "adj_land": 121447.0,
+      "adj_size": 8578,
+      "adj_other": 58488,
+      "adjusted_value": 1312455.0,
+      "gross_pct": 16.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 36,
+      "usable": 32
+    }
+  ],
+  "seconds": 0.27
+}

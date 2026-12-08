@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 279802,
+  "address": "1021 W BLACK LOCUST DR",
+  "hood_cd": "A5000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    280321,
+    280409,
+    379786,
+    280374,
+    428738,
+    428453,
+    280482,
+    279202,
+    280377,
+    280494,
+    280288,
+    444996
+  ],
+  "market_value": 300120.0,
+  "median_adjusted": 295156.5,
+  "gap": 0.016538384646141543,
+  "comparison": [
+    {
+      "prop_id": 280321,
+      "market_value": 303649.0,
+      "adj_land": 2922.0,
+      "adj_size": 129,
+      "adj_age": -2023,
+      "adjusted_value": 304677.0,
+      "gross_pct": 1.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 280409,
+      "market_value": 291142.0,
+      "adj_land": 2653.0,
+      "adj_size": -121,
+      "adj_age": -3791,
+      "adjusted_value": 289883.0,
+      "gross_pct": 2.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 379786,
+      "market_value": 300255.0,
+      "adj_land": 2115.0,
+      "adj_size": -378,
+      "adj_age": 0,
+      "adjusted_value": 301992.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 280374,
+      "market_value": 315268.0,
+      "adj_land": -11409.0,
+      "adj_size": -380,
+      "adj_age": -1996,
+      "adjusted_value": 301483.0,
+      "gross_pct": 4.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 428738,
+      "market_value": 248623.0,
+      "adj_land": 3134.0,
+      "adj_size": -375,
+      "adj_age": -1475,
+      "adjusted_value": 249907.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 428453,
+      "market_value": 281314.0,
+      "adj_land": 3027.0,
+      "adj_size": 575,
+      "adj_age": -5403,
+      "adjusted_value": 279513.0,
+      "gross_pct": 3.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 280482,
+      "market_value": 298300.0,
+      "adj_land": 2515.0,
+      "adj_size": -748,
+      "adj_age": 0,
+      "adjusted_value": 300067.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 279202,
+      "market_value": 267548.0,
+      "adj_land": 2911.0,
+      "adj_size": -632,
+      "adj_age": 1662,
+      "adjusted_value": 271489.0,
+      "gross_pct": 1.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 280377,
+      "market_value": 293216.0,
+      "adj_land": -366.0,
+      "adj_size": -718,
+      "adj_age": -1886,
+      "adjusted_value": 290246.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 280494,
+      "market_value": 297788.0,
+      "adj_land": 3027.0,
+      "adj_size": -748,
+      "adj_age": 1966,
+      "adjusted_value": 302033.0,
+      "gross_pct": 1.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 280288,
+      "market_value": 305266.0,
+      "adj_land": 2464.0,
+      "adj_size": -903,
+      "adj_age": 2035,
+      "adjusted_value": 308862.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 444996,
+      "market_value": 283137.0,
+      "adj_land": -492.0,
+      "adj_size": 799,
+      "adj_age": -5352,
+      "adjusted_value": 278092.0,
+      "gross_pct": 2.3,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 483,
+      "usable": 481
+    }
+  ],
+  "seconds": 0.08
+}

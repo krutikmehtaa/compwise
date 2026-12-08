@@ -1,0 +1,432 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 534570,
+  "address": "1508  EL CIELO",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    }
+  ],
+  "queue": [
+    513938,
+    534573,
+    513922,
+    513917,
+    514004,
+    513881,
+    513895,
+    513899
+  ],
+  "decisions": {
+    "513938": {
+      "decision": "keep",
+      "code": "F4",
+      "evidence": "Improvements for 513938 show a 1 FAM DWELLING (3707 sq ft living area) with attached garage (1035 sq ft), HVAC, bathroom, fireplace, and additional open porches; notable features include a pool (POOL RES CONC, area 1.0) and a spa (SPA CONCRETE, area 1.0). No second living unit observed.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "534573": {
+      "decision": "reject",
+      "code": "R6",
+      "evidence": "Improvements show ACCESSORY LIVING QUARTERS (2nd Floor, 835 sq ft) with HVAC, bathroom, deck, and attached 1st-floor components; presence of a 2nd living unit makes it unsuitable as a standard compare.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R6"
+      ]
+    },
+    "513922": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Improvements show a 2-story 1FAM dwelling (1st floor 2095 sq ft, 2nd floor 1367.5 sq ft) on a large lot (137,232 sq ft); lot size >2x subject's; presence of a pool and multiple decks. This makes it not a typical comparable.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513917": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Improvements show a 2-story 1FAM dwelling (1st floor 3687.5? Wait living area: 3687.5 on 1st floor and 2nd floor 0? Actually 513917 shows 1st floor 3687.5 and 2nd floor 0? The data indicates 3687.5 on 1st floor; But the subject line suggests 3687.5 living area; But the",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "514004": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Improvements show a 2-story 1FAM dwelling with first floor 2629 sq ft and second floor 1042 sq ft; lot size 138,520 sq ft is >2x subject's lot, which creates non-typical comparability.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513881": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Improvements show 1FAM dwelling with 1st floor 3666 sq ft and 2nd floor 0? plus large attached and detached garages, decks, and a big lot of 135,036 sq ft;Lot size over twice subject; this is not a typical comparable.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513895": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Improvements show a 2-story 1FAM dwelling (1st floor 3018 sq ft; 2nd floor 627 sq ft) on a large lot 158,122 sq ft (>2x subject). Pool, decks, and outdoor kitchen observed.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "513899": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Improvements show 2-story 1FAM dwelling with 1st floor 3353 sq ft and 2nd floor 288 sq ft on a lot of 131,115 sq ft; lot is >2x subject's, making it an outlier for comparison.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 513938
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 513938,
+        "decision": "keep",
+        "code": "F4",
+        "evidence": "Improvements for 513938 show a 1 FAM DWELLING (3707 sq ft living area) with attached garage (1035 sq ft), HVAC, bathroom, fireplace, and additional open porches; notable features include a pool (POOL RES CONC, area 1.0) and a spa (SPA CONCRETE, area 1.0). No second living unit observed."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 534573
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 534573,
+        "decision": "reject",
+        "code": "R6",
+        "evidence": "Improvements show ACCESSORY LIVING QUARTERS (2nd Floor, 835 sq ft) with HVAC, bathroom, deck, and attached 1st-floor components; presence of a 2nd living unit makes it unsuitable as a standard compare."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 513922
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 513922,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Improvements show a 2-story 1FAM dwelling (1st floor 2095 sq ft, 2nd floor 1367.5 sq ft) on a large lot (137,232 sq ft); lot size >2x subject's; presence of a pool and multiple decks. This makes it not a typical comparable."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 513917
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 513917,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Improvements show a 2-story 1FAM dwelling (1st floor 3687.5? Wait living area: 3687.5 on 1st floor and 2nd floor 0? Actually 513917 shows 1st floor 3687.5 and 2nd floor 0? The data indicates 3687.5 on 1st floor; But the subject line suggests 3687.5 living area; But the "
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 514004
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 514004,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Improvements show a 2-story 1FAM dwelling with first floor 2629 sq ft and second floor 1042 sq ft; lot size 138,520 sq ft is >2x subject's lot, which creates non-typical comparability."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 513881
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 513881,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Improvements show 1FAM dwelling with 1st floor 3666 sq ft and 2nd floor 0? plus large attached and detached garages, decks, and a big lot of 135,036 sq ft;Lot size over twice subject; this is not a typical comparable."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 513895
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 513895,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Improvements show a 2-story 1FAM dwelling (1st floor 3018 sq ft; 2nd floor 627 sq ft) on a large lot 158,122 sq ft (>2x subject). Pool, decks, and outdoor kitchen observed."
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 513899
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 513899,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Improvements show 2-story 1FAM dwelling with 1st floor 3353 sq ft and 2nd floor 288 sq ft on a lot of 131,115 sq ft; lot is >2x subject's, making it an outlier for comparison."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    513913,
+    809888,
+    513957,
+    513938,
+    534598,
+    534576,
+    534611,
+    534600,
+    534609,
+    534614,
+    534597,
+    514010
+  ],
+  "comparison": [
+    {
+      "prop_id": 513913,
+      "market_value": 1184437.0,
+      "adj_land": -44280.0,
+      "adj_size": 3989,
+      "adj_age": 39227,
+      "adjusted_value": 1183373.0,
+      "gross_pct": 7.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 809888,
+      "market_value": 1304372.0,
+      "adj_land": 7185.0,
+      "adj_size": -5315,
+      "adj_age": -47797,
+      "adjusted_value": 1258445.0,
+      "gross_pct": 4.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513957,
+      "market_value": 985239.0,
+      "adj_land": 34127.0,
+      "adj_size": 6153,
+      "adj_age": 13275,
+      "adjusted_value": 1038794.0,
+      "gross_pct": 5.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513938,
+      "market_value": 1092613.0,
+      "adj_land": -95944.0,
+      "adj_size": 8474,
+      "adj_age": 25642,
+      "adjusted_value": 1030785.0,
+      "gross_pct": 11.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534598,
+      "market_value": 999651.0,
+      "adj_land": 75306.0,
+      "adj_size": 16055,
+      "adj_age": 35967,
+      "adjusted_value": 1126979.0,
+      "gross_pct": 12.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534576,
+      "market_value": 1009136.0,
+      "adj_land": 77526.0,
+      "adj_size": -25364,
+      "adj_age": -14621,
+      "adjusted_value": 1046677.0,
+      "gross_pct": 11.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534611,
+      "market_value": 1069524.0,
+      "adj_land": -54549.0,
+      "adj_size": -24101,
+      "adj_age": 26374,
+      "adjusted_value": 1017248.0,
+      "gross_pct": 9.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534600,
+      "market_value": 1069957.0,
+      "adj_land": 66288.0,
+      "adj_size": 32923,
+      "adj_age": -31225,
+      "adjusted_value": 1137943.0,
+      "gross_pct": 12.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534609,
+      "market_value": 1222527.0,
+      "adj_land": -45974.0,
+      "adj_size": 35931,
+      "adj_age": 16419,
+      "adjusted_value": 1228903.0,
+      "gross_pct": 8.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534614,
+      "market_value": 1123942.0,
+      "adj_land": -8998.0,
+      "adj_size": 36219,
+      "adj_age": 15186,
+      "adjusted_value": 1166349.0,
+      "gross_pct": 5.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534597,
+      "market_value": 1013387.0,
+      "adj_land": 67203.0,
+      "adj_size": 38841,
+      "adj_age": 21749,
+      "adjusted_value": 1141180.0,
+      "gross_pct": 12.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 514010,
+      "market_value": 1356666.0,
+      "adj_land": -148339.0,
+      "adj_size": -48799,
+      "adj_age": -8527,
+      "adjusted_value": 1151001.0,
+      "gross_pct": 15.2,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 1139561.5,
+  "gap": -0.16882058572238856,
+  "market_value": 974967.0,
+  "sensitivity_ran": false,
+  "overrides": [
+    513938
+  ],
+  "model_calls": 17,
+  "input_tokens": 183502,
+  "output_tokens": 5628,
+  "seconds": 43.4
+}

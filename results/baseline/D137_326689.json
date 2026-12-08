@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 326689,
+  "address": "7906  TIFFANY DR",
+  "hood_cd": "J3000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    326713,
+    326717,
+    326723,
+    326772,
+    326802,
+    326813,
+    326818,
+    326827,
+    331186,
+    334963,
+    329514,
+    326205
+  ],
+  "market_value": 408709.0,
+  "median_adjusted": 429091.0,
+  "gap": -0.04986922235624858,
+  "comparison": [
+    {
+      "prop_id": 326713,
+      "market_value": 442981.0,
+      "adj_land": -13468.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 429513.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 326717,
+      "market_value": 428885.0,
+      "adj_land": 206.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 429091.0,
+      "gross_pct": 0.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 326723,
+      "market_value": 409824.0,
+      "adj_land": -748.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 409076.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 326772,
+      "market_value": 378713.0,
+      "adj_land": 780.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 379493.0,
+      "gross_pct": 0.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 326802,
+      "market_value": 428860.0,
+      "adj_land": 231.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 429091.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 326813,
+      "market_value": 374232.0,
+      "adj_land": 1191.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 375423.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 326818,
+      "market_value": 432844.0,
+      "adj_land": -3753.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 429091.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 326827,
+      "market_value": 427868.0,
+      "adj_land": 1223.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 429091.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 331186,
+      "market_value": 427764.0,
+      "adj_land": 1327.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 429091.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 334963,
+      "market_value": 431333.0,
+      "adj_land": 1313.0,
+      "adj_size": 0,
+      "adj_age": -6015,
+      "adjusted_value": 426631.0,
+      "gross_pct": 1.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 329514,
+      "market_value": 433610.0,
+      "adj_land": 47.0,
+      "adj_size": 0,
+      "adj_age": 8060,
+      "adjusted_value": 441717.0,
+      "gross_pct": 1.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 326205,
+      "market_value": 433524.0,
+      "adj_land": 702.0,
+      "adj_size": -138,
+      "adj_age": 4041,
+      "adjusted_value": 438129.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 636,
+      "usable": 595
+    }
+  ],
+  "seconds": 0.08
+}

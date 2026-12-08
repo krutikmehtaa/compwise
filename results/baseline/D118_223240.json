@@ -1,0 +1,192 @@
+{
+  "subject_prop_id": 223240,
+  "address": "610  ZENNIA ST",
+  "hood_cd": "Y1000",
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    226746,
+    225032,
+    228044,
+    221537,
+    225237,
+    226703,
+    228140,
+    225218,
+    225192,
+    225219,
+    226731,
+    223297
+  ],
+  "market_value": 565314.0,
+  "median_adjusted": 523365.5,
+  "gap": 0.0742038937652349,
+  "comparison": [
+    {
+      "prop_id": 226746,
+      "market_value": 500261.0,
+      "adj_land": 42198.0,
+      "adj_size": 137,
+      "adj_age": -9297,
+      "adjusted_value": 533299.0,
+      "gross_pct": 10.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 225032,
+      "market_value": 553467.0,
+      "adj_land": -4294.0,
+      "adj_size": -708,
+      "adj_age": -7706,
+      "adjusted_value": 540759.0,
+      "gross_pct": 2.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 228044,
+      "market_value": 549528.0,
+      "adj_land": 2087.0,
+      "adj_size": -1003,
+      "adj_age": -5853,
+      "adjusted_value": 544759.0,
+      "gross_pct": 1.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 221537,
+      "market_value": 549937.0,
+      "adj_land": 1120.0,
+      "adj_size": -1425,
+      "adj_age": 0,
+      "adjusted_value": 549632.0,
+      "gross_pct": 0.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 225237,
+      "market_value": 539505.0,
+      "adj_land": -766.0,
+      "adj_size": -2389,
+      "adj_age": -3644,
+      "adjusted_value": 532706.0,
+      "gross_pct": 1.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 226703,
+      "market_value": 375781.0,
+      "adj_land": 103929.0,
+      "adj_size": 2410,
+      "adj_age": -6159,
+      "adjusted_value": 475961.0,
+      "gross_pct": 29.9,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 228140,
+      "market_value": 471350.0,
+      "adj_land": 17206.0,
+      "adj_size": 2684,
+      "adj_age": -3961,
+      "adjusted_value": 487279.0,
+      "gross_pct": 5.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 225218,
+      "market_value": 459683.0,
+      "adj_land": 3876.0,
+      "adj_size": 2589,
+      "adj_age": -1070,
+      "adjusted_value": 465078.0,
+      "gross_pct": 1.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 225192,
+      "market_value": 520269.0,
+      "adj_land": -26205.0,
+      "adj_size": 3647,
+      "adj_age": -1375,
+      "adjusted_value": 496336.0,
+      "gross_pct": 6.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 225219,
+      "market_value": 517763.0,
+      "adj_land": 3876.0,
+      "adj_size": -4849,
+      "adj_age": 0,
+      "adjusted_value": 516790.0,
+      "gross_pct": 1.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 226731,
+      "market_value": 486546.0,
+      "adj_land": 46717.0,
+      "adj_size": 5515,
+      "adj_age": -8837,
+      "adjusted_value": 529941.0,
+      "gross_pct": 12.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 223297,
+      "market_value": 482467.0,
+      "adj_land": 2150.0,
+      "adj_size": 4198,
+      "adj_age": -2562,
+      "adjusted_value": 486253.0,
+      "gross_pct": 1.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 41,
+      "usable": 35
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 0.1
+}

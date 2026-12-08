@@ -1,0 +1,177 @@
+{
+  "subject_prop_id": 302577,
+  "address": "2807  RAE DELL AVE",
+  "hood_cd": "L2000",
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    100574,
+    103983,
+    100660,
+    100450,
+    987872,
+    102444,
+    103985,
+    103986,
+    102636,
+    102491,
+    302582,
+    100598
+  ],
+  "market_value": 974709.0,
+  "median_adjusted": 862271.5,
+  "gap": 0.11535494183392171,
+  "comparison": [
+    {
+      "prop_id": 100574,
+      "market_value": 1063454.0,
+      "adj_land": -99765.0,
+      "adj_size": -122,
+      "adj_age": 5023,
+      "adjusted_value": 968590.0,
+      "gross_pct": 9.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 103983,
+      "market_value": 967490.0,
+      "adj_land": -128391.0,
+      "adj_size": 868,
+      "adj_age": 0,
+      "adjusted_value": 839967.0,
+      "gross_pct": 13.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 100660,
+      "market_value": 1052652.0,
+      "adj_land": -74400.0,
+      "adj_size": -5448,
+      "adj_age": 0,
+      "adjusted_value": 972804.0,
+      "gross_pct": 7.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 100450,
+      "market_value": 756108.0,
+      "adj_land": 104663.0,
+      "adj_size": -7273,
+      "adj_age": 7411,
+      "adjusted_value": 860909.0,
+      "gross_pct": 15.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 987872,
+      "market_value": 913943.0,
+      "adj_land": 71128.0,
+      "adj_size": -13852,
+      "adj_age": 8175,
+      "adjusted_value": 979394.0,
+      "gross_pct": 10.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 102444,
+      "market_value": 795471.0,
+      "adj_land": 44259.0,
+      "adj_size": 7821,
+      "adj_age": 0,
+      "adjusted_value": 847551.0,
+      "gross_pct": 6.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 103985,
+      "market_value": 911496.0,
+      "adj_land": -74490.0,
+      "adj_size": 7653,
+      "adj_age": -4978,
+      "adjusted_value": 839681.0,
+      "gross_pct": 9.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 103986,
+      "market_value": 1135458.0,
+      "adj_land": -121440.0,
+      "adj_size": -18979,
+      "adj_age": 0,
+      "adjusted_value": 995039.0,
+      "gross_pct": 12.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 102636,
+      "market_value": 809225.0,
+      "adj_land": 13680.0,
+      "adj_size": -6947,
+      "adj_age": 3310,
+      "adjusted_value": 819268.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 102491,
+      "market_value": 755277.0,
+      "adj_land": 89046.0,
+      "adj_size": 9934,
+      "adj_age": 6588,
+      "adjusted_value": 860845.0,
+      "gross_pct": 14.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 302582,
+      "market_value": 902292.0,
+      "adj_land": 42960.0,
+      "adj_size": 18860,
+      "adj_age": 6981,
+      "adjusted_value": 971093.0,
+      "gross_pct": 7.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 100598,
+      "market_value": 748168.0,
+      "adj_land": 97625.0,
+      "adj_size": 11179,
+      "adj_age": 6662,
+      "adjusted_value": 863634.0,
+      "gross_pct": 15.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 21,
+      "usable": 20
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 0.1
+}

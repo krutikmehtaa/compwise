@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 939436,
+  "address": "10608  GONZALES RANGER PASS",
+  "hood_cd": "C13000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    939422,
+    939457,
+    939498,
+    939508,
+    939380,
+    898018,
+    937504,
+    898021,
+    881592,
+    881595,
+    881608,
+    881632
+  ],
+  "market_value": 352011.0,
+  "median_adjusted": 364531.0,
+  "gap": -0.03556707034723347,
+  "comparison": [
+    {
+      "prop_id": 939422,
+      "market_value": 342564.0,
+      "adj_land": -6703.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 335861.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 939457,
+      "market_value": 366294.0,
+      "adj_land": -2458.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 363836.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 939498,
+      "market_value": 367084.0,
+      "adj_land": -3247.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 363837.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 939508,
+      "market_value": 338856.0,
+      "adj_land": -203.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 338653.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 939380,
+      "market_value": 383646.0,
+      "adj_land": -2307.0,
+      "adj_size": -3700,
+      "adj_age": 0,
+      "adjusted_value": 377639.0,
+      "gross_pct": 1.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 898018,
+      "market_value": 382240.0,
+      "adj_land": 0.0,
+      "adj_size": -3871,
+      "adj_age": 0,
+      "adjusted_value": 378369.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 937504,
+      "market_value": 383296.0,
+      "adj_land": 0.0,
+      "adj_size": -3886,
+      "adj_age": 0,
+      "adjusted_value": 379410.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 898021,
+      "market_value": 371506.0,
+      "adj_land": 0.0,
+      "adj_size": -3716,
+      "adj_age": -2565,
+      "adjusted_value": 365225.0,
+      "gross_pct": 1.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 881592,
+      "market_value": 365795.0,
+      "adj_land": 902.0,
+      "adj_size": -3646,
+      "adj_age": 7552,
+      "adjusted_value": 370603.0,
+      "gross_pct": 3.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 881595,
+      "market_value": 372592.0,
+      "adj_land": -3134.0,
+      "adj_size": -3686,
+      "adj_age": 7635,
+      "adjusted_value": 373407.0,
+      "gross_pct": 3.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 881608,
+      "market_value": 351717.0,
+      "adj_land": -2195.0,
+      "adj_size": -3397,
+      "adj_age": 7037,
+      "adjusted_value": 353162.0,
+      "gross_pct": 3.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 881632,
+      "market_value": 358228.0,
+      "adj_land": 0.0,
+      "adj_size": -3523,
+      "adj_age": 7298,
+      "adjusted_value": 362003.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 164,
+      "usable": 164
+    }
+  ],
+  "seconds": 0.08
+}

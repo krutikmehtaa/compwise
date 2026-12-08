@@ -1,0 +1,175 @@
+{
+  "subject_prop_id": 222273,
+  "address": "1426  BRIARCLIFF BLVD",
+  "hood_cd": "D7009",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    222341,
+    213820,
+    222396,
+    222351,
+    213653,
+    221998,
+    216993,
+    218810,
+    216682,
+    225597,
+    220776,
+    213642
+  ],
+  "market_value": 480130.0,
+  "median_adjusted": 471150.5,
+  "gap": 0.018702226480328245,
+  "comparison": [
+    {
+      "prop_id": 222341,
+      "market_value": 492379.0,
+      "adj_land": -5349.0,
+      "adj_size": 422,
+      "adj_age": 0,
+      "adjusted_value": 487452.0,
+      "gross_pct": 1.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 213820,
+      "market_value": 431333.0,
+      "adj_land": 52645.0,
+      "adj_size": -417,
+      "adj_age": -12214,
+      "adjusted_value": 471347.0,
+      "gross_pct": 15.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 222396,
+      "market_value": 488258.0,
+      "adj_land": -893.0,
+      "adj_size": -632,
+      "adj_age": 3087,
+      "adjusted_value": 489820.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 222351,
+      "market_value": 446327.0,
+      "adj_land": -22900.0,
+      "adj_size": -668,
+      "adj_age": 0,
+      "adjusted_value": 422759.0,
+      "gross_pct": 5.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 213653,
+      "market_value": 430633.0,
+      "adj_land": -445.0,
+      "adj_size": -686,
+      "adj_age": -7547,
+      "adjusted_value": 421955.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 221998,
+      "market_value": 452068.0,
+      "adj_land": -75.0,
+      "adj_size": -932,
+      "adj_age": 8201,
+      "adjusted_value": 459262.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 216993,
+      "market_value": 437016.0,
+      "adj_land": 50653.0,
+      "adj_size": -1263,
+      "adj_age": -15452,
+      "adjusted_value": 470954.0,
+      "gross_pct": 15.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 218810,
+      "market_value": 439928.0,
+      "adj_land": -72.0,
+      "adj_size": -1422,
+      "adj_age": 5225,
+      "adjusted_value": 443659.0,
+      "gross_pct": 1.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 216682,
+      "market_value": 510000.0,
+      "adj_land": -10773.0,
+      "adj_size": -1962,
+      "adj_age": -3206,
+      "adjusted_value": 494059.0,
+      "gross_pct": 3.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 225597,
+      "market_value": 513259.0,
+      "adj_land": -2660.0,
+      "adj_size": -2255,
+      "adj_age": -9959,
+      "adjusted_value": 498385.0,
+      "gross_pct": 2.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 220776,
+      "market_value": 502319.0,
+      "adj_land": -1483.0,
+      "adj_size": -2406,
+      "adj_age": -12888,
+      "adjusted_value": 485542.0,
+      "gross_pct": 3.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 213642,
+      "market_value": 453918.0,
+      "adj_land": -895.0,
+      "adj_size": -2418,
+      "adj_age": -5488,
+      "adjusted_value": 445117.0,
+      "gross_pct": 1.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 103,
+      "usable": 95
+    }
+  ],
+  "seconds": 0.08
+}

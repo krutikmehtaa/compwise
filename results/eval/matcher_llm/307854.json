@@ -1,0 +1,126 @@
+{
+  "subject_prop_id": 307854,
+  "address": "3300  SOUTH OAK DR",
+  "hood_cd": "K3009",
+  "outcome": "abstain",
+  "reason": "A1",
+  "tier": 3,
+  "comps": [
+    305230,
+    307701,
+    305231
+  ],
+  "market_value": 612786.0,
+  "median_adjusted": 525757.0,
+  "gap": 0.14202184775761847,
+  "comparison": [
+    {
+      "prop_id": 305230,
+      "market_value": 575183.0,
+      "adj_land": 30572.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 605755.0,
+      "gross_pct": 5.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 307701,
+      "market_value": 553159.0,
+      "adj_land": -7230.0,
+      "adj_size": -18506,
+      "adj_age": -1666,
+      "adjusted_value": 525757.0,
+      "gross_pct": 5.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 305231,
+      "market_value": 511198.0,
+      "adj_land": 35389.0,
+      "adj_size": -22740,
+      "adj_age": 0,
+      "adjusted_value": 523847.0,
+      "gross_pct": 11.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 1,
+      "usable": 1
+    },
+    {
+      "tier": 2,
+      "found": 3,
+      "usable": 2
+    },
+    {
+      "tier": 3,
+      "found": 4,
+      "usable": 3
+    }
+  ],
+  "seconds": 25.47,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 307854,
+    "address": "3300  SOUTH OAK DR",
+    "neighborhood": "K3009",
+    "living_area_sqft": 864.0,
+    "year_built": 1961,
+    "tcad_market_value": 612786.0,
+    "outcome": "abstain",
+    "reason": "A1",
+    "reason_meaning": "fewer than 5 usable comparables",
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 3,
+    "median_adjusted_value": 525757.0,
+    "gap_pct": 14.2,
+    "comparables": [
+      {
+        "prop_id": 305230,
+        "market_value": 575183.0,
+        "adj_land": 30572.0,
+        "adj_size": 0,
+        "adj_age": 0,
+        "adjusted_value": 605755.0,
+        "gross_pct": 5.3,
+        "flags": []
+      },
+      {
+        "prop_id": 307701,
+        "market_value": 553159.0,
+        "adj_land": -7230.0,
+        "adj_size": -18506,
+        "adj_age": -1666,
+        "adjusted_value": 525757.0,
+        "gross_pct": 5.0,
+        "flags": []
+      },
+      {
+        "prop_id": 305231,
+        "market_value": 511198.0,
+        "adj_land": 35389.0,
+        "adj_size": -22740,
+        "adj_age": 0,
+        "adjusted_value": 523847.0,
+        "gross_pct": 11.4,
+        "flags": []
+      }
+    ]
+  },
+  "summary": "From the 2026 TCAD records, the subject property 307854 located at 3300 SOUTH OAK DR has tcad_market_value 612786.0, living_area_sqft 864.0, year_built 1961. The median_adjusted_value is 525757.0 and the gap_pct is 14.2. The outcome is abstain due to fewer than 5 usable comparables (A1). The rules specify a min_comparables of 5, a case_gap_pct of 5, and a sensitivity_agreement_pct of 80. Comparables available are: 305230 (market_value 575183.0, adjusted_value 605755.0); 307701 (market_value 553159.0, adjusted_value 525757.0); and 305231 (market_value 511198.0, adjusted_value 523847.0). These three comparables provide data, but do not meet the min_comparables threshold. The figures cited come from 2026 TCAD records. This explanation mentions the subject\u2019s ID (307854), its address, the median_adjusted_value, the computed gap, and the three comparables by property ID as required.",
+  "summary_outcome": "abstain",
+  "model_calls": 1,
+  "input_tokens": 530,
+  "output_tokens": 5918
+}

@@ -1,0 +1,119 @@
+{
+  "subject_prop_id": 305366,
+  "address": "3003  MENCHACA RD",
+  "hood_cd": "K3009",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    307678,
+    305968,
+    305889,
+    305970,
+    305200,
+    307852,
+    307718,
+    307719
+  ],
+  "market_value": 638632.0,
+  "median_adjusted": 728120.5,
+  "gap": -0.14012529907677662,
+  "comparison": [
+    {
+      "prop_id": 307678,
+      "market_value": 720611.0,
+      "adj_land": 23834.0,
+      "adj_size": -4689,
+      "adj_other": -4727,
+      "adjusted_value": 735029.0,
+      "gross_pct": 4.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 305968,
+      "market_value": 832628.0,
+      "adj_land": -25562.0,
+      "adj_size": -5983,
+      "adj_other": 0,
+      "adjusted_value": 801083.0,
+      "gross_pct": 3.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 305889,
+      "market_value": 778103.0,
+      "adj_land": 31845.0,
+      "adj_size": -6028,
+      "adj_other": -8508,
+      "adjusted_value": 795412.0,
+      "gross_pct": 6.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 305970,
+      "market_value": 765715.0,
+      "adj_land": 23354.0,
+      "adj_size": -8247,
+      "adj_other": 0,
+      "adjusted_value": 780822.0,
+      "gross_pct": 4.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 305200,
+      "market_value": 792997.0,
+      "adj_land": 28471.0,
+      "adj_size": -9748,
+      "adj_other": -90508,
+      "adjusted_value": 721212.0,
+      "gross_pct": 16.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 307852,
+      "market_value": 627300.0,
+      "adj_land": 39697.0,
+      "adj_size": -9968,
+      "adj_other": 0,
+      "adjusted_value": 657029.0,
+      "gross_pct": 7.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 307718,
+      "market_value": 588936.0,
+      "adj_land": 59455.0,
+      "adj_size": 11384,
+      "adj_other": 0,
+      "adjusted_value": 659775.0,
+      "gross_pct": 12.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 307719,
+      "market_value": 584526.0,
+      "adj_land": 61228.0,
+      "adj_size": -9645,
+      "adj_other": 0,
+      "adjusted_value": 636109.0,
+      "gross_pct": 12.1,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 9,
+      "usable": 8
+    }
+  ],
+  "seconds": 0.14
+}

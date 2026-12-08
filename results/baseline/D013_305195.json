@@ -1,0 +1,74 @@
+{
+  "subject_prop_id": 305195,
+  "address": "3004  PIN OAK CT",
+  "hood_cd": "K3009",
+  "outcome": "abstain",
+  "reason": "A1",
+  "tier": 3,
+  "comps": [
+    305193,
+    728143,
+    303259
+  ],
+  "market_value": 1727309.0,
+  "median_adjusted": 1483244.0,
+  "gap": 0.1412978222194176,
+  "comparison": [
+    {
+      "prop_id": 305193,
+      "market_value": 1369151.0,
+      "adj_land": 88613.0,
+      "adj_size": -3169,
+      "adj_age": 28649,
+      "adjusted_value": 1483244.0,
+      "gross_pct": 8.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 728143,
+      "market_value": 1343801.0,
+      "adj_land": 122358.0,
+      "adj_size": -64512,
+      "adj_age": 154137,
+      "adjusted_value": 1555784.0,
+      "gross_pct": 25.4,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 303259,
+      "market_value": 1306953.0,
+      "adj_land": 109679.0,
+      "adj_size": -69935,
+      "adj_age": 18277,
+      "adjusted_value": 1364974.0,
+      "gross_pct": 15.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 3,
+      "usable": 2
+    },
+    {
+      "tier": 2,
+      "found": 5,
+      "usable": 2
+    },
+    {
+      "tier": 3,
+      "found": 8,
+      "usable": 3
+    }
+  ],
+  "seconds": 0.07
+}

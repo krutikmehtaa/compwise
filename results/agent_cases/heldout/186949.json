@@ -1,0 +1,211 @@
+{
+  "subject_id": 186949,
+  "rules_version": "1.0",
+  "data_year": 2026,
+  "subject_profile": {
+    "prop_id": 186949,
+    "hood_cd": "T2100",
+    "class_cd": "R5",
+    "condition_cd": "A",
+    "living_area": 1530.0,
+    "yr_built": 2012,
+    "lot_sqft": 115870.0,
+    "baths": 2.0,
+    "has_pool": false,
+    "n_main_buildings": 1,
+    "n_second_units": 0,
+    "pct_complete": 100.0,
+    "ineligible_codes": []
+  },
+  "subject_value_context": {
+    "market_value": 644294.0,
+    "appraised_value": 644294.0
+  },
+  "limits": {
+    "max_model_turns": 24,
+    "max_tool_calls": 32,
+    "max_seconds": 120,
+    "max_errors": 3
+  },
+  "status": "awaiting_homeowner_review",
+  "outcome": "abstain",
+  "reason": "A1",
+  "model_turns": 4,
+  "tool_calls": 4,
+  "errors_in_row": 0,
+  "searched": {
+    "1": {
+      "found": 1,
+      "usable": 1,
+      "ranked_ids": [
+        186994
+      ]
+    }
+  },
+  "seen": {
+    "186994": {
+      "prop_id": 186994,
+      "hood_cd": "T2100",
+      "class_cd": "R5",
+      "condition_cd": "A",
+      "living_area": 1640.0,
+      "yr_built": 2010,
+      "lot_sqft": 136996.0,
+      "baths": 1.0,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    }
+  },
+  "inspected": [],
+  "decisions": {
+    "186994": {
+      "decision": "keep",
+      "code": "",
+      "note": "Tier 1 candidate; ordinary keep chosen due to closest physical match: hood T2100, class R5; living_area 1640 vs 1530; year_built 2010 vs 2012; lot 136,996 vs 115,870; 1 bath vs 2 baths; 1 main building; no pool."
+    }
+  },
+  "comparison": {
+    "rows": [
+      {
+        "prop_id": 186994,
+        "market_value": 661752.0,
+        "adj_land": -25196.0,
+        "adj_size": -27816,
+        "adj_age": 8294,
+        "adjusted_value": 617034.0,
+        "gross_pct": 9.3,
+        "flags": [],
+        "rejected": null
+      }
+    ],
+    "kept": [
+      186994
+    ],
+    "indicated_value": 617034.0,
+    "gap": 0.04230987716787678,
+    "subject_prop_id": 186949,
+    "subject_market_value": 644294.0,
+    "outcome": "abstain",
+    "reason": "A1",
+    "source": "every figure comes from homes.<column> for the prop_id on its row"
+  },
+  "sensitivity": null,
+  "review_variant": null,
+  "approved_at": null,
+  "corrections": [],
+  "prior_result": null,
+  "model_usage": {
+    "calls": 4,
+    "input_tokens": 8586,
+    "output_tokens": 1804
+  },
+  "elapsed_seconds": 11.84,
+  "trace": [
+    {
+      "tool": "search_roll",
+      "arguments": {
+        "subject_prop_id": 186949,
+        "tier": 1
+      },
+      "ok": true,
+      "result": {
+        "subject_prop_id": 186949,
+        "filters": {
+          "tier": 1,
+          "hood_cd": "T2100",
+          "class_cd": "R5",
+          "conditions": [
+            "A"
+          ],
+          "area_min": 1377,
+          "area_max": 1683,
+          "year_min": 2007,
+          "year_max": 2017
+        },
+        "n_found": 1,
+        "candidates": [
+          {
+            "prop_id": 186994,
+            "hood_cd": "T2100",
+            "class_cd": "R5",
+            "condition_cd": "A",
+            "living_area": 1640.0,
+            "yr_built": 2010,
+            "lot_sqft": 136996.0,
+            "baths": 1.0,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          }
+        ],
+        "n_usable": 1
+      }
+    },
+    {
+      "tool": "record_decision",
+      "arguments": {
+        "prop_id": 186994,
+        "decision": "keep",
+        "code": "",
+        "note": "Tier 1 candidate; ordinary keep chosen due to closest physical match: hood T2100, class R5; living_area 1640 vs 1530; year_built 2010 vs 2012; lot 136,996 vs 115,870; 1 bath vs 2 baths; 1 main building; no pool."
+      },
+      "ok": true,
+      "result": {
+        "prop_id": 186994,
+        "decision": "keep",
+        "code": "",
+        "note": "Tier 1 candidate; ordinary keep chosen due to closest physical match: hood T2100, class R5; living_area 1640 vs 1530; year_built 2010 vs 2012; lot 136,996 vs 115,870; 1 bath vs 2 baths; 1 main building; no pool."
+      }
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 186949,
+        "comp_prop_ids": [
+          186994
+        ]
+      },
+      "ok": true,
+      "result": {
+        "rows": [
+          {
+            "prop_id": 186994,
+            "market_value": 661752.0,
+            "adj_land": -25196.0,
+            "adj_size": -27816,
+            "adj_age": 8294,
+            "adjusted_value": 617034.0,
+            "gross_pct": 9.3,
+            "flags": [],
+            "rejected": null
+          }
+        ],
+        "kept": [
+          186994
+        ],
+        "indicated_value": 617034.0,
+        "gap": 0.04230987716787678,
+        "subject_prop_id": 186949,
+        "subject_market_value": 644294.0,
+        "outcome": "abstain",
+        "reason": "A1",
+        "source": "every figure comes from homes.<column> for the prop_id on its row"
+      }
+    },
+    {
+      "tool": "finish_case",
+      "arguments": {},
+      "ok": true,
+      "result": {
+        "outcome": "abstain",
+        "reason": "A1",
+        "status": "awaiting_homeowner_review"
+      }
+    }
+  ]
+}

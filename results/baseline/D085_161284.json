@@ -1,0 +1,191 @@
+{
+  "subject_prop_id": 161284,
+  "address": "8004  CANYON PARKE CT",
+  "hood_cd": "T1020",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    161318,
+    161307,
+    161283,
+    165180,
+    161301,
+    367207,
+    161274,
+    161303,
+    161359,
+    161286,
+    161295,
+    161255
+  ],
+  "market_value": 576025.0,
+  "median_adjusted": 651314.5,
+  "gap": -0.1307052645284493,
+  "comparison": [
+    {
+      "prop_id": 161318,
+      "market_value": 649881.0,
+      "adj_land": -3032.0,
+      "adj_size": 0,
+      "adj_age": 21559,
+      "adjusted_value": 668408.0,
+      "gross_pct": 3.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 161307,
+      "market_value": 661225.0,
+      "adj_land": -623.0,
+      "adj_size": 3423,
+      "adj_age": 4449,
+      "adjusted_value": 668474.0,
+      "gross_pct": 1.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 161283,
+      "market_value": 565255.0,
+      "adj_land": 87.0,
+      "adj_size": -2942,
+      "adj_age": 0,
+      "adjusted_value": 562400.0,
+      "gross_pct": 0.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 165180,
+      "market_value": 642895.0,
+      "adj_land": 4097.0,
+      "adj_size": 4935,
+      "adj_age": 17253,
+      "adjusted_value": 669180.0,
+      "gross_pct": 4.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 161301,
+      "market_value": 610316.0,
+      "adj_land": -404.0,
+      "adj_size": -5930,
+      "adj_age": 0,
+      "adjusted_value": 603982.0,
+      "gross_pct": 1.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 367207,
+      "market_value": 678394.0,
+      "adj_land": -2469.0,
+      "adj_size": -8934,
+      "adj_age": 18410,
+      "adjusted_value": 685401.0,
+      "gross_pct": 4.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 161274,
+      "market_value": 657096.0,
+      "adj_land": -25779.0,
+      "adj_size": -11097,
+      "adj_age": 12469,
+      "adjusted_value": 632689.0,
+      "gross_pct": 7.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 161303,
+      "market_value": 708027.0,
+      "adj_land": -66089.0,
+      "adj_size": 12789,
+      "adj_age": -8525,
+      "adjusted_value": 646202.0,
+      "gross_pct": 12.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 161359,
+      "market_value": 656361.0,
+      "adj_land": -18449.0,
+      "adj_size": 16631,
+      "adj_age": 0,
+      "adjusted_value": 654543.0,
+      "gross_pct": 5.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 161286,
+      "market_value": 642216.0,
+      "adj_land": -2406.0,
+      "adj_size": 24352,
+      "adj_age": 0,
+      "adjusted_value": 664162.0,
+      "gross_pct": 4.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 161295,
+      "market_value": 674647.0,
+      "adj_land": -3082.0,
+      "adj_size": -23479,
+      "adj_age": 0,
+      "adjusted_value": 648086.0,
+      "gross_pct": 3.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 161255,
+      "market_value": 610124.0,
+      "adj_land": -56711.0,
+      "adj_size": 20463,
+      "adj_age": 16887,
+      "adjusted_value": 590763.0,
+      "gross_pct": 15.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 23,
+      "usable": 23
+    }
+  ],
+  "seconds": 0.06
+}

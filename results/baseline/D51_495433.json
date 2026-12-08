@@ -1,0 +1,152 @@
+{
+  "subject_prop_id": 495433,
+  "address": "9102  ATWATER CV",
+  "hood_cd": "N2000",
+  "outcome": "case",
+  "reason": null,
+  "tier": 2,
+  "comps": [
+    495311,
+    495382,
+    495481,
+    495479,
+    495506,
+    495478,
+    495477,
+    495485,
+    495482,
+    818429
+  ],
+  "market_value": 5130786.0,
+  "median_adjusted": 4836363.0,
+  "gap": 0.05738360555283342,
+  "comparison": [
+    {
+      "prop_id": 495311,
+      "market_value": 4325000.0,
+      "adj_land": -113735.0,
+      "adj_size": 3459,
+      "adj_other": 181201,
+      "adjusted_value": 4395925.0,
+      "gross_pct": 6.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495382,
+      "market_value": 3900000.0,
+      "adj_land": 408676.0,
+      "adj_size": 6722,
+      "adj_other": 127096,
+      "adjusted_value": 4442494.0,
+      "gross_pct": 13.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495481,
+      "market_value": 4620615.0,
+      "adj_land": 505430.0,
+      "adj_size": 49708,
+      "adj_other": 164261,
+      "adjusted_value": 5340014.0,
+      "gross_pct": 15.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495479,
+      "market_value": 3880500.0,
+      "adj_land": 514715.0,
+      "adj_size": -41087,
+      "adj_other": 188765,
+      "adjusted_value": 4542893.0,
+      "gross_pct": 19.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495506,
+      "market_value": 4486783.0,
+      "adj_land": 485745.0,
+      "adj_size": 69400,
+      "adj_other": 149566,
+      "adjusted_value": 5191494.0,
+      "gross_pct": 15.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495478,
+      "market_value": 3725500.0,
+      "adj_land": 509144.0,
+      "adj_size": 84283,
+      "adj_other": 187839,
+      "adjusted_value": 4506766.0,
+      "gross_pct": 21.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495477,
+      "market_value": 4600000.0,
+      "adj_land": 515086.0,
+      "adj_size": -119994,
+      "adj_other": 173286,
+      "adjusted_value": 5168378.0,
+      "gross_pct": 17.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495485,
+      "market_value": 4200000.0,
+      "adj_land": 388738.0,
+      "adj_size": 208979,
+      "adj_other": 172688,
+      "adjusted_value": 4970405.0,
+      "gross_pct": 18.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495482,
+      "market_value": 4015000.0,
+      "adj_land": 463832.0,
+      "adj_size": 202433,
+      "adj_other": 176040,
+      "adjusted_value": 4857305.0,
+      "gross_pct": 21.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 818429,
+      "market_value": 4595225.0,
+      "adj_land": -156155.0,
+      "adj_size": 201012,
+      "adj_other": 175339,
+      "adjusted_value": 4815421.0,
+      "gross_pct": 11.6,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 6,
+      "usable": 6
+    },
+    {
+      "tier": 2,
+      "found": 11,
+      "usable": 10
+    },
+    {
+      "sensitivity": 0.923,
+      "stands": true
+    }
+  ],
+  "seconds": 0.6
+}

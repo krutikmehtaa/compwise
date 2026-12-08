@@ -1,0 +1,133 @@
+{
+  "subject_prop_id": 495477,
+  "address": "9101  CAMELBACK DR",
+  "hood_cd": "N2000",
+  "outcome": "abstain",
+  "reason": "A2",
+  "tier": 3,
+  "comps": [
+    495490,
+    495479,
+    495496,
+    495472,
+    495481,
+    495506,
+    495478,
+    495482
+  ],
+  "market_value": 4600000.0,
+  "median_adjusted": 4333191.0,
+  "gap": 0.05800195652173913,
+  "comparison": [
+    {
+      "prop_id": 495490,
+      "market_value": 5172819.0,
+      "adj_land": 0.0,
+      "adj_size": 82906,
+      "adj_age": -655539,
+      "adjusted_value": 4600186.0,
+      "gross_pct": 14.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495479,
+      "market_value": 3880500.0,
+      "adj_land": -371.0,
+      "adj_size": 110135,
+      "adj_age": 0,
+      "adjusted_value": 3990264.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495496,
+      "market_value": 4250650.0,
+      "adj_land": -43950.0,
+      "adj_size": -183200,
+      "adj_age": 0,
+      "adjusted_value": 4023500.0,
+      "gross_pct": 5.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495472,
+      "market_value": 4250000.0,
+      "adj_land": -3343.0,
+      "adj_size": -235753,
+      "adj_age": -54314,
+      "adjusted_value": 3956590.0,
+      "gross_pct": 6.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495481,
+      "market_value": 4620615.0,
+      "adj_land": -9656.0,
+      "adj_size": 369124,
+      "adj_age": -30800,
+      "adjusted_value": 4949283.0,
+      "gross_pct": 8.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495506,
+      "market_value": 4486783.0,
+      "adj_land": -29341.0,
+      "adj_size": 398827,
+      "adj_age": 0,
+      "adjusted_value": 4856269.0,
+      "gross_pct": 9.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495478,
+      "market_value": 3725500.0,
+      "adj_land": -5942.0,
+      "adj_size": 368524,
+      "adj_age": -21886,
+      "adjusted_value": 4066196.0,
+      "gross_pct": 10.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495482,
+      "market_value": 4015000.0,
+      "adj_land": -51254.0,
+      "adj_size": 645584,
+      "adj_age": 0,
+      "adjusted_value": 4609330.0,
+      "gross_pct": 17.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 6,
+      "usable": 3
+    },
+    {
+      "tier": 2,
+      "found": 10,
+      "usable": 6
+    },
+    {
+      "tier": 3,
+      "found": 15,
+      "usable": 8
+    },
+    {
+      "sensitivity": 0.636,
+      "stands": false
+    }
+  ],
+  "seconds": 0.11
+}

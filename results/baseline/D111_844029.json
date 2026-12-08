@@ -1,0 +1,171 @@
+{
+  "subject_prop_id": 844029,
+  "address": "21300  HINES LN",
+  "hood_cd": "A7500",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    860559,
+    860851,
+    807276,
+    844015,
+    738919,
+    738912,
+    830265,
+    807286,
+    807256,
+    859047,
+    844035,
+    859087
+  ],
+  "market_value": 571142.0,
+  "median_adjusted": 570752.5,
+  "gap": 0.0006819670064537365,
+  "comparison": [
+    {
+      "prop_id": 860559,
+      "market_value": 569422.0,
+      "adj_land": 6454.0,
+      "adj_size": 0,
+      "adj_age": -4910,
+      "adjusted_value": 570966.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 860851,
+      "market_value": 520710.0,
+      "adj_land": 864.0,
+      "adj_size": 0,
+      "adj_age": -4367,
+      "adjusted_value": 517207.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 807276,
+      "market_value": 573139.0,
+      "adj_land": -11300.0,
+      "adj_size": -5610,
+      "adj_age": 14310,
+      "adjusted_value": 570539.0,
+      "gross_pct": 5.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 844015,
+      "market_value": 559259.0,
+      "adj_land": 11438.0,
+      "adj_size": 6483,
+      "adj_age": 0,
+      "adjusted_value": 577180.0,
+      "gross_pct": 3.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 738919,
+      "market_value": 570623.0,
+      "adj_land": 5902.0,
+      "adj_size": -10121,
+      "adj_age": 14750,
+      "adjusted_value": 581154.0,
+      "gross_pct": 5.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 738912,
+      "market_value": 575887.0,
+      "adj_land": 2328.0,
+      "adj_size": -10635,
+      "adj_age": 9867,
+      "adjusted_value": 577447.0,
+      "gross_pct": 4.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 830265,
+      "market_value": 583305.0,
+      "adj_land": -8778.0,
+      "adj_size": -10555,
+      "adj_age": 9793,
+      "adjusted_value": 573765.0,
+      "gross_pct": 5.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 807286,
+      "market_value": 534828.0,
+      "adj_land": 680.0,
+      "adj_size": -9714,
+      "adj_age": 13520,
+      "adjusted_value": 539314.0,
+      "gross_pct": 4.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 807256,
+      "market_value": 500533.0,
+      "adj_land": 2421.0,
+      "adj_size": -9013,
+      "adj_age": 16724,
+      "adjusted_value": 510665.0,
+      "gross_pct": 5.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 859047,
+      "market_value": 548898.0,
+      "adj_land": 750.0,
+      "adj_size": -12262,
+      "adj_age": -4648,
+      "adjusted_value": 532738.0,
+      "gross_pct": 3.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 844035,
+      "market_value": 517303.0,
+      "adj_land": 5686.0,
+      "adj_size": -11979,
+      "adj_age": 4381,
+      "adjusted_value": 515391.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 859087,
+      "market_value": 644585.0,
+      "adj_land": -673.0,
+      "adj_size": -15285,
+      "adj_age": -11181,
+      "adjusted_value": 617446.0,
+      "gross_pct": 4.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 53,
+      "usable": 53
+    }
+  ],
+  "seconds": 0.12
+}

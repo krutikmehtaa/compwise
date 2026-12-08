@@ -1,0 +1,231 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 235217,
+  "address": "602 W CROSLIN ST",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "abstain",
+      "reason": "A2",
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "abstain",
+      "reason": "A2",
+      "tier": 1
+    },
+    {
+      "stage": "after A2 check",
+      "outcome": "abstain",
+      "reason": "A2",
+      "tier": 1
+    }
+  ],
+  "queue": [
+    228942
+  ],
+  "decisions": {
+    "228942": {
+      "decision": "keep",
+      "code": "",
+      "evidence": "Candidate 228942: 1-family dwelling, 832 living area, year 1952. Improvements include two attached carports (CARPORT ATT 1ST, areas 260 and 236), an attached storage (STORAGE ATT, 112), and HVAC (HVAC RESIDENTIAL, 832) with a single bath (BATHROOM 1.0). Lot size 6,937 sq ft. No second living unit; no missing data flagged. The additional non-living features do not change living-area comparability.",
+      "round": "abstention check: dropping 228942 moves the gap the most. Check it for a physical or data reason; keep it unless the records show one",
+      "default": "keep",
+      "warnings": []
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 228942
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 228942
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 228942,
+        "decision": "keep",
+        "code": "",
+        "evidence": "Candidate 228942: 1-family dwelling, 832 living area, year 1952. Improvements include two attached carports (CARPORT ATT 1ST, areas 260 and 236), an attached storage (STORAGE ATT, 112), and HVAC (HVAC RESIDENTIAL, 832) with a single bath (BATHROOM 1.0). Lot size 6,937 sq ft. No second living unit; no missing data flagged. The additional non-living features do not change living-area comparability."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "abstain",
+  "reason": "A2",
+  "tier": 1,
+  "comps": [
+    228942,
+    230031,
+    230049,
+    230052,
+    230066,
+    230064,
+    230144,
+    228907,
+    230142,
+    233959,
+    228915,
+    235207
+  ],
+  "comparison": [
+    {
+      "prop_id": 228942,
+      "market_value": 265599.0,
+      "adj_land": 80.0,
+      "adj_size": 0,
+      "adj_age": -1125,
+      "adjusted_value": 264554.0,
+      "gross_pct": 0.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230031,
+      "market_value": 278843.0,
+      "adj_land": -26509.0,
+      "adj_size": -256,
+      "adj_age": -1287,
+      "adjusted_value": 250791.0,
+      "gross_pct": 10.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230049,
+      "market_value": 281684.0,
+      "adj_land": 15987.0,
+      "adj_size": 1730,
+      "adj_age": -3529,
+      "adjusted_value": 295872.0,
+      "gross_pct": 7.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230052,
+      "market_value": 296742.0,
+      "adj_land": 4266.0,
+      "adj_size": 2720,
+      "adj_age": -3662,
+      "adjusted_value": 300066.0,
+      "gross_pct": 3.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230066,
+      "market_value": 252720.0,
+      "adj_land": 2334.0,
+      "adj_size": 1355,
+      "adj_age": -1824,
+      "adjusted_value": 254585.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230064,
+      "market_value": 294138.0,
+      "adj_land": 2456.0,
+      "adj_size": 2589,
+      "adj_age": -4357,
+      "adjusted_value": 294826.0,
+      "gross_pct": 3.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230144,
+      "market_value": 314267.0,
+      "adj_land": -8949.0,
+      "adj_size": -3121,
+      "adj_age": -959,
+      "adjusted_value": 301238.0,
+      "gross_pct": 4.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 228907,
+      "market_value": 257383.0,
+      "adj_land": 1787.0,
+      "adj_size": -1842,
+      "adj_age": -2486,
+      "adjusted_value": 254842.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230142,
+      "market_value": 335713.0,
+      "adj_land": -37920.0,
+      "adj_size": 4462,
+      "adj_age": -883,
+      "adjusted_value": 301372.0,
+      "gross_pct": 12.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233959,
+      "market_value": 258841.0,
+      "adj_land": 2355.0,
+      "adj_size": -2430,
+      "adj_age": 2070,
+      "adjusted_value": 260836.0,
+      "gross_pct": 2.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 228915,
+      "market_value": 289254.0,
+      "adj_land": 6942.0,
+      "adj_size": -4639,
+      "adj_age": -3470,
+      "adjusted_value": 288087.0,
+      "gross_pct": 5.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235207,
+      "market_value": 260627.0,
+      "adj_land": 1341.0,
+      "adj_size": 3216,
+      "adj_age": 1576,
+      "adjusted_value": 266760.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 277423.5,
+  "gap": 0.0726460442043616,
+  "market_value": 299156.0,
+  "sensitivity_ran": true,
+  "overrides": [],
+  "model_calls": 4,
+  "input_tokens": 8099,
+  "output_tokens": 2227,
+  "seconds": 14.02
+}

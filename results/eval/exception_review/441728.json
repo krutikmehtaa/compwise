@@ -1,0 +1,170 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 441728,
+  "address": "17025  BLUE CANYON CV",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 3
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 3
+    }
+  ],
+  "queue": [
+    441689
+  ],
+  "decisions": {
+    "441689": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "Lot size is more than 2x subject: 656,449 sq ft vs subject 223,724 sq ft (ratio ~2.94x). Wildlife land segment of 598,950 sq ft included in lot; not a typical comparable. Improvements include barn 899 SF and other non-living-area structures; overall this substantially larger parcel makes it an unsuitable comparable.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441689
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441689
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441689,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "Lot size is more than 2x subject: 656,449 sq ft vs subject 223,724 sq ft (ratio ~2.94x). Wildlife land segment of 598,950 sq ft included in lot; not a typical comparable. Improvements include barn 899 SF and other non-living-area structures; overall this substantially larger parcel makes it an unsuitable comparable."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 3,
+  "comps": [
+    476347,
+    441730,
+    441621,
+    441687,
+    186984,
+    441678,
+    441732
+  ],
+  "comparison": [
+    {
+      "prop_id": 476347,
+      "market_value": 1729124.0,
+      "adj_land": -97899.0,
+      "adj_size": -3235,
+      "adj_age": 65456,
+      "adjusted_value": 1693446.0,
+      "gross_pct": 9.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441730,
+      "market_value": 1715431.0,
+      "adj_land": 363.0,
+      "adj_size": -32190,
+      "adj_age": 41811,
+      "adjusted_value": 1725415.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441621,
+      "market_value": 1685309.0,
+      "adj_land": 1966.0,
+      "adj_size": -107606,
+      "adj_age": 245731,
+      "adjusted_value": 1825400.0,
+      "gross_pct": 21.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441687,
+      "market_value": 1971167.0,
+      "adj_land": 5200.0,
+      "adj_size": -145725,
+      "adj_age": -33085,
+      "adjusted_value": 1797557.0,
+      "gross_pct": 9.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 186984,
+      "market_value": 1344000.0,
+      "adj_land": 54211.0,
+      "adj_size": 123289,
+      "adj_age": -107611,
+      "adjusted_value": 1413889.0,
+      "gross_pct": 21.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441678,
+      "market_value": 1496840.0,
+      "adj_land": 22101.0,
+      "adj_size": 321779,
+      "adj_age": -203463,
+      "adjusted_value": 1637257.0,
+      "gross_pct": 36.6,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441732,
+      "market_value": 1466778.0,
+      "adj_land": 779.0,
+      "adj_size": 311711,
+      "adj_age": 34364,
+      "adjusted_value": 1813632.0,
+      "gross_pct": 23.6,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 1725415.0,
+  "gap": -0.09378902619771202,
+  "market_value": 1577466.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 4,
+  "input_tokens": 12216,
+  "output_tokens": 3103,
+  "seconds": 17.17
+}

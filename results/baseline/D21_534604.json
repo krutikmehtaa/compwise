@@ -1,0 +1,173 @@
+{
+  "subject_prop_id": 534604,
+  "address": "1536  EL CIELO",
+  "hood_cd": "T2440",
+  "outcome": "case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    534590,
+    513876,
+    534612,
+    534588,
+    513890,
+    513862,
+    514000,
+    513995,
+    534603,
+    513936,
+    534591,
+    513932
+  ],
+  "market_value": 843911.0,
+  "median_adjusted": 786206.5,
+  "gap": 0.0683774710840361,
+  "comparison": [
+    {
+      "prop_id": 534590,
+      "market_value": 646395.0,
+      "adj_land": 140057.0,
+      "adj_size": -590,
+      "adj_other": 7599,
+      "adjusted_value": 793461.0,
+      "gross_pct": 22.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513876,
+      "market_value": 631676.0,
+      "adj_land": 100926.0,
+      "adj_size": -632,
+      "adj_other": 24313,
+      "adjusted_value": 756283.0,
+      "gross_pct": 19.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534612,
+      "market_value": 888640.0,
+      "adj_land": -13206.0,
+      "adj_size": 1938,
+      "adj_other": 10567,
+      "adjusted_value": 887939.0,
+      "gross_pct": 2.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534588,
+      "market_value": 751111.0,
+      "adj_land": 100601.0,
+      "adj_size": -1895,
+      "adj_other": 29412,
+      "adjusted_value": 879229.0,
+      "gross_pct": 17.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513890,
+      "market_value": 622904.0,
+      "adj_land": 93303.0,
+      "adj_size": -1431,
+      "adj_other": 31235,
+      "adjusted_value": 746011.0,
+      "gross_pct": 20.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513862,
+      "market_value": 690421.0,
+      "adj_land": 74791.0,
+      "adj_size": -1866,
+      "adj_other": 56845,
+      "adjusted_value": 820191.0,
+      "gross_pct": 19.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 514000,
+      "market_value": 708364.0,
+      "adj_land": -39185.0,
+      "adj_size": -1460,
+      "adj_other": 56845,
+      "adjusted_value": 724564.0,
+      "gross_pct": 13.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513995,
+      "market_value": 964765.0,
+      "adj_land": -111215.0,
+      "adj_size": 2782,
+      "adj_other": -1150,
+      "adjusted_value": 855182.0,
+      "gross_pct": 11.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534603,
+      "market_value": 876379.0,
+      "adj_land": -160582.0,
+      "adj_size": -1900,
+      "adj_other": 25328,
+      "adjusted_value": 739225.0,
+      "gross_pct": 21.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 513936,
+      "market_value": 659641.0,
+      "adj_land": 55188.0,
+      "adj_size": -3226,
+      "adj_other": 56845,
+      "adjusted_value": 768448.0,
+      "gross_pct": 17.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534591,
+      "market_value": 771747.0,
+      "adj_land": 138752.0,
+      "adj_size": -5299,
+      "adj_other": -118531,
+      "adjusted_value": 786669.0,
+      "gross_pct": 34.0,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513932,
+      "market_value": 700074.0,
+      "adj_land": 71523.0,
+      "adj_size": 5343,
+      "adj_other": 8804,
+      "adjusted_value": 785744.0,
+      "gross_pct": 12.2,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 28,
+      "usable": 28
+    },
+    {
+      "sensitivity": 1.0,
+      "stands": true
+    }
+  ],
+  "seconds": 0.32
+}

@@ -1,0 +1,1391 @@
+{
+  "subject_id": 495500,
+  "rules_version": "1.0",
+  "data_year": 2026,
+  "subject_profile": {
+    "prop_id": 495500,
+    "hood_cd": "N2000",
+    "class_cd": "R2",
+    "condition_cd": "A",
+    "living_area": 5495.0,
+    "yr_built": 2017,
+    "lot_sqft": 46566.0,
+    "baths": 5.5,
+    "has_pool": true,
+    "n_main_buildings": 1,
+    "n_second_units": 0,
+    "pct_complete": 100.0,
+    "ineligible_codes": []
+  },
+  "subject_value_context": {
+    "market_value": 3236218.0,
+    "appraised_value": 3236218.0
+  },
+  "limits": {
+    "max_model_turns": 24,
+    "max_tool_calls": 32,
+    "max_seconds": 120,
+    "max_errors": 3
+  },
+  "status": "awaiting_homeowner_review",
+  "outcome": "abstain",
+  "reason": "A6",
+  "model_turns": 16,
+  "tool_calls": 16,
+  "errors_in_row": 0,
+  "searched": {
+    "1": {
+      "found": 17,
+      "usable": 10,
+      "ranked_ids": [
+        495499,
+        495418,
+        495487,
+        495281,
+        375100,
+        563916,
+        495296,
+        495318,
+        495302,
+        495406,
+        495413,
+        563912,
+        495421,
+        521562,
+        495291,
+        495488,
+        495425
+      ]
+    }
+  },
+  "seen": {
+    "495499": {
+      "prop_id": 495499,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5495.0,
+      "yr_built": 2016,
+      "lot_sqft": 52533.0,
+      "baths": 5.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "495418": {
+      "prop_id": 495418,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5492.0,
+      "yr_built": 2017,
+      "lot_sqft": 43560.0,
+      "baths": 4.5,
+      "has_pool": true,
+      "n_main_buildings": 2,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R6"
+      ]
+    },
+    "495487": {
+      "prop_id": 495487,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5502.0,
+      "yr_built": 2021,
+      "lot_sqft": 44039.0,
+      "baths": 4.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "495281": {
+      "prop_id": 495281,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5479.0,
+      "yr_built": 2021,
+      "lot_sqft": 106417.0,
+      "baths": 5.0,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "375100": {
+      "prop_id": 375100,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5466.0,
+      "yr_built": 2022,
+      "lot_sqft": 44213.0,
+      "baths": 4.5,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "563916": {
+      "prop_id": 563916,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5533.0,
+      "yr_built": 2014,
+      "lot_sqft": 153462.0,
+      "baths": 5.0,
+      "has_pool": true,
+      "n_main_buildings": 2,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R6",
+        "R7"
+      ]
+    },
+    "495296": {
+      "prop_id": 495296,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5425.0,
+      "yr_built": 2014,
+      "lot_sqft": 57369.0,
+      "baths": 2.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "495318": {
+      "prop_id": 495318,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5612.5,
+      "yr_built": 2018,
+      "lot_sqft": 140002.0,
+      "baths": 4.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "495302": {
+      "prop_id": 495302,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5643.0,
+      "yr_built": 2012,
+      "lot_sqft": 109292.0,
+      "baths": 5.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "495406": {
+      "prop_id": 495406,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5650.0,
+      "yr_built": 2015,
+      "lot_sqft": 45128.0,
+      "baths": 5.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "495413": {
+      "prop_id": 495413,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5658.5,
+      "yr_built": 2012,
+      "lot_sqft": 45390.0,
+      "baths": 5.5,
+      "has_pool": false,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "563912": {
+      "prop_id": 563912,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5255.0,
+      "yr_built": 2014,
+      "lot_sqft": 128414.0,
+      "baths": 5.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "495421": {
+      "prop_id": 495421,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5776.0,
+      "yr_built": 2014,
+      "lot_sqft": 54798.0,
+      "baths": 5.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "521562": {
+      "prop_id": 521562,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5778.0,
+      "yr_built": 2021,
+      "lot_sqft": 141788.0,
+      "baths": 6.0,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": [
+        "R7"
+      ]
+    },
+    "495291": {
+      "prop_id": 495291,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5804.0,
+      "yr_built": 2021,
+      "lot_sqft": 49963.0,
+      "baths": 4.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "495488": {
+      "prop_id": 495488,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5813.9,
+      "yr_built": 2016,
+      "lot_sqft": 43996.0,
+      "baths": 5.0,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    },
+    "495425": {
+      "prop_id": 495425,
+      "hood_cd": "N2000",
+      "class_cd": "R2",
+      "condition_cd": "A",
+      "living_area": 5945.5,
+      "yr_built": 2012,
+      "lot_sqft": 46348.0,
+      "baths": 6.5,
+      "has_pool": true,
+      "n_main_buildings": 1,
+      "n_second_units": 0,
+      "pct_complete": 100.0,
+      "warnings": []
+    }
+  },
+  "inspected": [
+    563916
+  ],
+  "decisions": {
+    "495499": {
+      "decision": "keep",
+      "code": "",
+      "note": "Top-ranked match; 5495 living_area; 2016 build; pool; 5.5 baths; no warnings; aligns with target."
+    },
+    "495418": {
+      "decision": "reject",
+      "code": "R6",
+      "note": "R6 warning; two main buildings; potential structural/ configuration differences; not as close a match."
+    },
+    "495487": {
+      "decision": "keep",
+      "code": "",
+      "note": "Second closest usable; 5502 living area; 2021; pool; 4.5 baths; no warnings."
+    },
+    "495281": {
+      "decision": "reject",
+      "code": "R7",
+      "note": "R7 warning; large lot; mismatch with subject; not as close a match."
+    },
+    "375100": {
+      "decision": "keep",
+      "code": "",
+      "note": "Next closest usable; 5466 living area; 2022; pool false; acceptable."
+    },
+    "563916": {
+      "decision": "reject",
+      "code": "R6",
+      "note": "R6: two main buildings; large lot; not as close a match."
+    },
+    "495296": {
+      "decision": "keep",
+      "code": "",
+      "note": "Fourth closest usable; 5425 living area; 2014; 2.5 baths; pool."
+    },
+    "495318": {
+      "decision": "reject",
+      "code": "R7",
+      "note": "R7 warning; not as close; multi-building concerns."
+    },
+    "495302": {
+      "decision": "reject",
+      "code": "R7",
+      "note": "R7 warning; not as close; layout differences."
+    },
+    "495406": {
+      "decision": "keep",
+      "code": "",
+      "note": "Fifth closest usable; 5650 living area; 2015; pool."
+    },
+    "495413": {
+      "decision": "keep",
+      "code": "",
+      "note": "Sixth closest usable; 5658.5 living area; 2012; pool false; close enough."
+    },
+    "563912": {
+      "decision": "reject",
+      "code": "R7",
+      "note": "R7 warning; not as close; large lot; differences."
+    },
+    "495421": {
+      "decision": "keep",
+      "code": "",
+      "note": "Seventh kept; 5776 living area; 2014; pool;"
+    }
+  },
+  "comparison": null,
+  "sensitivity": null,
+  "review_variant": null,
+  "approved_at": null,
+  "corrections": [],
+  "prior_result": null,
+  "model_usage": {
+    "calls": 17,
+    "input_tokens": 230807,
+    "output_tokens": 20446
+  },
+  "elapsed_seconds": 120.307,
+  "trace": [
+    {
+      "tool": "search_roll",
+      "arguments": {
+        "subject_prop_id": 495500,
+        "tier": 1
+      },
+      "ok": true,
+      "result": {
+        "subject_prop_id": 495500,
+        "filters": {
+          "tier": 1,
+          "hood_cd": "N2000",
+          "class_cd": "R2",
+          "conditions": [
+            "A"
+          ],
+          "area_min": 4946,
+          "area_max": 6045,
+          "year_min": 2012,
+          "year_max": 2022
+        },
+        "n_found": 17,
+        "candidates": [
+          {
+            "prop_id": 495499,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5495.0,
+            "yr_built": 2016,
+            "lot_sqft": 52533.0,
+            "baths": 5.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 495418,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5492.0,
+            "yr_built": 2017,
+            "lot_sqft": 43560.0,
+            "baths": 4.5,
+            "has_pool": true,
+            "n_main_buildings": 2,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R6"
+            ]
+          },
+          {
+            "prop_id": 495487,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5502.0,
+            "yr_built": 2021,
+            "lot_sqft": 44039.0,
+            "baths": 4.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 495281,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5479.0,
+            "yr_built": 2021,
+            "lot_sqft": 106417.0,
+            "baths": 5.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 375100,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5466.0,
+            "yr_built": 2022,
+            "lot_sqft": 44213.0,
+            "baths": 4.5,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 563916,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5533.0,
+            "yr_built": 2014,
+            "lot_sqft": 153462.0,
+            "baths": 5.0,
+            "has_pool": true,
+            "n_main_buildings": 2,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R6",
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 495296,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5425.0,
+            "yr_built": 2014,
+            "lot_sqft": 57369.0,
+            "baths": 2.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 495318,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5612.5,
+            "yr_built": 2018,
+            "lot_sqft": 140002.0,
+            "baths": 4.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 495302,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5643.0,
+            "yr_built": 2012,
+            "lot_sqft": 109292.0,
+            "baths": 5.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 495406,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5650.0,
+            "yr_built": 2015,
+            "lot_sqft": 45128.0,
+            "baths": 5.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 495413,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5658.5,
+            "yr_built": 2012,
+            "lot_sqft": 45390.0,
+            "baths": 5.5,
+            "has_pool": false,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 563912,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5255.0,
+            "yr_built": 2014,
+            "lot_sqft": 128414.0,
+            "baths": 5.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 495421,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5776.0,
+            "yr_built": 2014,
+            "lot_sqft": 54798.0,
+            "baths": 5.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 521562,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5778.0,
+            "yr_built": 2021,
+            "lot_sqft": 141788.0,
+            "baths": 6.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": [
+              "R7"
+            ]
+          },
+          {
+            "prop_id": 495291,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5804.0,
+            "yr_built": 2021,
+            "lot_sqft": 49963.0,
+            "baths": 4.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 495488,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5813.9,
+            "yr_built": 2016,
+            "lot_sqft": 43996.0,
+            "baths": 5.0,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          },
+          {
+            "prop_id": 495425,
+            "hood_cd": "N2000",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "living_area": 5945.5,
+            "yr_built": 2012,
+            "lot_sqft": 46348.0,
+            "baths": 6.5,
+            "has_pool": true,
+            "n_main_buildings": 1,
+            "n_second_units": 0,
+            "pct_complete": 100.0,
+            "warnings": []
+          }
+        ],
+        "n_usable": 10
+      }
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 495499,
+            "decision": "keep",
+            "code": "",
+            "note": "Top-ranked match; 5495 living_area; 2016 build; pool; 5.5 baths; no warnings; aligns with target."
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 495499,
+            "decision": "keep",
+            "code": "",
+            "note": "Top-ranked match; 5495 living_area; 2016 build; pool; 5.5 baths; no warnings; aligns with target."
+          }
+        ]
+      }
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 495500,
+        "comp_prop_ids": [
+          495499
+        ]
+      },
+      "ok": false,
+      "error": "keep the closest usable homes, up to 12"
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 495418,
+            "decision": "reject",
+            "code": "R6",
+            "note": "R6 warning; two main buildings; potential structural/ configuration differences; not as close a match."
+          },
+          {
+            "prop_id": 495487,
+            "decision": "keep",
+            "code": "",
+            "note": "Second closest usable; 5502 living area; 2021; pool; 4.5 baths; no warnings."
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 495418,
+            "decision": "reject",
+            "code": "R6",
+            "note": "R6 warning; two main buildings; potential structural/ configuration differences; not as close a match."
+          },
+          {
+            "prop_id": 495487,
+            "decision": "keep",
+            "code": "",
+            "note": "Second closest usable; 5502 living area; 2021; pool; 4.5 baths; no warnings."
+          }
+        ]
+      }
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 495500,
+        "comp_prop_ids": [
+          495499,
+          495487
+        ]
+      },
+      "ok": false,
+      "error": "keep the closest usable homes, up to 12"
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 495281,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning; large lot; mismatch with subject; not as close a match."
+          },
+          {
+            "prop_id": 375100,
+            "decision": "keep",
+            "code": "",
+            "note": "Next closest usable; 5466 living area; 2022; pool false; acceptable."
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 495281,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning; large lot; mismatch with subject; not as close a match."
+          },
+          {
+            "prop_id": 375100,
+            "decision": "keep",
+            "code": "",
+            "note": "Next closest usable; 5466 living area; 2022; pool false; acceptable."
+          }
+        ]
+      }
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 495500,
+        "comp_prop_ids": [
+          495499,
+          495487,
+          375100
+        ]
+      },
+      "ok": false,
+      "error": "keep the closest usable homes, up to 12"
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 563916
+      },
+      "ok": true,
+      "result": {
+        "prop_id": 563916,
+        "segments": [
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "1ST",
+            "detail_desc": "1st Floor",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 4066.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "2ND",
+            "detail_desc": "2nd Floor",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 1467.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "041",
+            "detail_desc": "GARAGE ATT 1ST F",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 1142.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "031",
+            "detail_desc": "GARAGE DET 1ST F",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 1040.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "252",
+            "detail_desc": "BEDROOMS",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 4.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "251",
+            "detail_desc": "BATHROOM",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 4.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "250",
+            "detail_desc": "HALF BATHROOM",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 2.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "522",
+            "detail_desc": "FIREPLACE",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 3.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "011",
+            "detail_desc": "PORCH OPEN 1ST F",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 523.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "011",
+            "detail_desc": "PORCH OPEN 1ST F",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 144.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "011",
+            "detail_desc": "PORCH OPEN 1ST F",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 144.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "011",
+            "detail_desc": "PORCH OPEN 1ST F",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 1297.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "012",
+            "detail_desc": "PORCH OPEN 2ND F",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 144.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "095",
+            "detail_desc": "HVAC RESIDENTIAL",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 5533.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "604",
+            "detail_desc": "POOL RES CONC",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 1.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "447",
+            "detail_desc": "SPA CONCRETE",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 1.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "581",
+            "detail_desc": "STORAGE ATT",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 230.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "450",
+            "detail_desc": "SPORT COURT",
+            "class_cd": "A",
+            "condition_cd": "A",
+            "area": 3952.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "613",
+            "detail_desc": "TERRACE COVERED",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 468.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228002,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "571",
+            "detail_desc": "STORAGE DET",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 384.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228003,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "1ST",
+            "detail_desc": "1st Floor",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 320.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228003,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "2ND",
+            "detail_desc": "2nd Floor",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 1024.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228003,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "095",
+            "detail_desc": "HVAC RESIDENTIAL",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 1344.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228003,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "061",
+            "detail_desc": "CARPORT ATT 1ST",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 432.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228003,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "041",
+            "detail_desc": "GARAGE ATT 1ST F",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 392.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228003,
+            "imprv_type": "01",
+            "imprv_desc": "1 FAM DWELLING",
+            "detail_type": "012",
+            "detail_desc": "PORCH OPEN 2ND F",
+            "class_cd": "R2",
+            "condition_cd": "A",
+            "area": 32.0,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          },
+          {
+            "imprv_id": 8228004,
+            "imprv_type": "00",
+            "imprv_desc": "SOLAR ARRAY SYSTEM",
+            "detail_type": "411",
+            "detail_desc": "SOLAR DEVICES RESIDENTIAL",
+            "class_cd": "*",
+            "condition_cd": "A",
+            "area": 92.3,
+            "yr_built": 2014,
+            "pct_complete": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 563916,
+            "decision": "reject",
+            "code": "R6",
+            "note": "R6: two main buildings; large lot; not as close a match."
+          },
+          {
+            "prop_id": 495296,
+            "decision": "keep",
+            "code": "",
+            "note": "Fourth closest usable; 5425 living area; 2014; 2.5 baths; pool."
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 563916,
+            "decision": "reject",
+            "code": "R6",
+            "note": "R6: two main buildings; large lot; not as close a match."
+          },
+          {
+            "prop_id": 495296,
+            "decision": "keep",
+            "code": "",
+            "note": "Fourth closest usable; 5425 living area; 2014; 2.5 baths; pool."
+          }
+        ]
+      }
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 495500,
+        "comp_prop_ids": [
+          495499,
+          495487,
+          375100,
+          495296
+        ]
+      },
+      "ok": false,
+      "error": "keep the closest usable homes, up to 12"
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 495318,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning; not as close; multi-building concerns."
+          },
+          {
+            "prop_id": 495302,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning; not as close; layout differences."
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 495318,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning; not as close; multi-building concerns."
+          },
+          {
+            "prop_id": 495302,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning; not as close; layout differences."
+          }
+        ]
+      }
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 495406,
+            "decision": "keep",
+            "code": "",
+            "note": "Fifth closest usable; 5650 living area; 2015; pool."
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 495406,
+            "decision": "keep",
+            "code": "",
+            "note": "Fifth closest usable; 5650 living area; 2015; pool."
+          }
+        ]
+      }
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 495500,
+        "comp_prop_ids": [
+          495499,
+          495487,
+          375100,
+          495296,
+          495406
+        ]
+      },
+      "ok": false,
+      "error": "keep the closest usable homes, up to 12"
+    },
+    {
+      "event": "model_error",
+      "error": "ValueError"
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 495413,
+            "decision": "keep",
+            "code": "",
+            "note": "Sixth closest usable; 5658.5 living area; 2012; pool false; close enough."
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 495413,
+            "decision": "keep",
+            "code": "",
+            "note": "Sixth closest usable; 5658.5 living area; 2012; pool false; close enough."
+          }
+        ]
+      }
+    },
+    {
+      "tool": "compute_comparison",
+      "arguments": {
+        "subject_prop_id": 495500,
+        "comp_prop_ids": [
+          495499,
+          495487,
+          375100,
+          495296,
+          495406,
+          495413
+        ]
+      },
+      "ok": false,
+      "error": "keep the closest usable homes, up to 12"
+    },
+    {
+      "tool": "record_decisions",
+      "arguments": {
+        "decisions": [
+          {
+            "prop_id": 563912,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning; not as close; large lot; differences."
+          },
+          {
+            "prop_id": 495421,
+            "decision": "keep",
+            "code": "",
+            "note": "Seventh kept; 5776 living area; 2014; pool;"
+          }
+        ]
+      },
+      "ok": true,
+      "result": {
+        "decisions": [
+          {
+            "prop_id": 563912,
+            "decision": "reject",
+            "code": "R7",
+            "note": "R7 warning; not as close; large lot; differences."
+          },
+          {
+            "prop_id": 495421,
+            "decision": "keep",
+            "code": "",
+            "note": "Seventh kept; 5776 living area; 2014; pool;"
+          }
+        ]
+      }
+    },
+    {
+      "event": "run_limit",
+      "reason": "A6"
+    }
+  ]
+}

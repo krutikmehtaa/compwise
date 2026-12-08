@@ -1,0 +1,175 @@
+{
+  "subject_prop_id": 550778,
+  "address": "20216  FARM POND LN",
+  "hood_cd": "A7100",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    550808,
+    572349,
+    572404,
+    572418,
+    572432,
+    572438,
+    572406,
+    572429,
+    572414,
+    572417,
+    572420,
+    572412
+  ],
+  "market_value": 305566.0,
+  "median_adjusted": 327209.5,
+  "gap": -0.07083085159998168,
+  "comparison": [
+    {
+      "prop_id": 550808,
+      "market_value": 331781.0,
+      "adj_land": 6740.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 338521.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 572349,
+      "market_value": 295560.0,
+      "adj_land": 26800.0,
+      "adj_size": -1651,
+      "adj_age": -2182,
+      "adjusted_value": 318527.0,
+      "gross_pct": 10.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 572404,
+      "market_value": 318790.0,
+      "adj_land": -2848.0,
+      "adj_size": -1602,
+      "adj_age": -2117,
+      "adjusted_value": 312223.0,
+      "gross_pct": 2.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 572418,
+      "market_value": 331110.0,
+      "adj_land": 16230.0,
+      "adj_size": -1840,
+      "adj_age": -2431,
+      "adjusted_value": 343069.0,
+      "gross_pct": 6.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 572432,
+      "market_value": 282000.0,
+      "adj_land": 20970.0,
+      "adj_size": -1504,
+      "adj_age": -1988,
+      "adjusted_value": 299478.0,
+      "gross_pct": 8.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 572438,
+      "market_value": 333320.0,
+      "adj_land": 14020.0,
+      "adj_size": -1840,
+      "adj_age": -2431,
+      "adjusted_value": 343069.0,
+      "gross_pct": 5.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 572406,
+      "market_value": 343250.0,
+      "adj_land": -790.0,
+      "adj_size": -1803,
+      "adj_age": -4765,
+      "adjusted_value": 335892.0,
+      "gross_pct": 2.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 572429,
+      "market_value": 299533.0,
+      "adj_land": 9450.0,
+      "adj_size": -1549,
+      "adj_age": -4095,
+      "adjusted_value": 303339.0,
+      "gross_pct": 5.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 572414,
+      "market_value": 330346.0,
+      "adj_land": 10690.0,
+      "adj_size": 2740,
+      "adj_age": -4737,
+      "adjusted_value": 339039.0,
+      "gross_pct": 5.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 572417,
+      "market_value": 341933.0,
+      "adj_land": 19930.0,
+      "adj_size": 2981,
+      "adj_age": -5153,
+      "adjusted_value": 359691.0,
+      "gross_pct": 8.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 572420,
+      "market_value": 294591.0,
+      "adj_land": 13020.0,
+      "adj_size": 2353,
+      "adj_age": -4068,
+      "adjusted_value": 305896.0,
+      "gross_pct": 6.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 572412,
+      "market_value": 303366.0,
+      "adj_land": 18560.0,
+      "adj_size": 2519,
+      "adj_age": -8709,
+      "adjusted_value": 315736.0,
+      "gross_pct": 9.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 61,
+      "usable": 61
+    }
+  ],
+  "seconds": 0.11
+}

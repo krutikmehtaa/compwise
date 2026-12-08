@@ -1,0 +1,182 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 339811,
+  "address": "2702  BOBBY LN",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "no_case",
+      "reason": null,
+      "tier": 1
+    }
+  ],
+  "queue": [],
+  "decisions": {},
+  "trace": [],
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    339663,
+    340017,
+    486059,
+    339804,
+    339808,
+    339969,
+    339972,
+    339989,
+    339994,
+    334102,
+    334125,
+    334157
+  ],
+  "comparison": [
+    {
+      "prop_id": 339663,
+      "market_value": 392560.0,
+      "adj_land": -3028.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 389532.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 340017,
+      "market_value": 399294.0,
+      "adj_land": -9426.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 389868.0,
+      "gross_pct": 2.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 486059,
+      "market_value": 386036.0,
+      "adj_land": 3832.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 389868.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 339804,
+      "market_value": 385273.0,
+      "adj_land": 7699.0,
+      "adj_size": 147,
+      "adj_age": 0,
+      "adjusted_value": 393119.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 339808,
+      "market_value": 342645.0,
+      "adj_land": 7557.0,
+      "adj_size": 108,
+      "adj_age": 0,
+      "adjusted_value": 350310.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 339969,
+      "market_value": 380454.0,
+      "adj_land": 9343.0,
+      "adj_size": 144,
+      "adj_age": 0,
+      "adjusted_value": 389941.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 339972,
+      "market_value": 383229.0,
+      "adj_land": 6568.0,
+      "adj_size": 144,
+      "adj_age": 0,
+      "adjusted_value": 389941.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 339989,
+      "market_value": 403163.0,
+      "adj_land": -13366.0,
+      "adj_size": 144,
+      "adj_age": 0,
+      "adjusted_value": 389941.0,
+      "gross_pct": 3.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 339994,
+      "market_value": 388552.0,
+      "adj_land": 1245.0,
+      "adj_size": 144,
+      "adj_age": 0,
+      "adjusted_value": 389941.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 334102,
+      "market_value": 334000.0,
+      "adj_land": 8709.0,
+      "adj_size": 102,
+      "adj_age": 2259,
+      "adjusted_value": 345070.0,
+      "gross_pct": 3.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 334125,
+      "market_value": 376533.0,
+      "adj_land": 16006.0,
+      "adj_size": 146,
+      "adj_age": 3256,
+      "adjusted_value": 395941.0,
+      "gross_pct": 5.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 334157,
+      "market_value": 377868.0,
+      "adj_land": 14671.0,
+      "adj_size": 146,
+      "adj_age": 3256,
+      "adjusted_value": 395941.0,
+      "gross_pct": 4.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 389941.0,
+  "gap": -0.00018724286168651954,
+  "market_value": 389868.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.31
+}

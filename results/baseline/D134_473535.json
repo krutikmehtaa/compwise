@@ -1,0 +1,169 @@
+{
+  "subject_prop_id": 473535,
+  "address": "10306  LITTLE CREEK CIR",
+  "hood_cd": "P24000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    106144,
+    104876,
+    106175,
+    108627,
+    106242,
+    108619,
+    105116,
+    108736,
+    106250,
+    104957,
+    105048,
+    106415
+  ],
+  "market_value": 297290.0,
+  "median_adjusted": 349375.0,
+  "gap": -0.17519930034646305,
+  "comparison": [
+    {
+      "prop_id": 106144,
+      "market_value": 356790.0,
+      "adj_land": -7486.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 349304.0,
+      "gross_pct": 2.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 104876,
+      "market_value": 314185.0,
+      "adj_land": -432.0,
+      "adj_size": 0,
+      "adj_age": -2165,
+      "adjusted_value": 311588.0,
+      "gross_pct": 0.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 106175,
+      "market_value": 359123.0,
+      "adj_land": -4895.0,
+      "adj_size": 0,
+      "adj_age": 7708,
+      "adjusted_value": 361936.0,
+      "gross_pct": 3.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 108627,
+      "market_value": 350923.0,
+      "adj_land": 24358.0,
+      "adj_size": 1793,
+      "adj_age": -13899,
+      "adjusted_value": 363175.0,
+      "gross_pct": 11.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 106242,
+      "market_value": 349556.0,
+      "adj_land": 22351.0,
+      "adj_size": 1995,
+      "adj_age": -5492,
+      "adjusted_value": 368410.0,
+      "gross_pct": 8.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 108619,
+      "market_value": 348885.0,
+      "adj_land": 18830.0,
+      "adj_size": -2363,
+      "adj_age": -10817,
+      "adjusted_value": 354535.0,
+      "gross_pct": 9.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 105116,
+      "market_value": 319028.0,
+      "adj_land": 35439.0,
+      "adj_size": -2449,
+      "adj_age": -2572,
+      "adjusted_value": 349446.0,
+      "gross_pct": 12.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 108736,
+      "market_value": 359779.0,
+      "adj_land": -8654.0,
+      "adj_size": 2464,
+      "adj_age": -5077,
+      "adjusted_value": 348512.0,
+      "gross_pct": 4.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 106250,
+      "market_value": 342289.0,
+      "adj_land": 12433.0,
+      "adj_size": -2654,
+      "adj_age": -5149,
+      "adjusted_value": 346919.0,
+      "gross_pct": 5.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 104957,
+      "market_value": 325844.0,
+      "adj_land": 20274.0,
+      "adj_size": 3231,
+      "adj_age": -2488,
+      "adjusted_value": 346861.0,
+      "gross_pct": 8.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 105048,
+      "market_value": 318394.0,
+      "adj_land": -19031.0,
+      "adj_size": -2873,
+      "adj_age": 4041,
+      "adjusted_value": 300531.0,
+      "gross_pct": 8.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 106415,
+      "market_value": 362209.0,
+      "adj_land": -9483.0,
+      "adj_size": 4584,
+      "adj_age": -7663,
+      "adjusted_value": 349647.0,
+      "gross_pct": 6.0,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 59,
+      "usable": 51
+    }
+  ],
+  "seconds": 0.07
+}

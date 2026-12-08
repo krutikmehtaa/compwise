@@ -1,0 +1,485 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 441634,
+  "address": "12714  TRAILS END RD",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "abstain",
+      "reason": "A3",
+      "tier": 2
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "abstain",
+      "reason": "A3",
+      "tier": 2
+    }
+  ],
+  "queue": [
+    441693,
+    441622,
+    441725,
+    441731,
+    441685,
+    441605,
+    182149,
+    441718
+  ],
+  "decisions": {
+    "441693": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "R7 - lot size (202,554 sq ft) more than 2x subject's lot (69,783 sq ft); candidate has 1-family dwelling with 2 floors totaling living area 2, (improvements show lot far larger than subject; see lot size 202,554 vs subject 69,783.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "441622": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "R7 - lot size (141,134 sq ft) > 2x subject's (69,783 sq ft); 2x is 139,566; this is just over 2x; details show large lot and a 1-family dwelling with pool.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "441725": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "R7 - lot size (277,564 sq ft) > 2x subject's (69,783 sq ft); very large lot not typical; subject has 69k sq ft lot; candidate 277k sq ft.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "441731": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "R7 - lot size (232,436 sq ft) > 2x subject's (69,783 sq ft); large lot vs subject.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "441685": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "R7 - lot size (175,982 sq ft) > subject's 69,783 sq ft; large lot compares poorly.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "441605": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "R7 - lot size (333,670 sq ft) > subject's 69,783 sq ft; outsize lot for comparability.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "182149": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "R7 - lot size (222,156 sq ft) > subject's 69,783 sq ft; large lot.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    },
+    "441718": {
+      "decision": "reject",
+      "code": "R7",
+      "evidence": "R7 - lot size (259,618 sq ft) > subject's 69,783 sq ft; too large for comparability.",
+      "round": "review the unusual candidates near the default selection",
+      "default": "reject",
+      "warnings": [
+        "R7"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441693
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441622
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441725
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441731
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441685
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441605
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 182149
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_improvements",
+      "arguments": {
+        "prop_id": 441718
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441693
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441622
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441725
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441731
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441685
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441605
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 182149
+      },
+      "ok": true
+    },
+    {
+      "tool": "get_land",
+      "arguments": {
+        "prop_id": 441718
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441693,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "R7 - lot size (202,554 sq ft) more than 2x subject's lot (69,783 sq ft); candidate has 1-family dwelling with 2 floors totaling living area 2, (improvements show lot far larger than subject; see lot size 202,554 vs subject 69,783."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441622,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "R7 - lot size (141,134 sq ft) > 2x subject's (69,783 sq ft); 2x is 139,566; this is just over 2x; details show large lot and a 1-family dwelling with pool. "
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441725,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "R7 - lot size (277,564 sq ft) > 2x subject's (69,783 sq ft); very large lot not typical; subject has 69k sq ft lot; candidate 277k sq ft."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441731,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "R7 - lot size (232,436 sq ft) > 2x subject's (69,783 sq ft); large lot vs subject."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441685,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "R7 - lot size (175,982 sq ft) > subject's 69,783 sq ft; large lot compares poorly."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441605,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "R7 - lot size (333,670 sq ft) > subject's 69,783 sq ft; outsize lot for comparability."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 182149,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "R7 - lot size (222,156 sq ft) > subject's 69,783 sq ft; large lot."
+      },
+      "ok": true
+    },
+    {
+      "tool": "flag_record",
+      "arguments": {
+        "prop_id": 441718,
+        "decision": "reject",
+        "code": "R7",
+        "evidence": "R7 - lot size (259,618 sq ft) > subject's 69,783 sq ft; too large for comparability."
+      },
+      "ok": true
+    },
+    {
+      "tool": "finish_review",
+      "arguments": {},
+      "ok": true
+    }
+  ],
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 2,
+  "comps": [
+    441723,
+    186971,
+    441625,
+    441657,
+    186386,
+    441624,
+    186376,
+    186948,
+    441632,
+    441674,
+    441648,
+    441645
+  ],
+  "comparison": [
+    {
+      "prop_id": 441723,
+      "market_value": 844973.0,
+      "adj_land": -14303.0,
+      "adj_size": 233,
+      "adj_age": 0,
+      "adjusted_value": 830903.0,
+      "gross_pct": 1.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186971,
+      "market_value": 1095966.0,
+      "adj_land": -94200.0,
+      "adj_size": -13507,
+      "adj_age": 76609,
+      "adjusted_value": 1064868.0,
+      "gross_pct": 16.8,
+      "flags": [
+        "F2",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441625,
+      "market_value": 944370.0,
+      "adj_land": -116337.0,
+      "adj_size": -16109,
+      "adj_age": 13550,
+      "adjusted_value": 825474.0,
+      "gross_pct": 15.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441657,
+      "market_value": 793760.0,
+      "adj_land": -13709.0,
+      "adj_size": 16624,
+      "adj_age": -25180,
+      "adjusted_value": 771495.0,
+      "gross_pct": 7.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 186386,
+      "market_value": 787382.0,
+      "adj_land": 24036.0,
+      "adj_size": 21537,
+      "adj_age": -52869,
+      "adjusted_value": 780086.0,
+      "gross_pct": 12.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441624,
+      "market_value": 958767.0,
+      "adj_land": -140414.0,
+      "adj_size": -27037,
+      "adj_age": 66780,
+      "adjusted_value": 858096.0,
+      "gross_pct": 24.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 186376,
+      "market_value": 654000.0,
+      "adj_land": -52151.0,
+      "adj_size": 24706,
+      "adj_age": 45129,
+      "adjusted_value": 671684.0,
+      "gross_pct": 18.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186948,
+      "market_value": 728566.0,
+      "adj_land": -69058.0,
+      "adj_size": 29949,
+      "adj_age": 0,
+      "adjusted_value": 689457.0,
+      "gross_pct": 13.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441632,
+      "market_value": 602000.0,
+      "adj_land": 781.0,
+      "adj_size": 33671,
+      "adj_age": -9044,
+      "adjusted_value": 627408.0,
+      "gross_pct": 7.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441674,
+      "market_value": 835000.0,
+      "adj_land": -70719.0,
+      "adj_size": -43977,
+      "adj_age": -36824,
+      "adjusted_value": 683480.0,
+      "gross_pct": 18.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441648,
+      "market_value": 639000.0,
+      "adj_land": -7544.0,
+      "adj_size": -35594,
+      "adj_age": 19236,
+      "adjusted_value": 615098.0,
+      "gross_pct": 9.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441645,
+      "market_value": 642000.0,
+      "adj_land": 26140.0,
+      "adj_size": -38385,
+      "adj_age": 0,
+      "adjusted_value": 629755.0,
+      "gross_pct": 10.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 730476.0,
+  "gap": 0.024523262646226163,
+  "market_value": 748840.0,
+  "sensitivity_ran": false,
+  "overrides": [],
+  "model_calls": 25,
+  "input_tokens": 270463,
+  "output_tokens": 2658,
+  "seconds": 39.18
+}

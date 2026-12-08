@@ -1,0 +1,199 @@
+{
+  "subject_prop_id": 107862,
+  "address": "103  WESTBROOK DR",
+  "hood_cd": "M13000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 3,
+  "comps": [
+    111060,
+    110918,
+    113361,
+    110777,
+    110859,
+    110956,
+    107861,
+    107667,
+    107679,
+    110893,
+    111063,
+    110992
+  ],
+  "market_value": 1500912.0,
+  "median_adjusted": 1605646.5,
+  "gap": -0.06978057341136588,
+  "comparison": [
+    {
+      "prop_id": 111060,
+      "market_value": 1405650.0,
+      "adj_land": 85009.0,
+      "adj_size": -3081,
+      "adj_age": 30448,
+      "adjusted_value": 1518026.0,
+      "gross_pct": 8.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 110918,
+      "market_value": 1244794.0,
+      "adj_land": 330456.0,
+      "adj_size": 5154,
+      "adj_age": 52739,
+      "adjusted_value": 1633143.0,
+      "gross_pct": 31.2,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 113361,
+      "market_value": 1239685.0,
+      "adj_land": 346056.0,
+      "adj_size": -6544,
+      "adj_age": 46611,
+      "adjusted_value": 1625808.0,
+      "gross_pct": 32.2,
+      "flags": [
+        "F1",
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 110777,
+      "market_value": 1450644.0,
+      "adj_land": 355306.0,
+      "adj_size": -15952,
+      "adj_age": 93935,
+      "adjusted_value": 1883933.0,
+      "gross_pct": 32.1,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 110859,
+      "market_value": 1194932.0,
+      "adj_land": 352456.0,
+      "adj_size": -10098,
+      "adj_age": -7075,
+      "adjusted_value": 1530215.0,
+      "gross_pct": 30.9,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 110956,
+      "market_value": 1321269.0,
+      "adj_land": 331682.0,
+      "adj_size": 20088,
+      "adj_age": 61451,
+      "adjusted_value": 1734490.0,
+      "gross_pct": 31.3,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 107861,
+      "market_value": 1454775.0,
+      "adj_land": 48865.0,
+      "adj_size": 11602,
+      "adj_age": 1921,
+      "adjusted_value": 1517163.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 107667,
+      "market_value": 1522922.0,
+      "adj_land": 300172.0,
+      "adj_size": 35247,
+      "adj_age": 0,
+      "adjusted_value": 1858341.0,
+      "gross_pct": 22.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 107679,
+      "market_value": 1260195.0,
+      "adj_land": 337831.0,
+      "adj_size": 20377,
+      "adj_age": 2865,
+      "adjusted_value": 1621268.0,
+      "gross_pct": 28.7,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 110893,
+      "market_value": 1172698.0,
+      "adj_land": 315056.0,
+      "adj_size": 22966,
+      "adj_age": 31716,
+      "adjusted_value": 1542436.0,
+      "gross_pct": 31.5,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 111063,
+      "market_value": 1276420.0,
+      "adj_land": 74799.0,
+      "adj_size": 6340,
+      "adj_age": 6346,
+      "adjusted_value": 1363905.0,
+      "gross_pct": 6.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 110992,
+      "market_value": 1390241.0,
+      "adj_land": 136987.0,
+      "adj_size": 36916,
+      "adj_age": 25881,
+      "adjusted_value": 1590025.0,
+      "gross_pct": 14.4,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 4,
+      "usable": 4
+    },
+    {
+      "tier": 2,
+      "found": 5,
+      "usable": 4
+    },
+    {
+      "tier": 3,
+      "found": 20,
+      "usable": 18
+    }
+  ],
+  "seconds": 0.1
+}

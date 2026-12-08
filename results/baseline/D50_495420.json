@@ -1,0 +1,177 @@
+{
+  "subject_prop_id": 495420,
+  "address": "500  MARLY WAY",
+  "hood_cd": "N2000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 3,
+  "comps": [
+    495287,
+    495278,
+    495489,
+    495419,
+    495312,
+    495229,
+    375093,
+    375097,
+    495426,
+    856962,
+    495415,
+    495284
+  ],
+  "market_value": 2843561.0,
+  "median_adjusted": 2774661.5,
+  "gap": 0.024230005967869162,
+  "comparison": [
+    {
+      "prop_id": 495287,
+      "market_value": 2425772.0,
+      "adj_land": 293328.0,
+      "adj_size": 214,
+      "adj_other": -2875,
+      "adjusted_value": 2716439.0,
+      "gross_pct": 12.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495278,
+      "market_value": 2777704.0,
+      "adj_land": 291512.0,
+      "adj_size": 362,
+      "adj_other": -20257,
+      "adjusted_value": 3049321.0,
+      "gross_pct": 11.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495489,
+      "market_value": 2800000.0,
+      "adj_land": 200962.0,
+      "adj_size": -1372,
+      "adj_other": 62396,
+      "adjusted_value": 3061986.0,
+      "gross_pct": 9.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495419,
+      "market_value": 2600000.0,
+      "adj_land": 10864.0,
+      "adj_size": -1990,
+      "adj_other": 9780,
+      "adjusted_value": 2618654.0,
+      "gross_pct": 0.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495312,
+      "market_value": 2794612.0,
+      "adj_land": 329984.0,
+      "adj_size": -29758,
+      "adj_other": -13875,
+      "adjusted_value": 3080963.0,
+      "gross_pct": 13.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495229,
+      "market_value": 2516052.0,
+      "adj_land": 267340.0,
+      "adj_size": -24438,
+      "adj_other": 1042,
+      "adjusted_value": 2759996.0,
+      "gross_pct": 11.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 375093,
+      "market_value": 2636145.0,
+      "adj_land": 327828.0,
+      "adj_size": 32094,
+      "adj_other": -27474,
+      "adjusted_value": 2968593.0,
+      "gross_pct": 14.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 375097,
+      "market_value": 2325000.0,
+      "adj_land": 289810.0,
+      "adj_size": -33247,
+      "adj_other": 10517,
+      "adjusted_value": 2592080.0,
+      "gross_pct": 14.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495426,
+      "market_value": 2354437.0,
+      "adj_land": 457005.0,
+      "adj_size": -44134,
+      "adj_other": 5457,
+      "adjusted_value": 2772765.0,
+      "gross_pct": 21.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 856962,
+      "market_value": 2611947.0,
+      "adj_land": 299570.0,
+      "adj_size": 58594,
+      "adj_other": 62396,
+      "adjusted_value": 3032507.0,
+      "gross_pct": 16.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495415,
+      "market_value": 2518927.0,
+      "adj_land": 203190.0,
+      "adj_size": 50739,
+      "adj_other": 3702,
+      "adjusted_value": 2776558.0,
+      "gross_pct": 10.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 495284,
+      "market_value": 2275650.0,
+      "adj_land": 305131.0,
+      "adj_size": -38305,
+      "adj_other": 12413,
+      "adjusted_value": 2554889.0,
+      "gross_pct": 15.6,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 4,
+      "usable": 3
+    },
+    {
+      "tier": 2,
+      "found": 8,
+      "usable": 5
+    },
+    {
+      "tier": 3,
+      "found": 45,
+      "usable": 28
+    }
+  ],
+  "seconds": 0.44
+}

@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 447266,
+  "address": "9208  STRUIE LN",
+  "hood_cd": "J3000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    447277,
+    447261,
+    447239,
+    331397,
+    465750,
+    465681,
+    465702,
+    465705,
+    465739,
+    466049,
+    465758,
+    465773
+  ],
+  "market_value": 441314.0,
+  "median_adjusted": 435405.0,
+  "gap": 0.013389559361361752,
+  "comparison": [
+    {
+      "prop_id": 447277,
+      "market_value": 446301.0,
+      "adj_land": 490.0,
+      "adj_size": 0,
+      "adj_age": 0,
+      "adjusted_value": 446791.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 447261,
+      "market_value": 384045.0,
+      "adj_land": 35.0,
+      "adj_size": 0,
+      "adj_age": -1523,
+      "adjusted_value": 382557.0,
+      "gross_pct": 0.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 447239,
+      "market_value": 383388.0,
+      "adj_land": -47.0,
+      "adj_size": 393,
+      "adj_age": 0,
+      "adjusted_value": 383734.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 331397,
+      "market_value": 430495.0,
+      "adj_land": -638.0,
+      "adj_size": -892,
+      "adj_age": 9902,
+      "adjusted_value": 438867.0,
+      "gross_pct": 2.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 465750,
+      "market_value": 443086.0,
+      "adj_land": -1213.0,
+      "adj_size": -1081,
+      "adj_age": -2101,
+      "adjusted_value": 438691.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 465681,
+      "market_value": 447954.0,
+      "adj_land": 557.0,
+      "adj_size": -1115,
+      "adj_age": -4334,
+      "adjusted_value": 443062.0,
+      "gross_pct": 1.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 465702,
+      "market_value": 438944.0,
+      "adj_land": 566.0,
+      "adj_size": -1069,
+      "adj_age": -4154,
+      "adjusted_value": 434287.0,
+      "gross_pct": 1.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 465705,
+      "market_value": 382015.0,
+      "adj_land": 564.0,
+      "adj_size": -776,
+      "adj_age": -3015,
+      "adjusted_value": 378788.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 465739,
+      "market_value": 389682.0,
+      "adj_land": 689.0,
+      "adj_size": -816,
+      "adj_age": -3171,
+      "adjusted_value": 386384.0,
+      "gross_pct": 1.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 466049,
+      "market_value": 444332.0,
+      "adj_land": -563.0,
+      "adj_size": -1090,
+      "adj_age": -4239,
+      "adjusted_value": 438440.0,
+      "gross_pct": 1.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 465758,
+      "market_value": 442964.0,
+      "adj_land": 805.0,
+      "adj_size": -1090,
+      "adj_age": -6359,
+      "adjusted_value": 436320.0,
+      "gross_pct": 1.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 465773,
+      "market_value": 441156.0,
+      "adj_land": 717.0,
+      "adj_size": -1081,
+      "adj_age": -6302,
+      "adjusted_value": 434490.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 144,
+      "usable": 139
+    }
+  ],
+  "seconds": 0.13
+}

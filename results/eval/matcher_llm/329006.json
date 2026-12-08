@@ -1,0 +1,322 @@
+{
+  "subject_prop_id": 329006,
+  "address": "2505  REDLEAF LN",
+  "hood_cd": "J3100",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    329003,
+    574622,
+    324210,
+    330480,
+    574542,
+    574597,
+    333130,
+    574645,
+    574772,
+    330638,
+    574539,
+    574643
+  ],
+  "market_value": 425268.0,
+  "median_adjusted": 438001.5,
+  "gap": -0.029942295211490166,
+  "comparison": [
+    {
+      "prop_id": 329003,
+      "market_value": 384924.0,
+      "adj_land": -989.0,
+      "adj_size": 0,
+      "adj_age": 3204,
+      "adjusted_value": 387139.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 574622,
+      "market_value": 449225.0,
+      "adj_land": -4805.0,
+      "adj_size": 0,
+      "adj_age": -6621,
+      "adjusted_value": 437799.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 324210,
+      "market_value": 449237.0,
+      "adj_land": -1134.0,
+      "adj_size": 130,
+      "adj_age": 0,
+      "adjusted_value": 448233.0,
+      "gross_pct": 0.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330480,
+      "market_value": 447288.0,
+      "adj_land": 2414.0,
+      "adj_size": 131,
+      "adj_age": 0,
+      "adjusted_value": 449833.0,
+      "gross_pct": 0.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 574542,
+      "market_value": 419676.0,
+      "adj_land": -22133.0,
+      "adj_size": 101,
+      "adj_age": -5215,
+      "adjusted_value": 392429.0,
+      "gross_pct": 6.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 574597,
+      "market_value": 459304.0,
+      "adj_land": -5874.0,
+      "adj_size": 133,
+      "adj_age": -6891,
+      "adjusted_value": 446672.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 333130,
+      "market_value": 445031.0,
+      "adj_land": -456.0,
+      "adj_size": 128,
+      "adj_age": -8834,
+      "adjusted_value": 435869.0,
+      "gross_pct": 2.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 574645,
+      "market_value": 521664.0,
+      "adj_land": -21641.0,
+      "adj_size": -160,
+      "adj_age": -11052,
+      "adjusted_value": 488811.0,
+      "gross_pct": 6.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 574772,
+      "market_value": 466428.0,
+      "adj_land": -5438.0,
+      "adj_size": 276,
+      "adj_age": -9491,
+      "adjusted_value": 451775.0,
+      "gross_pct": 3.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330638,
+      "market_value": 432479.0,
+      "adj_land": -362.0,
+      "adj_size": -483,
+      "adj_age": -6252,
+      "adjusted_value": 425382.0,
+      "gross_pct": 1.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 574539,
+      "market_value": 429748.0,
+      "adj_land": 984.0,
+      "adj_size": -480,
+      "adj_age": -6210,
+      "adjusted_value": 424042.0,
+      "gross_pct": 1.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 574643,
+      "market_value": 457762.0,
+      "adj_land": -12395.0,
+      "adj_size": -514,
+      "adj_age": -6649,
+      "adjusted_value": 438204.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 299,
+      "usable": 294
+    }
+  ],
+  "seconds": 17.07,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 329006,
+    "address": "2505  REDLEAF LN",
+    "neighborhood": "J3100",
+    "living_area_sqft": 1722.0,
+    "year_built": 1975,
+    "tcad_market_value": 425268.0,
+    "outcome": "no_case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 438001.5,
+    "gap_pct": -3.0,
+    "comparables": [
+      {
+        "prop_id": 329003,
+        "market_value": 384924.0,
+        "adj_land": -989.0,
+        "adj_size": 0,
+        "adj_age": 3204,
+        "adjusted_value": 387139.0,
+        "gross_pct": 1.1,
+        "flags": []
+      },
+      {
+        "prop_id": 574622,
+        "market_value": 449225.0,
+        "adj_land": -4805.0,
+        "adj_size": 0,
+        "adj_age": -6621,
+        "adjusted_value": 437799.0,
+        "gross_pct": 2.5,
+        "flags": []
+      },
+      {
+        "prop_id": 324210,
+        "market_value": 449237.0,
+        "adj_land": -1134.0,
+        "adj_size": 130,
+        "adj_age": 0,
+        "adjusted_value": 448233.0,
+        "gross_pct": 0.3,
+        "flags": []
+      },
+      {
+        "prop_id": 330480,
+        "market_value": 447288.0,
+        "adj_land": 2414.0,
+        "adj_size": 131,
+        "adj_age": 0,
+        "adjusted_value": 449833.0,
+        "gross_pct": 0.6,
+        "flags": []
+      },
+      {
+        "prop_id": 574542,
+        "market_value": 419676.0,
+        "adj_land": -22133.0,
+        "adj_size": 101,
+        "adj_age": -5215,
+        "adjusted_value": 392429.0,
+        "gross_pct": 6.5,
+        "flags": []
+      },
+      {
+        "prop_id": 574597,
+        "market_value": 459304.0,
+        "adj_land": -5874.0,
+        "adj_size": 133,
+        "adj_age": -6891,
+        "adjusted_value": 446672.0,
+        "gross_pct": 2.8,
+        "flags": []
+      },
+      {
+        "prop_id": 333130,
+        "market_value": 445031.0,
+        "adj_land": -456.0,
+        "adj_size": 128,
+        "adj_age": -8834,
+        "adjusted_value": 435869.0,
+        "gross_pct": 2.1,
+        "flags": []
+      },
+      {
+        "prop_id": 574645,
+        "market_value": 521664.0,
+        "adj_land": -21641.0,
+        "adj_size": -160,
+        "adj_age": -11052,
+        "adjusted_value": 488811.0,
+        "gross_pct": 6.3,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 574772,
+        "market_value": 466428.0,
+        "adj_land": -5438.0,
+        "adj_size": 276,
+        "adj_age": -9491,
+        "adjusted_value": 451775.0,
+        "gross_pct": 3.3,
+        "flags": []
+      },
+      {
+        "prop_id": 330638,
+        "market_value": 432479.0,
+        "adj_land": -362.0,
+        "adj_size": -483,
+        "adj_age": -6252,
+        "adjusted_value": 425382.0,
+        "gross_pct": 1.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 574539,
+        "market_value": 429748.0,
+        "adj_land": 984.0,
+        "adj_size": -480,
+        "adj_age": -6210,
+        "adjusted_value": 424042.0,
+        "gross_pct": 1.8,
+        "flags": []
+      },
+      {
+        "prop_id": 574643,
+        "market_value": 457762.0,
+        "adj_land": -12395.0,
+        "adj_size": -514,
+        "adj_age": -6649,
+        "adjusted_value": 438204.0,
+        "gross_pct": 4.3,
+        "flags": []
+      }
+    ]
+  },
+  "summary": "This is a plain-English summary of the CompWise unequal-appraisal comparison for the property at 2505 REDLEAF LN (subject_prop_id 329006). Figures come from 2026 TCAD records. The subject\u2019s tcad_market_value is 425268.0, and the median_adjusted_value is 438001.5, yielding a gap_pct of -3.0. The rules show a case_gap_pct of 5 and min_comparables of 5, with a sensitivity_agreement_pct of 80. There are multiple comparables used; two to three examples are: prop_id 329003 with adjusted_value 387139.0, prop_id 574622 with adjusted_value 437799.0, and prop_id 324210 with adjusted_value 448233.0. These figures illustrate the range of adjusted values among similar homes. Based on this data, the outcome is no_case, meaning the home\u2019s value is not out of line with similar homes according to the provided metrics, including the gap relative to the median and the set comparables.",
+  "summary_outcome": "no_case",
+  "model_calls": 1,
+  "input_tokens": 1132,
+  "output_tokens": 2659
+}

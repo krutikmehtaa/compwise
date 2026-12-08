@@ -1,0 +1,171 @@
+{
+  "subject_prop_id": 978542,
+  "address": "5217  COSENZA TRCE",
+  "hood_cd": "T4500",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    978568,
+    891472,
+    947372,
+    947419,
+    929978,
+    947421,
+    929949,
+    929953,
+    929975,
+    929977,
+    930012,
+    906315
+  ],
+  "market_value": 608000.0,
+  "median_adjusted": 601035.5,
+  "gap": 0.011454769736842105,
+  "comparison": [
+    {
+      "prop_id": 978568,
+      "market_value": 580141.0,
+      "adj_land": 2258.0,
+      "adj_size": 0,
+      "adj_age": -3700,
+      "adjusted_value": 578699.0,
+      "gross_pct": 1.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 891472,
+      "market_value": 587966.0,
+      "adj_land": -4316.0,
+      "adj_size": 149,
+      "adj_age": 18563,
+      "adjusted_value": 602362.0,
+      "gross_pct": 3.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 947372,
+      "market_value": 590000.0,
+      "adj_land": 2413.0,
+      "adj_size": -304,
+      "adj_age": 7600,
+      "adjusted_value": 599709.0,
+      "gross_pct": 1.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 947419,
+      "market_value": 559374.0,
+      "adj_land": 113.0,
+      "adj_size": 417,
+      "adj_age": 6942,
+      "adjusted_value": 566846.0,
+      "gross_pct": 1.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 929978,
+      "market_value": 622098.0,
+      "adj_land": -22784.0,
+      "adj_size": 620,
+      "adj_age": 11607,
+      "adjusted_value": 611541.0,
+      "gross_pct": 5.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 947421,
+      "market_value": 595302.0,
+      "adj_land": -683.0,
+      "adj_size": -1067,
+      "adj_age": 3822,
+      "adjusted_value": 597374.0,
+      "gross_pct": 0.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 929949,
+      "market_value": 669713.0,
+      "adj_land": -21625.0,
+      "adj_size": -1216,
+      "adj_age": 13071,
+      "adjusted_value": 659943.0,
+      "gross_pct": 5.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 929953,
+      "market_value": 542422.0,
+      "adj_land": 2608.0,
+      "adj_size": -928,
+      "adj_age": 9979,
+      "adjusted_value": 554081.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 929975,
+      "market_value": 625000.0,
+      "adj_land": -21928.0,
+      "adj_size": -1090,
+      "adj_age": 11720,
+      "adjusted_value": 613702.0,
+      "gross_pct": 5.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 929977,
+      "market_value": 641000.0,
+      "adj_land": -24041.0,
+      "adj_size": -1129,
+      "adj_age": 12137,
+      "adjusted_value": 627967.0,
+      "gross_pct": 5.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 930012,
+      "market_value": 660846.0,
+      "adj_land": -23114.0,
+      "adj_size": -1187,
+      "adj_age": 12760,
+      "adjusted_value": 649305.0,
+      "gross_pct": 5.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 906315,
+      "market_value": 559995.0,
+      "adj_land": -569.0,
+      "adj_size": 974,
+      "adj_age": 13881,
+      "adjusted_value": 574281.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 173,
+      "usable": 173
+    }
+  ],
+  "seconds": 0.07
+}

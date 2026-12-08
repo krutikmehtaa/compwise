@@ -1,0 +1,131 @@
+{
+  "subject_prop_id": 286866,
+  "address": "6109  CLUB TER",
+  "hood_cd": "F2009",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    286498,
+    286289,
+    285624,
+    289351,
+    810198,
+    718823,
+    286399
+  ],
+  "market_value": 298678.0,
+  "median_adjusted": 297821.0,
+  "gap": 0.0028693107627612343,
+  "comparison": [
+    {
+      "prop_id": 286498,
+      "market_value": 262415.0,
+      "adj_land": 37996.0,
+      "adj_size": -2590,
+      "adj_age": 0,
+      "adjusted_value": 297821.0,
+      "gross_pct": 15.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 286289,
+      "market_value": 296947.0,
+      "adj_land": -2550.0,
+      "adj_size": 3591,
+      "adj_age": 2219,
+      "adjusted_value": 300207.0,
+      "gross_pct": 2.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 285624,
+      "market_value": 278803.0,
+      "adj_land": 18050.0,
+      "adj_size": -3633,
+      "adj_age": 2268,
+      "adjusted_value": 295488.0,
+      "gross_pct": 8.6,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 289351,
+      "market_value": 288910.0,
+      "adj_land": 24647.0,
+      "adj_size": -4697,
+      "adj_age": 0,
+      "adjusted_value": 308860.0,
+      "gross_pct": 10.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 285516,
+      "market_value": 561874.0,
+      "adj_land": -260565.0,
+      "adj_size": 5479,
+      "adj_age": -4714,
+      "adjusted_value": 302074.0,
+      "gross_pct": 48.2,
+      "flags": [],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 810198,
+      "market_value": 287722.0,
+      "adj_land": 3395.0,
+      "adj_size": -4579,
+      "adj_age": -4306,
+      "adjusted_value": 282232.0,
+      "gross_pct": 4.3,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 718823,
+      "market_value": 212280.0,
+      "adj_land": 70545.0,
+      "adj_size": -5556,
+      "adj_age": -4968,
+      "adjusted_value": 272301.0,
+      "gross_pct": 38.2,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 718827,
+      "market_value": 163560.0,
+      "adj_land": 74705.0,
+      "adj_size": -3064,
+      "adj_age": -2740,
+      "adjusted_value": 232461.0,
+      "gross_pct": 49.2,
+      "flags": [],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 286399,
+      "market_value": 335209.0,
+      "adj_land": -27660.0,
+      "adj_size": -7419,
+      "adj_age": 2482,
+      "adjusted_value": 302612.0,
+      "gross_pct": 11.2,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 10,
+      "usable": 9
+    }
+  ],
+  "seconds": 0.06
+}

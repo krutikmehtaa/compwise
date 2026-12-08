@@ -1,0 +1,97 @@
+{
+  "subject_prop_id": 888330,
+  "address": "2213  VENETIAN SKY DR",
+  "hood_cd": "T4500",
+  "outcome": "abstain",
+  "reason": "A1",
+  "tier": 3,
+  "comps": [
+    888331,
+    888322,
+    888319
+  ],
+  "market_value": 2667283.0,
+  "median_adjusted": 2160688.0,
+  "gap": 0.18992922760726927,
+  "comparison": [
+    {
+      "prop_id": 888331,
+      "market_value": 2668153.0,
+      "adj_land": 44490.0,
+      "adj_size": -201617,
+      "adj_age": -112599,
+      "adjusted_value": 2398427.0,
+      "gross_pct": 13.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 986108,
+      "market_value": 1600526.0,
+      "adj_land": 490140.0,
+      "adj_size": 201297,
+      "adj_age": -87827,
+      "adjusted_value": 2204136.0,
+      "gross_pct": 48.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 888322,
+      "market_value": 2079178.0,
+      "adj_land": -209000.0,
+      "adj_size": 273896,
+      "adj_age": 0,
+      "adjusted_value": 2144074.0,
+      "gross_pct": 23.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 888343,
+      "market_value": 1951023.0,
+      "adj_land": 350512.0,
+      "adj_size": 443787,
+      "adj_age": -14655,
+      "adjusted_value": 2730667.0,
+      "gross_pct": 41.5,
+      "flags": [],
+      "rejected": "R10"
+    },
+    {
+      "prop_id": 888319,
+      "market_value": 1983212.0,
+      "adj_land": -109835.0,
+      "adj_size": 318432,
+      "adj_age": -31121,
+      "adjusted_value": 2160688.0,
+      "gross_pct": 23.2,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 0,
+      "usable": 0
+    },
+    {
+      "tier": 2,
+      "found": 4,
+      "usable": 2
+    },
+    {
+      "tier": 3,
+      "found": 7,
+      "usable": 5
+    }
+  ],
+  "seconds": 0.07
+}

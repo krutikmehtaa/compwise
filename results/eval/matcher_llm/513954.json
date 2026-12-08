@@ -1,0 +1,355 @@
+{
+  "subject_prop_id": 513954,
+  "address": "1004  LA CANTERA",
+  "hood_cd": "T2440",
+  "outcome": "abstain",
+  "reason": "A2",
+  "tier": 1,
+  "comps": [
+    809887,
+    534584,
+    513972,
+    534577,
+    513973,
+    534595,
+    513935,
+    513930,
+    513965,
+    534575,
+    534594,
+    534574
+  ],
+  "market_value": 738852.0,
+  "median_adjusted": 700226.5,
+  "gap": 0.05227772273743592,
+  "comparison": [
+    {
+      "prop_id": 809887,
+      "market_value": 699715.0,
+      "adj_land": -66259.0,
+      "adj_size": 555,
+      "adj_age": -6885,
+      "adjusted_value": 627126.0,
+      "gross_pct": 10.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534584,
+      "market_value": 806414.0,
+      "adj_land": -3792.0,
+      "adj_size": 6190,
+      "adj_age": -10268,
+      "adjusted_value": 798544.0,
+      "gross_pct": 2.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513972,
+      "market_value": 894916.0,
+      "adj_land": -88163.0,
+      "adj_size": -7553,
+      "adj_age": -5176,
+      "adjusted_value": 794024.0,
+      "gross_pct": 11.3,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534577,
+      "market_value": 803446.0,
+      "adj_land": 11106.0,
+      "adj_size": 8595,
+      "adj_age": -5254,
+      "adjusted_value": 817893.0,
+      "gross_pct": 3.1,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513973,
+      "market_value": 755463.0,
+      "adj_land": -83738.0,
+      "adj_size": 6577,
+      "adj_age": 0,
+      "adjusted_value": 678302.0,
+      "gross_pct": 12.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534595,
+      "market_value": 836353.0,
+      "adj_land": -525.0,
+      "adj_size": 9398,
+      "adj_age": -27331,
+      "adjusted_value": 817895.0,
+      "gross_pct": 4.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513935,
+      "market_value": 718223.0,
+      "adj_land": -75853.0,
+      "adj_size": -7239,
+      "adj_age": 0,
+      "adjusted_value": 635131.0,
+      "gross_pct": 11.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513930,
+      "market_value": 731336.0,
+      "adj_land": -54073.0,
+      "adj_size": 10655,
+      "adj_age": 0,
+      "adjusted_value": 687918.0,
+      "gross_pct": 8.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 513965,
+      "market_value": 813055.0,
+      "adj_land": -90888.0,
+      "adj_size": -13962,
+      "adj_age": 4330,
+      "adjusted_value": 712535.0,
+      "gross_pct": 13.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534575,
+      "market_value": 684287.0,
+      "adj_land": -14543.0,
+      "adj_size": 13315,
+      "adj_age": -11416,
+      "adjusted_value": 671643.0,
+      "gross_pct": 5.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 534594,
+      "market_value": 680192.0,
+      "adj_land": -10326.0,
+      "adj_size": 14174,
+      "adj_age": -15227,
+      "adjusted_value": 668813.0,
+      "gross_pct": 5.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 534574,
+      "market_value": 870089.0,
+      "adj_land": -61358.0,
+      "adj_size": 20698,
+      "adj_age": -10391,
+      "adjusted_value": 819038.0,
+      "gross_pct": 10.6,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 34,
+      "usable": 23
+    },
+    {
+      "sensitivity": 0.571,
+      "stands": false
+    }
+  ],
+  "seconds": 12.27,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 513954,
+    "address": "1004  LA CANTERA",
+    "neighborhood": "T2440",
+    "living_area_sqft": 3106.0,
+    "year_built": 2001,
+    "tcad_market_value": 738852.0,
+    "outcome": "abstain",
+    "reason": "A2",
+    "reason_meaning": "the result changes under the sensitivity check",
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 700226.5,
+    "gap_pct": 5.2,
+    "comparables": [
+      {
+        "prop_id": 809887,
+        "market_value": 699715.0,
+        "adj_land": -66259.0,
+        "adj_size": 555,
+        "adj_age": -6885,
+        "adjusted_value": 627126.0,
+        "gross_pct": 10.5,
+        "flags": []
+      },
+      {
+        "prop_id": 534584,
+        "market_value": 806414.0,
+        "adj_land": -3792.0,
+        "adj_size": 6190,
+        "adj_age": -10268,
+        "adjusted_value": 798544.0,
+        "gross_pct": 2.5,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513972,
+        "market_value": 894916.0,
+        "adj_land": -88163.0,
+        "adj_size": -7553,
+        "adj_age": -5176,
+        "adjusted_value": 794024.0,
+        "gross_pct": 11.3,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 534577,
+        "market_value": 803446.0,
+        "adj_land": 11106.0,
+        "adj_size": 8595,
+        "adj_age": -5254,
+        "adjusted_value": 817893.0,
+        "gross_pct": 3.1,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513973,
+        "market_value": 755463.0,
+        "adj_land": -83738.0,
+        "adj_size": 6577,
+        "adj_age": 0,
+        "adjusted_value": 678302.0,
+        "gross_pct": 12.0,
+        "flags": []
+      },
+      {
+        "prop_id": 534595,
+        "market_value": 836353.0,
+        "adj_land": -525.0,
+        "adj_size": 9398,
+        "adj_age": -27331,
+        "adjusted_value": 817895.0,
+        "gross_pct": 4.5,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513935,
+        "market_value": 718223.0,
+        "adj_land": -75853.0,
+        "adj_size": -7239,
+        "adj_age": 0,
+        "adjusted_value": 635131.0,
+        "gross_pct": 11.6,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513930,
+        "market_value": 731336.0,
+        "adj_land": -54073.0,
+        "adj_size": 10655,
+        "adj_age": 0,
+        "adjusted_value": 687918.0,
+        "gross_pct": 8.9,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 513965,
+        "market_value": 813055.0,
+        "adj_land": -90888.0,
+        "adj_size": -13962,
+        "adj_age": 4330,
+        "adjusted_value": 712535.0,
+        "gross_pct": 13.4,
+        "flags": []
+      },
+      {
+        "prop_id": 534575,
+        "market_value": 684287.0,
+        "adj_land": -14543.0,
+        "adj_size": 13315,
+        "adj_age": -11416,
+        "adjusted_value": 671643.0,
+        "gross_pct": 5.7,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 534594,
+        "market_value": 680192.0,
+        "adj_land": -10326.0,
+        "adj_size": 14174,
+        "adj_age": -15227,
+        "adjusted_value": 668813.0,
+        "gross_pct": 5.8,
+        "flags": []
+      },
+      {
+        "prop_id": 534574,
+        "market_value": 870089.0,
+        "adj_land": -61358.0,
+        "adj_size": 20698,
+        "adj_age": -10391,
+        "adjusted_value": 819038.0,
+        "gross_pct": 10.6,
+        "flags": [
+          "F3"
+        ]
+      }
+    ],
+    "sensitivity": {
+      "reruns": 14,
+      "pct_keeping_5pct_gap": 57,
+      "lowest_gap_pct": 3.6
+    }
+  },
+  "summary": "Based on a finished CompWise unequal-appraisal comparison for the property at 1004 LA CANTERA (subject_prop_id 513954) using 2026 TCAD records, the outcome is abstain because the result changes under the sensitivity check (Reason A2). The median adjusted value is 700226.5, and the gap is 5.2%. Two to three comparables illustrate the range of values: prop_id 809887 with an adjusted_value of 627126.0; prop_id 534584 with 798544.0; and prop_id 513972 with 794024.0. Other comparables nearby include 534577 (817893.0), 513973 (678302.0), and 534595 (817895.0), among others in the data. The sensitivity rerun results show pct_keeping_5pct_gap of 57%, indicating the result remains sensitive. Because the result changes under the sensitivity check and the gap is near the policy threshold, the case outcome is abstain. Figures come from 2026 TCAD records.",
+  "summary_outcome": "abstain",
+  "model_calls": 1,
+  "input_tokens": 1205,
+  "output_tokens": 2497
+}

@@ -1,0 +1,144 @@
+{
+  "subject_prop_id": 330324,
+  "address": "7101  LILAC LN",
+  "hood_cd": "J3100",
+  "outcome": "abstain",
+  "reason": "A2",
+  "tier": 2,
+  "comps": [
+    330329,
+    330319,
+    328884,
+    330308,
+    325922,
+    328970,
+    330336,
+    328959,
+    329004
+  ],
+  "market_value": 510108.0,
+  "median_adjusted": 483104.0,
+  "gap": 0.05293780924823763,
+  "comparison": [
+    {
+      "prop_id": 330329,
+      "market_value": 481030.0,
+      "adj_land": 133.0,
+      "adj_size": -105,
+      "adj_other": 218,
+      "adjusted_value": 481276.0,
+      "gross_pct": 0.1,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 330319,
+      "market_value": 510322.0,
+      "adj_land": -24640.0,
+      "adj_size": -956,
+      "adj_other": -4666,
+      "adjusted_value": 480060.0,
+      "gross_pct": 5.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 328884,
+      "market_value": 486716.0,
+      "adj_land": 23419.0,
+      "adj_size": -8050,
+      "adj_other": 218,
+      "adjusted_value": 502303.0,
+      "gross_pct": 6.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330308,
+      "market_value": 513055.0,
+      "adj_land": -39307.0,
+      "adj_size": 9138,
+      "adj_other": 218,
+      "adjusted_value": 483104.0,
+      "gross_pct": 9.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 325922,
+      "market_value": 491385.0,
+      "adj_land": 31194.0,
+      "adj_size": 11697,
+      "adj_other": 218,
+      "adjusted_value": 534494.0,
+      "gross_pct": 8.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 328970,
+      "market_value": 470616.0,
+      "adj_land": 15697.0,
+      "adj_size": 11262,
+      "adj_other": -37829,
+      "adjusted_value": 459746.0,
+      "gross_pct": 13.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 330336,
+      "market_value": 508109.0,
+      "adj_land": 542.0,
+      "adj_size": 14663,
+      "adj_other": -217,
+      "adjusted_value": 523097.0,
+      "gross_pct": 3.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 328959,
+      "market_value": 421001.0,
+      "adj_land": 29194.0,
+      "adj_size": 14589,
+      "adj_other": 218,
+      "adjusted_value": 465002.0,
+      "gross_pct": 10.5,
+      "flags": [
+        "F2"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 329004,
+      "market_value": 464361.0,
+      "adj_land": 28529.0,
+      "adj_size": 18895,
+      "adj_other": 218,
+      "adjusted_value": 512003.0,
+      "gross_pct": 10.3,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 4,
+      "usable": 2
+    },
+    {
+      "tier": 2,
+      "found": 11,
+      "usable": 9
+    },
+    {
+      "sensitivity": 0.455,
+      "stands": false
+    }
+  ],
+  "seconds": 0.16
+}

@@ -1,0 +1,167 @@
+{
+  "subject_prop_id": 232340,
+  "address": "405 W ST JOHNS AVE",
+  "hood_cd": "Y7000",
+  "outcome": "abstain",
+  "reason": "A3",
+  "tier": 1,
+  "comps": [
+    234050,
+    230217,
+    235434,
+    234012,
+    230098,
+    236478,
+    234098,
+    235408,
+    232454,
+    236479,
+    235177,
+    235182
+  ],
+  "market_value": 341988.0,
+  "median_adjusted": 334191.5,
+  "gap": 0.022797583540942957,
+  "comparison": [
+    {
+      "prop_id": 234050,
+      "market_value": 338546.0,
+      "adj_land": -174.0,
+      "adj_size": 308,
+      "adj_age": 1916,
+      "adjusted_value": 340596.0,
+      "gross_pct": 0.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230217,
+      "market_value": 323946.0,
+      "adj_land": 21844.0,
+      "adj_size": -439,
+      "adj_age": -3097,
+      "adjusted_value": 342254.0,
+      "gross_pct": 7.8,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235434,
+      "market_value": 335408.0,
+      "adj_land": 6771.0,
+      "adj_size": -529,
+      "adj_age": -2988,
+      "adjusted_value": 338662.0,
+      "gross_pct": 3.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 234012,
+      "market_value": 306386.0,
+      "adj_land": 21960.0,
+      "adj_size": 739,
+      "adj_age": 3431,
+      "adjusted_value": 332516.0,
+      "gross_pct": 8.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230098,
+      "market_value": 270646.0,
+      "adj_land": 33509.0,
+      "adj_size": -908,
+      "adj_age": 0,
+      "adjusted_value": 303247.0,
+      "gross_pct": 12.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 236478,
+      "market_value": 306501.0,
+      "adj_land": 32481.0,
+      "adj_size": -1620,
+      "adj_age": -964,
+      "adjusted_value": 336398.0,
+      "gross_pct": 11.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 234098,
+      "market_value": 298418.0,
+      "adj_land": 30680.0,
+      "adj_size": -1810,
+      "adj_age": -1731,
+      "adjusted_value": 325557.0,
+      "gross_pct": 11.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235408,
+      "market_value": 321455.0,
+      "adj_land": 12914.0,
+      "adj_size": 2416,
+      "adj_age": -918,
+      "adjusted_value": 335867.0,
+      "gross_pct": 5.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232454,
+      "market_value": 277854.0,
+      "adj_land": 27079.0,
+      "adj_size": -1686,
+      "adj_age": 0,
+      "adjusted_value": 303247.0,
+      "gross_pct": 10.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 236479,
+      "market_value": 270504.0,
+      "adj_land": 33161.0,
+      "adj_size": -1651,
+      "adj_age": -611,
+      "adjusted_value": 301403.0,
+      "gross_pct": 13.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235177,
+      "market_value": 289088.0,
+      "adj_land": 34926.0,
+      "adj_size": -2201,
+      "adj_age": -1629,
+      "adjusted_value": 320184.0,
+      "gross_pct": 13.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235182,
+      "market_value": 315347.0,
+      "adj_land": 28120.0,
+      "adj_size": -2727,
+      "adj_age": -2018,
+      "adjusted_value": 338722.0,
+      "gross_pct": 10.4,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 55,
+      "usable": 55
+    }
+  ],
+  "seconds": 0.07
+}

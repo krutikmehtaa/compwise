@@ -1,0 +1,318 @@
+{
+  "subject_prop_id": 234072,
+  "address": "7501  CARRIAGE DR",
+  "hood_cd": "Y7000",
+  "outcome": "no_case",
+  "reason": null,
+  "tier": 1,
+  "comps": [
+    233869,
+    231468,
+    230137,
+    235381,
+    233898,
+    233901,
+    233904,
+    230176,
+    231460,
+    231432,
+    232553,
+    232375
+  ],
+  "market_value": 363151.0,
+  "median_adjusted": 364329.0,
+  "gap": -0.0032438297016943365,
+  "comparison": [
+    {
+      "prop_id": 233869,
+      "market_value": 366198.0,
+      "adj_land": 1669.0,
+      "adj_size": 0,
+      "adj_age": 2401,
+      "adjusted_value": 370268.0,
+      "gross_pct": 1.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 231468,
+      "market_value": 338657.0,
+      "adj_land": 32399.0,
+      "adj_size": -308,
+      "adj_age": -4929,
+      "adjusted_value": 365819.0,
+      "gross_pct": 11.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 230137,
+      "market_value": 352768.0,
+      "adj_land": 6805.0,
+      "adj_size": -372,
+      "adj_age": 0,
+      "adjusted_value": 359201.0,
+      "gross_pct": 2.0,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 235381,
+      "market_value": 314681.0,
+      "adj_land": 114.0,
+      "adj_size": -223,
+      "adj_age": 0,
+      "adjusted_value": 314572.0,
+      "gross_pct": 0.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233898,
+      "market_value": 344707.0,
+      "adj_land": -15813.0,
+      "adj_size": 272,
+      "adj_age": 811,
+      "adjusted_value": 329977.0,
+      "gross_pct": 4.9,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233901,
+      "market_value": 354082.0,
+      "adj_land": 6201.0,
+      "adj_size": -375,
+      "adj_age": 1125,
+      "adjusted_value": 361033.0,
+      "gross_pct": 2.2,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 233904,
+      "market_value": 367333.0,
+      "adj_land": 12008.0,
+      "adj_size": -438,
+      "adj_age": 1315,
+      "adjusted_value": 380218.0,
+      "gross_pct": 3.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 230176,
+      "market_value": 325207.0,
+      "adj_land": 34591.0,
+      "adj_size": 376,
+      "adj_age": 4479,
+      "adjusted_value": 364653.0,
+      "gross_pct": 12.1,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 231460,
+      "market_value": 346002.0,
+      "adj_land": 29598.0,
+      "adj_size": 536,
+      "adj_age": -2556,
+      "adjusted_value": 373580.0,
+      "gross_pct": 9.4,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 231432,
+      "market_value": 338183.0,
+      "adj_land": 30136.0,
+      "adj_size": 506,
+      "adj_age": -4820,
+      "adjusted_value": 364005.0,
+      "gross_pct": 10.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232553,
+      "market_value": 309251.0,
+      "adj_land": 11976.0,
+      "adj_size": -366,
+      "adj_age": -1468,
+      "adjusted_value": 319393.0,
+      "gross_pct": 4.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 232375,
+      "market_value": 366208.0,
+      "adj_land": 6088.0,
+      "adj_size": -724,
+      "adj_age": -2489,
+      "adjusted_value": 369083.0,
+      "gross_pct": 2.5,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 140,
+      "usable": 133
+    }
+  ],
+  "seconds": 19.15,
+  "system": "matcher_llm",
+  "facts": {
+    "subject_prop_id": 234072,
+    "address": "7501  CARRIAGE DR",
+    "neighborhood": "Y7000",
+    "living_area_sqft": 1196.0,
+    "year_built": 1960,
+    "tcad_market_value": 363151.0,
+    "outcome": "no_case",
+    "reason": null,
+    "reason_meaning": null,
+    "rules": {
+      "case_gap_pct": 5,
+      "min_comparables": 5,
+      "sensitivity_agreement_pct": 80
+    },
+    "search_tier": 1,
+    "median_adjusted_value": 364329.0,
+    "gap_pct": -0.3,
+    "comparables": [
+      {
+        "prop_id": 233869,
+        "market_value": 366198.0,
+        "adj_land": 1669.0,
+        "adj_size": 0,
+        "adj_age": 2401,
+        "adjusted_value": 370268.0,
+        "gross_pct": 1.1,
+        "flags": []
+      },
+      {
+        "prop_id": 231468,
+        "market_value": 338657.0,
+        "adj_land": 32399.0,
+        "adj_size": -308,
+        "adj_age": -4929,
+        "adjusted_value": 365819.0,
+        "gross_pct": 11.1,
+        "flags": []
+      },
+      {
+        "prop_id": 230137,
+        "market_value": 352768.0,
+        "adj_land": 6805.0,
+        "adj_size": -372,
+        "adj_age": 0,
+        "adjusted_value": 359201.0,
+        "gross_pct": 2.0,
+        "flags": []
+      },
+      {
+        "prop_id": 235381,
+        "market_value": 314681.0,
+        "adj_land": 114.0,
+        "adj_size": -223,
+        "adj_age": 0,
+        "adjusted_value": 314572.0,
+        "gross_pct": 0.1,
+        "flags": []
+      },
+      {
+        "prop_id": 233898,
+        "market_value": 344707.0,
+        "adj_land": -15813.0,
+        "adj_size": 272,
+        "adj_age": 811,
+        "adjusted_value": 329977.0,
+        "gross_pct": 4.9,
+        "flags": []
+      },
+      {
+        "prop_id": 233901,
+        "market_value": 354082.0,
+        "adj_land": 6201.0,
+        "adj_size": -375,
+        "adj_age": 1125,
+        "adjusted_value": 361033.0,
+        "gross_pct": 2.2,
+        "flags": []
+      },
+      {
+        "prop_id": 233904,
+        "market_value": 367333.0,
+        "adj_land": 12008.0,
+        "adj_size": -438,
+        "adj_age": 1315,
+        "adjusted_value": 380218.0,
+        "gross_pct": 3.7,
+        "flags": [
+          "F3"
+        ]
+      },
+      {
+        "prop_id": 230176,
+        "market_value": 325207.0,
+        "adj_land": 34591.0,
+        "adj_size": 376,
+        "adj_age": 4479,
+        "adjusted_value": 364653.0,
+        "gross_pct": 12.1,
+        "flags": []
+      },
+      {
+        "prop_id": 231460,
+        "market_value": 346002.0,
+        "adj_land": 29598.0,
+        "adj_size": 536,
+        "adj_age": -2556,
+        "adjusted_value": 373580.0,
+        "gross_pct": 9.4,
+        "flags": []
+      },
+      {
+        "prop_id": 231432,
+        "market_value": 338183.0,
+        "adj_land": 30136.0,
+        "adj_size": 506,
+        "adj_age": -4820,
+        "adjusted_value": 364005.0,
+        "gross_pct": 10.5,
+        "flags": []
+      },
+      {
+        "prop_id": 232553,
+        "market_value": 309251.0,
+        "adj_land": 11976.0,
+        "adj_size": -366,
+        "adj_age": -1468,
+        "adjusted_value": 319393.0,
+        "gross_pct": 4.5,
+        "flags": []
+      },
+      {
+        "prop_id": 232375,
+        "market_value": 366208.0,
+        "adj_land": 6088.0,
+        "adj_size": -724,
+        "adj_age": -2489,
+        "adjusted_value": 369083.0,
+        "gross_pct": 2.5,
+        "flags": []
+      }
+    ]
+  },
+  "summary": "The homeowner\u2019s property at 7501 CARRIAGE DR (ID 234072) has a 2026 TCAD market value of 363,151.0 and a median adjusted value of 364,329.0. The gap is -0.3%, meaning this home's value sits just below the median adjusted value. A sufficient number of comparable properties were considered, with at least 5 required; here there are many comparables. Two or three representative comparables include 233869 with an adjusted_value of 370,268.0, 231468 with an adjusted_value of 365,819.0, and 230137 with an adjusted_value of 359,201.0. Other comparables include 235381 (adjusted_value 314,572.0), 233898 (329,977.0), 233901 (361,033.0), 233904 (380,218.0), 230176 (364,653.0), 231460 (373,580.0), 231432 (364,005.0), 232553 (319,393.0), and 232375 (369,083.0). The figures come from 2026 TCAD records.",
+  "summary_outcome": "no_case",
+  "model_calls": 1,
+  "input_tokens": 1132,
+  "output_tokens": 3305
+}

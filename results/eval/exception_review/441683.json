@@ -1,0 +1,203 @@
+{
+  "system": "exception_review",
+  "subject_prop_id": 441683,
+  "address": "18200  NORTH RIM DR",
+  "rounds": [
+    {
+      "stage": "matcher default",
+      "outcome": "case",
+      "reason": null,
+      "tier": 2
+    },
+    {
+      "stage": "after exception review",
+      "outcome": "case",
+      "reason": null,
+      "tier": 2
+    }
+  ],
+  "queue": [],
+  "decisions": {},
+  "trace": [],
+  "outcome": "case",
+  "reason": null,
+  "tier": 2,
+  "comps": [
+    186998,
+    441627,
+    441664,
+    441724,
+    187003,
+    441643,
+    441679,
+    441655,
+    186962,
+    441610,
+    186970,
+    441691
+  ],
+  "comparison": [
+    {
+      "prop_id": 186998,
+      "market_value": 789071.0,
+      "adj_land": 79651.0,
+      "adj_size": 8138,
+      "adj_age": -19982,
+      "adjusted_value": 856878.0,
+      "gross_pct": 13.7,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441627,
+      "market_value": 726272.0,
+      "adj_land": 98719.0,
+      "adj_size": 9872,
+      "adj_age": 0,
+      "adjusted_value": 834863.0,
+      "gross_pct": 15.0,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441664,
+      "market_value": 887904.0,
+      "adj_land": 22336.0,
+      "adj_size": 13476,
+      "adj_age": 48696,
+      "adjusted_value": 972412.0,
+      "gross_pct": 9.5,
+      "flags": [],
+      "rejected": null
+    },
+    {
+      "prop_id": 441724,
+      "market_value": 811539.0,
+      "adj_land": 142303.0,
+      "adj_size": -15022,
+      "adj_age": 58466,
+      "adjusted_value": 997286.0,
+      "gross_pct": 26.6,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 187003,
+      "market_value": 1026166.0,
+      "adj_land": -58464.0,
+      "adj_size": -17427,
+      "adj_age": -35911,
+      "adjusted_value": 914364.0,
+      "gross_pct": 10.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441643,
+      "market_value": 714029.0,
+      "adj_land": 167167.0,
+      "adj_size": -26843,
+      "adj_age": 0,
+      "adjusted_value": 854353.0,
+      "gross_pct": 27.2,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441679,
+      "market_value": 800279.0,
+      "adj_land": 30458.0,
+      "adj_size": 28104,
+      "adj_age": 41540,
+      "adjusted_value": 900381.0,
+      "gross_pct": 12.5,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441655,
+      "market_value": 790695.0,
+      "adj_land": -64717.0,
+      "adj_size": -19696,
+      "adj_age": 32112,
+      "adjusted_value": 738394.0,
+      "gross_pct": 14.7,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186962,
+      "market_value": 781163.0,
+      "adj_land": 72825.0,
+      "adj_size": 30367,
+      "adj_age": -4848,
+      "adjusted_value": 879507.0,
+      "gross_pct": 13.8,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441610,
+      "market_value": 948000.0,
+      "adj_land": -209830.0,
+      "adj_size": -28194,
+      "adj_age": 33209,
+      "adjusted_value": 743185.0,
+      "gross_pct": 28.6,
+      "flags": [
+        "F1",
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 186970,
+      "market_value": 895007.0,
+      "adj_land": 50370.0,
+      "adj_size": -50429,
+      "adj_age": -5762,
+      "adjusted_value": 889186.0,
+      "gross_pct": 11.9,
+      "flags": [
+        "F3"
+      ],
+      "rejected": null
+    },
+    {
+      "prop_id": 441691,
+      "market_value": 922863.0,
+      "adj_land": -49671.0,
+      "adj_size": -51057,
+      "adj_age": 15120,
+      "adjusted_value": 837255.0,
+      "gross_pct": 12.6,
+      "flags": [],
+      "rejected": null
+    }
+  ],
+  "median_adjusted": 868192.5,
+  "gap": 0.06520624967025679,
+  "market_value": 928753.0,
+  "sensitivity_ran": true,
+  "overrides": [],
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.53
+}

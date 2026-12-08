@@ -1,0 +1,47 @@
+{
+  "subject_prop_id": 708211,
+  "address": "1614  BRUTON SPRINGS RD",
+  "hood_cd": "N2000WF",
+  "outcome": "abstain",
+  "reason": "A1",
+  "tier": 3,
+  "comps": [
+    129605
+  ],
+  "market_value": 5993851.0,
+  "median_adjusted": 5068622.0,
+  "gap": 0.1543630297116161,
+  "comparison": [
+    {
+      "prop_id": 129605,
+      "market_value": 7910824.0,
+      "adj_land": -2422800.0,
+      "adj_size": -504006,
+      "adj_age": 84604,
+      "adjusted_value": 5068622.0,
+      "gross_pct": 38.1,
+      "flags": [
+        "F1"
+      ],
+      "rejected": null
+    }
+  ],
+  "trace": [
+    {
+      "tier": 1,
+      "found": 3,
+      "usable": 0
+    },
+    {
+      "tier": 2,
+      "found": 4,
+      "usable": 1
+    },
+    {
+      "tier": 3,
+      "found": 7,
+      "usable": 1
+    }
+  ],
+  "seconds": 0.11
+}
