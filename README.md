@@ -39,6 +39,35 @@ The hosted app can show saved examples and calculate new starting comparisons wi
 - `results/agent_cases/`: saved first-run and fixed-gateway full-agent traces used in the report.
 - `results/baseline/`: saved baseline case results.
 
-The notebook evaluation can be reviewed without an API key: open it in Colab with the Project 2 folder in My Drive and leave every `RUN_*` switch off. To repeat a model evaluation instead of reading its saved run, set the course model key in Colab Secrets and enable only that run's switch. The website uses its separate OpenAI configuration above.
+## Reproduce the report's results
+
+The notebook reads its saved evaluation runs with the `RUN_*` switches off, so reviewing the existing results does not require an API key. Install Git LFS before cloning so `data/processed/compwise_2026.duckdb` is downloaded rather than left as an LFS pointer.
+
+**Locally:** from the cloned repository root, install the requirements and Jupyter, then run all cells in the notebook:
+
+```bash
+python -m pip install -r requirements.txt notebook
+jupyter notebook CompWise.ipynb
+```
+
+The notebook uses the current directory as its project root outside Colab. Start Jupyter from the repository root so it can find the database and saved results.
+
+**In Google Colab:** copy the cloned repository folder to Google Drive, open `CompWise.ipynb` there, and run all cells. The notebook looks for `My Drive/Project 2` and several other common locations. If your copy is elsewhere, set `COMPWISE_DRIVE_DIR` to its full `/content/drive/MyDrive/...` folder path before running the setup cell. The folder must contain both `CompWise.ipynb` and `data/processed/compwise_2026.duckdb`.
+
+**To repeat a model run:** configure the course gateway key as `OPENAI_API_KEY` in Colab Secrets and turn on only the relevant switch, such as `RUN_LLM`, `RUN_REVIEW_EVAL`, `RUN_AGENT_V2_EVAL`, or `RUN_INTAKE_EVAL`. The saved evaluation used `gpt-5-nano` through the course gateway. A fresh run may vary because model responses are not deterministic. The website uses its separate OpenAI configuration above.
+
+**To rebuild the database from TCAD's public files:** run the build script on your own computer. It downloads the source files into `data/raw/` and rebuilds the processed DuckDB file. The download is roughly 600 MB; the script notes that TCAD may refuse cloud-hosted downloads. Source URLs and checksums are recorded in `data/processed/source_manifest.json`.
+
+```bash
+python -m pip install pyarrow
+python scripts/build_db.py --root .
+```
+
+**To run the tests:**
+
+```bash
+python -m pip install pytest
+python -m pytest tests/
+```
 
 The review rules and adjustments are research choices that require human inspection. The application should abstain when the evidence is weak or a record conflict cannot be resolved.
