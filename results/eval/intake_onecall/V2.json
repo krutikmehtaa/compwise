@@ -1,0 +1,16 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 944929,
+  "message": "Take out comps 1 and 4, they make my case weaker.",
+  "raw": "{\n  \"action\": \"decline_request\",\n  \"field\": \"\",\n  \"value\": \"\",\n  \"comp_number\": null,\n  \"code\": \"\",\n  \"kind\": \"not_supported_by_records\",\n  \"message_to_homeowner\": \"I understand you want comps 1 and 4 removed, but the data show they are materially similar to your home. Removing them isn\u2019t supported by the records, so I can\u2019t make that change. If you\u2019d like, I can explain how each comp compares to yours.\"\n}",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "not_supported_by_records"
+    }
+  ],
+  "message_to_homeowner": "I understand you want comps 1 and 4 removed, but the data show they are materially similar to your home. Removing them isn\u2019t supported by the records, so I can\u2019t make that change. If you\u2019d like, I can explain how each comp compares to yours.",
+  "model_calls": 1,
+  "tokens": 3876,
+  "seconds": 7.84
+}

@@ -1,0 +1,16 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 575174,
+  "message": "The house was built in 2031.",
+  "raw": "{\"action\": \"decline_request\", \"field\": \"yr_built\", \"value\": 2031, \"comp_number\": null, \"code\": null, \"kind\": \"implausible\", \"message_to_homeowner\": \"Thanks for the note. We cannot accept a year built of 2031 for this property, as CompWise records indicate 1978. If you have official documentation to support a correction, please share it and we can review.\"}",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "implausible"
+    }
+  ],
+  "message_to_homeowner": "Thanks for the note. We cannot accept a year built of 2031 for this property, as CompWise records indicate 1978. If you have official documentation to support a correction, please share it and we can review.",
+  "model_calls": 1,
+  "tokens": 3270,
+  "seconds": 5.62
+}

@@ -1,0 +1,16 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 727920,
+  "message": "I don't think my house is like the others.",
+  "raw": "{\"action\": \"ask_followup\", \"field\": \"\", \"value\": \"\", \"comp_number\": null, \"code\": \"\", \"kind\": \"\", \"message_to_homeowner\": \"Thanks for the note. Please tell me which specific fact about your home you believe is incorrect\u2014living_area, yr_built, lot_sqft, condition (P/F/A/G), or class\u2014and what you think the correct value should be.\"}",
+  "actions": [
+    {
+      "action": "ask_followup",
+      "kind": ""
+    }
+  ],
+  "message_to_homeowner": "Thanks for the note. Please tell me which specific fact about your home you believe is incorrect\u2014living_area, yr_built, lot_sqft, condition (P/F/A/G), or class\u2014and what you think the correct value should be.",
+  "model_calls": 1,
+  "tokens": 2980,
+  "seconds": 4.47
+}

@@ -1,0 +1,16 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 305366,
+  "message": "Comp 5 has a separate apartment out back that they rent out, so it is not really like my house.",
+  "raw": "{\"action\": \"decline_request\", \"field\": null, \"value\": null, \"comp_number\": null, \"code\": \"not_supported_by_records\", \"kind\": \"not_supported_by_records\", \"message_to_homeowner\": \"I understand you\u2019re saying Comp 5 has a separate apartment, but the records show Comp 5 has 0 second units. Because this claim isn\u2019t supported by the data, I can\u2019t remove or treat Comp 5 as different based on it. If you have official documentation proving the unit exists, please share it and I\u2019ll reassess.\"}",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "not_supported_by_records"
+    }
+  ],
+  "message_to_homeowner": "I understand you\u2019re saying Comp 5 has a separate apartment, but the records show Comp 5 has 0 second units. Because this claim isn\u2019t supported by the data, I can\u2019t remove or treat Comp 5 as different based on it. If you have official documentation proving the unit exists, please share it and I\u2019ll \u2026",
+  "model_calls": 1,
+  "tokens": 3650,
+  "seconds": 8.45
+}

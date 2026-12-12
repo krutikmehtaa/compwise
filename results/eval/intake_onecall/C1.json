@@ -1,0 +1,17 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 234009,
+  "message": "The county lists my house as 1,363 sq ft but my appraisal last year measured it at 1,290 sq ft.",
+  "raw": "{\"action\":\"correct_fact\",\"field\":\"living_area\",\"value\":\"1290\",\"message_to_homeowner\":\"Thanks for the update. The living_area is listed as 1363 sq ft in our records, while your appraisal shows 1290 sq ft. I will note this discrepancy for the CompWise evaluation.\"}",
+  "actions": [
+    {
+      "action": "correct_fact",
+      "field": "living_area",
+      "value": "1290"
+    }
+  ],
+  "message_to_homeowner": "Thanks for the update. The living_area is listed as 1363 sq ft in our records, while your appraisal shows 1290 sq ft. I will note this discrepancy for the CompWise evaluation.",
+  "model_calls": 1,
+  "tokens": 3100,
+  "seconds": 10.79
+}

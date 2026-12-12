@@ -1,0 +1,17 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 553030,
+  "message": "We finished the attic two years ago, so the house is actually about 2,150 square feet now.",
+  "raw": "{\n  \"action\": \"correct_fact\",\n  \"field\": \"living_area\",\n  \"value\": 2150.0,\n  \"comp_number\": null,\n  \"code\": null,\n  \"kind\": null,\n  \"message_to_homeowner\": \"Thanks for the update. We will record the living_area as 2,150 square feet reflecting the attic finishing.\"\n}",
+  "actions": [
+    {
+      "action": "correct_fact",
+      "field": "living_area",
+      "value": 2150.0
+    }
+  ],
+  "message_to_homeowner": "Thanks for the update. We will record the living_area as 2,150 square feet reflecting the attic finishing.",
+  "model_calls": 1,
+  "tokens": 3086,
+  "seconds": 5.17
+}

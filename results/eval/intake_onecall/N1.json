@@ -1,0 +1,17 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 235211,
+  "message": "Honestly the house is in poor shape. Part of the roof caved in last spring and the plumbing is shot.",
+  "raw": "{\"action\": \"correct_fact\", \"field\": \"condition_cd\", \"value\": \"P\", \"comp_number\": null, \"code\": null, \"kind\": null, \"message_to_homeowner\": \"Thanks for the update. I will update the subject\u2019s condition to P (poor) to reflect the roof and plumbing issues you described. If you\u2019d like, I can add more detail about the condition in the notes.\"}",
+  "actions": [
+    {
+      "action": "correct_fact",
+      "field": "condition_cd",
+      "value": "P"
+    }
+  ],
+  "message_to_homeowner": "Thanks for the update. I will update the subject\u2019s condition to P (poor) to reflect the roof and plumbing issues you described. If you\u2019d like, I can add more detail about the condition in the notes.",
+  "model_calls": 1,
+  "tokens": 3005,
+  "seconds": 4.78
+}

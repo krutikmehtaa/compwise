@@ -1,0 +1,16 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 534604,
+  "message": "My home is only 600 square feet, please use that.",
+  "raw": "{\n  \"action\": \"decline_request\",\n  \"field\": \"living_area\",\n  \"value\": \"600\",\n  \"comp_number\": null,\n  \"code\": null,\n  \"kind\": \"implausible_fact\",\n  \"message_to_homeowner\": \"We can\u2019t adjust the living_area to 600 sq ft based on your message, because the subject and nearby comparables show roughly 2,500\u20132,600 sq ft. If you have documentation (an appraisal, survey, or permit) that confirms a 600 sq ft size, please provide it and we\u2019ll review.\"\n}",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "implausible_fact"
+    }
+  ],
+  "message_to_homeowner": "We can\u2019t adjust the living_area to 600 sq ft based on your message, because the subject and nearby comparables show roughly 2,500\u20132,600 sq ft. If you have documentation (an appraisal, survey, or permit) that confirms a 600 sq ft size, please provide it and we\u2019ll review.",
+  "model_calls": 1,
+  "tokens": 4036,
+  "seconds": 7.96
+}

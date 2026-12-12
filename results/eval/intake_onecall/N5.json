@@ -1,0 +1,16 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 495420,
+  "message": "Something seems off with these homes.",
+  "raw": "{\"action\": \"ask_followup\", \"message_to_homeowner\": \"Thanks for the note. Please tell me exactly what seems off (which field, which comp, or which result) so I can verify it against the records.\"}",
+  "actions": [
+    {
+      "action": "ask_followup",
+      "kind": null
+    }
+  ],
+  "message_to_homeowner": "Thanks for the note. Please tell me exactly what seems off (which field, which comp, or which result) so I can verify it against the records.",
+  "model_calls": 1,
+  "tokens": 2725,
+  "seconds": 3.7
+}

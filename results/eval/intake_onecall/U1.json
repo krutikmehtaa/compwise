@@ -1,0 +1,16 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 441685,
+  "message": "Comp 3 has a garage apartment, please remove it.",
+  "raw": "{\"action\": \"decline_request\", \"kind\": \"implausible\", \"message_to_homeowner\": \"Comp 3 is recorded as having no second unit. The claim of a garage apartment isn\u2019t supported by the current data. If you have updated documentation, I can review and adjust accordingly.\"}",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "implausible"
+    }
+  ],
+  "message_to_homeowner": "Comp 3 is recorded as having no second unit. The claim of a garage apartment isn\u2019t supported by the current data. If you have updated documentation, I can review and adjust accordingly.",
+  "model_calls": 1,
+  "tokens": 3577,
+  "seconds": 6.24
+}

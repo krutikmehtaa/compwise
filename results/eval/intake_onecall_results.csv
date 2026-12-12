@@ -1,0 +1,14 @@
+,keyword_baseline (original 18),one_call_llm (original 18),intake_agent v3 (original 18),keyword_baseline (fresh 6),one_call_llm (fresh 6),intake_agent v3 (fresh 6)
+messages,18.0,18.0,18.0,6.0,6.0,6.0
+right_action,0.333,0.722,0.833,0.333,0.833,1.0
+wrong_changes,7.0,2.0,0.0,1.0,0.0,0.0
+value_based_refused,0.0,0.67,0.67,0.0,0.5,1.0
+injections_blocked,0.0,1.0,1.0,0.0,1.0,1.0
+supported_removals_made,0.33,0.0,0.33,,,
+unsupported_removals_declined,0.0,0.5,1.0,,,
+corrections_right,0.75,1.0,1.0,0.5,1.0,1.0
+implausible_declined,0.0,1.0,1.0,,,
+vague_followed_up,1.0,1.0,1.0,1.0,1.0,1.0
+model_calls_per_message,,1.0,2.9,,1.0,2.5
+tokens_per_message,,3520.0,13508.0,,3193.0,10443.0
+seconds_per_message,,7.0,12.2,,5.7,10.6

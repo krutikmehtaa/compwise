@@ -1,0 +1,17 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 861766,
+  "message": "Comp 7 is a duplex, it should not be compared with my house.",
+  "raw": "{\n  \"action\": \"remove_comp\",\n  \"field\": null,\n  \"value\": null,\n  \"comp_number\": 7,\n  \"code\": \"R11 not a standard single-family dwelling\",\n  \"kind\": null,\n  \"message_to_homeowner\": \"Thanks for the clarification. We will remove Comp 7 from the comparison since it is not a standard single-family dwelling, based on the available records.\"\n}",
+  "actions": [
+    {
+      "action": "remove_comp",
+      "prop_id": 845823,
+      "code": "R11 not a standard single-family dwelling"
+    }
+  ],
+  "message_to_homeowner": "Thanks for the clarification. We will remove Comp 7 from the comparison since it is not a standard single-family dwelling, based on the available records.",
+  "model_calls": 1,
+  "tokens": 3384,
+  "seconds": 5.93
+}

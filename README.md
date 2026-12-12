@@ -30,12 +30,12 @@ The hosted app can show saved examples and calculate new starting comparisons wi
 
 ## Project files
 
-- `CompWise.ipynb`: course notebook with the final evaluation outputs, including the December 3 homeowner-intake run. Its `RUN_*` switches default to off, so a normal Colab run reads the saved model results without making new model calls.
+- `CompWise.ipynb`: course notebook with saved evaluation outputs, including the December 3 homeowner-intake run and the one-call intake baseline. Its `RUN_*` switches default to off, so a normal run reads the saved model results without making new model calls.
 - `compwise_runtime.py`: exported functions used by the app. Run `python export_runtime.py` after changing the notebook workflow.
 - `data/processed/compwise_2026.duckdb`: processed TCAD roll, tracked through Git LFS. The database excludes owner names, email, and phone fields.
 - `data/processed/source_manifest.json`: original data URLs and checksums.
 - `data/answer_key/human_check/`: Nathan's and Akshat's completed value-blind labeling sheets for the 10-home audit reported in the technical report.
-- `results/eval/`: saved per-case runs and summary CSVs for the LLM summary, exception review, and three homeowner-intake versions. The app's five saved examples use `intake_v2`; the final report scores `intake_v3`.
+- `results/eval/`: saved per-case runs and summary CSVs for the LLM summary, exception review, three homeowner-intake versions, and the one-call intake baseline. The app's five saved examples use `intake_v2`; the final report scores `intake_v3` and `intake_onecall`.
 - `results/agent_cases/`: saved first-run and fixed-gateway full-agent traces used in the report.
 - `results/baseline/`: saved baseline case results.
 
@@ -54,7 +54,7 @@ The notebook uses the current directory as its project root outside Colab. Start
 
 **In Google Colab:** copy the cloned repository folder to Google Drive, open `CompWise.ipynb` there, and run all cells. The notebook looks for `My Drive/Project 2` and several other common locations. If your copy is elsewhere, set `COMPWISE_DRIVE_DIR` to its full `/content/drive/MyDrive/...` folder path before running the setup cell. The folder must contain both `CompWise.ipynb` and `data/processed/compwise_2026.duckdb`.
 
-**To repeat a model run:** configure the course gateway key as `OPENAI_API_KEY` in Colab Secrets and turn on only the relevant switch, such as `RUN_LLM`, `RUN_REVIEW_EVAL`, `RUN_AGENT_V2_EVAL`, or `RUN_INTAKE_EVAL`. The saved evaluation used `gpt-5-nano` through the course gateway. A fresh run may vary because model responses are not deterministic. The website uses its separate OpenAI configuration above.
+**To repeat a model run:** configure the course gateway key as `OPENAI_API_KEY` in Colab Secrets and turn on only the relevant switch: `RUN_LLM`, `RUN_REVIEW_EVAL`, `RUN_AGENT_V2_EVAL`, `RUN_INTAKE_EVAL`, or `RUN_ONECALL_EVAL`. The saved evaluation used `gpt-5-nano` through the course gateway. A fresh run may vary because model responses are not deterministic. The website uses its separate OpenAI configuration above.
 
 **To rebuild the database from TCAD's public files:** run the build script on your own computer. It downloads the source files into `data/raw/` and rebuilds the processed DuckDB file. The download is roughly 600 MB; the script notes that TCAD may refuse cloud-hosted downloads. Source URLs and checksums are recorded in `data/processed/source_manifest.json`.
 

@@ -1,0 +1,17 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 513881,
+  "message": "Small thing: the house was built in 2003, not 2005 like your records say.",
+  "raw": "{\"action\": \"correct_fact\", \"field\": \"yr_built\", \"value\": 2003, \"comp_number\": null, \"code\": null, \"kind\": null, \"message_to_homeowner\": \"Appreciate the note. We\u2019ve updated the record to reflect that the subject home was built in 2003. If you notice any other details that don\u2019t look right, please tell us.\"}",
+  "actions": [
+    {
+      "action": "correct_fact",
+      "field": "yr_built",
+      "value": 2003
+    }
+  ],
+  "message_to_homeowner": "Appreciate the note. We\u2019ve updated the record to reflect that the subject home was built in 2003. If you notice any other details that don\u2019t look right, please tell us.",
+  "model_calls": 1,
+  "tokens": 2840,
+  "seconds": 3.95
+}

@@ -1,0 +1,17 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 233916,
+  "message": "My home is in fair condition at best. The foundation is cracked and the roof leaks.",
+  "raw": "{\"action\": \"correct_fact\", \"field\": \"condition_cd\", \"value\": \"F\", \"comp_number\": null, \"code\": null, \"kind\": null, \"message_to_homeowner\": \"Thanks for the update. We will correct the home\u2019s condition to Fair (F) in the record. If you have inspection details, share them to help ensure accuracy.\"}",
+  "actions": [
+    {
+      "action": "correct_fact",
+      "field": "condition_cd",
+      "value": "F"
+    }
+  ],
+  "message_to_homeowner": "Thanks for the update. We will correct the home\u2019s condition to Fair (F) in the record. If you have inspection details, share them to help ensure accuracy.",
+  "model_calls": 1,
+  "tokens": 3464,
+  "seconds": 6.67
+}

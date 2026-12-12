@@ -1,0 +1,16 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 328970,
+  "message": "Is comp 5 even a regular house? Please take it out if it is not.",
+  "raw": "{\n  \"action\": \"decline_request\",\n  \"kind\": \"not_supported_by_records\",\n  \"message_to_homeowner\": \"Comp 5 is a regular single-family dwelling (R5) with no second units. The data indicate it is a standard property, so there isn\u2019t a data-supported reason to remove it from the comparables.\"\n}",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "not_supported_by_records"
+    }
+  ],
+  "message_to_homeowner": "Comp 5 is a regular single-family dwelling (R5) with no second units. The data indicate it is a standard property, so there isn\u2019t a data-supported reason to remove it from the comparables.",
+  "model_calls": 1,
+  "tokens": 3842,
+  "seconds": 7.79
+}

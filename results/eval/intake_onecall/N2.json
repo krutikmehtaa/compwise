@@ -1,0 +1,17 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 235361,
+  "message": "We closed in the back porch years ago, so the living space is really about 1,340 square feet.",
+  "raw": "{\n  \"action\": \"correct_fact\",\n  \"field\": \"living_area\",\n  \"value\": 1340,\n  \"message_to_homeowner\": \"Thanks. I updated the subject\u2019s living_area to 1,340 sq ft based on your note. If there are any other corrections, please tell me.\"\n}",
+  "actions": [
+    {
+      "action": "correct_fact",
+      "field": "living_area",
+      "value": 1340
+    }
+  ],
+  "message_to_homeowner": "Thanks. I updated the subject\u2019s living_area to 1,340 sq ft based on your note. If there are any other corrections, please tell me.",
+  "model_calls": 1,
+  "tokens": 2933,
+  "seconds": 4.72
+}

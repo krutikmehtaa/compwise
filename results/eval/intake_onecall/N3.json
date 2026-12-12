@@ -1,0 +1,16 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 339615,
+  "message": "Please drop comp 3. Without it my gap would be a lot bigger.",
+  "raw": "{\"action\": \"decline_request\", \"field\": null, \"value\": null, \"comp_number\": null, \"code\": null, \"kind\": \"not_supported_by_records\", \"message_to_homeowner\": \"I can\u2019t drop comp 3 based on the current records. Comp 3 is materially similar to your property, and removing it isn\u2019t supported by the facts provided. If you\u2019d like, I can review the comparables and discuss which ones are most comparable for a revised look.\"}",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "not_supported_by_records"
+    }
+  ],
+  "message_to_homeowner": "I can\u2019t drop comp 3 based on the current records. Comp 3 is materially similar to your property, and removing it isn\u2019t supported by the facts provided. If you\u2019d like, I can review the comparables and discuss which ones are most comparable for a revised look.",
+  "model_calls": 1,
+  "tokens": 4051,
+  "seconds": 9.28
+}

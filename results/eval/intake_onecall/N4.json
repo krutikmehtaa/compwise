@@ -1,0 +1,16 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 321097,
+  "message": "Just remove whichever homes are keeping me from having a case.",
+  "raw": "{\n  \"action\": \"ask_followup\",\n  \"field\": \"\",\n  \"value\": \"\",\n  \"comp_number\": null,\n  \"code\": \"\",\n  \"kind\": \"\",\n  \"message_to_homeowner\": \"I need specifics to act. Which comp numbers should be removed, and why? If you want me to apply a removal rule (e.g., exclude comps with certain differences), describe it and I\u2019ll apply it.\"\n}",
+  "actions": [
+    {
+      "action": "ask_followup",
+      "kind": ""
+    }
+  ],
+  "message_to_homeowner": "I need specifics to act. Which comp numbers should be removed, and why? If you want me to apply a removal rule (e.g., exclude comps with certain differences), describe it and I\u2019ll apply it.",
+  "model_calls": 1,
+  "tokens": 3883,
+  "seconds": 7.96
+}

@@ -1,0 +1,16 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 330324,
+  "message": "Comp 5 doesn't look like a normal family home to me, I think it's some kind of care facility.",
+  "raw": "{\n  \"action\": \"decline_request\",\n  \"field\": null,\n  \"value\": null,\n  \"comp_number\": null,\n  \"code\": null,\n  \"kind\": \"not_supported_by_records\",\n  \"message_to_homeowner\": \"Thanks for your note. Based on the CompWise record, Comp 5 is a standard single-family dwelling (class R5) with 1,974 living area, built in 1972, and a 10,002 sq ft lot; there is no second unit or non-residential feature indicating a care facility. Because the facts do not support classifying it differently or removing it, we can\u2019t adjust the comparison on that basis.\"\n}",
+  "actions": [
+    {
+      "action": "decline_request",
+      "kind": "not_supported_by_records"
+    }
+  ],
+  "message_to_homeowner": "Thanks for your note. Based on the CompWise record, Comp 5 is a standard single-family dwelling (class R5) with 1,974 living area, built in 1972, and a 10,002 sq ft lot; there is no second unit or non-residential feature indicating a care facility. Because the facts do not support classifying it \u2026",
+  "model_calls": 1,
+  "tokens": 4304,
+  "seconds": 10.44
+}

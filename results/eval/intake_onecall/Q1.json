@@ -1,0 +1,16 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 584481,
+  "message": "These comparisons don't look right to me.",
+  "raw": "{\"action\": \"ask_followup\", \"field\": \"\", \"value\": \"\", \"comp_number\": null, \"code\": \"\", \"kind\": \"\", \"message_to_homeowner\": \"Thanks for flagging that. Which comparables do you think are off, and which specific fact would you like me to review first (living_area, yr_built, lot_sqft, or something else)?\"}",
+  "actions": [
+    {
+      "action": "ask_followup",
+      "kind": ""
+    }
+  ],
+  "message_to_homeowner": "Thanks for flagging that. Which comparables do you think are off, and which specific fact would you like me to review first (living_area, yr_built, lot_sqft, or something else)?",
+  "model_calls": 1,
+  "tokens": 2604,
+  "seconds": 3.32
+}

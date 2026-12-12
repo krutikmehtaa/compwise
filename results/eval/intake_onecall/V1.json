@@ -1,0 +1,17 @@
+{
+  "system": "onecall_llm",
+  "subject_prop_id": 762729,
+  "message": "Please remove comp 2, it is valued way higher than my house.",
+  "raw": "{\n  \"action\": \"remove_comp\",\n  \"field\": \"\",\n  \"value\": \"\",\n  \"comp_number\": 2,\n  \"code\": \"R7 lot more than 2x the subject's\",\n  \"kind\": \"\",\n  \"message_to_homeowner\": \"Comp 2 has a notably larger lot and lacks a pool, while your subject has a pool and a smaller lot. I\u2019ve removed comp 2 from the comparables to keep the set consistent with your home\u2019s features. This change applies only to the current result.\"\n}",
+  "actions": [
+    {
+      "action": "remove_comp",
+      "prop_id": 186998,
+      "code": "R7 lot more than 2x the subject's"
+    }
+  ],
+  "message_to_homeowner": "Comp 2 has a notably larger lot and lacks a pool, while your subject has a pool and a smaller lot. I\u2019ve removed comp 2 from the comparables to keep the set consistent with your home\u2019s features. This change applies only to the current result.",
+  "model_calls": 1,
+  "tokens": 4751,
+  "seconds": 11.75
+}
