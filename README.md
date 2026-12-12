@@ -34,7 +34,7 @@ The hosted app can show saved examples and calculate new starting comparisons wi
 - `compwise_runtime.py`: exported functions used by the app. Run `python export_runtime.py` after changing the notebook workflow.
 - `data/processed/compwise_2026.duckdb`: processed TCAD roll, tracked through Git LFS. The database excludes owner names, email, and phone fields.
 - `data/processed/source_manifest.json`: original data URLs and checksums.
-- `data/answer_key/human_check/`: Nathan's and Akshat's completed value-blind labeling sheets for the 10-home audit reported in the technical report.
+- `data/answer_key/human_check/`: value-blind labeling worksheets for the human audit. The `Akshat.xlsx` copy here is a first-pass sheet; the final workbook used for the report still needs to be added.
 - `results/eval/`: saved per-case runs and summary CSVs for the LLM summary, exception review, three homeowner-intake versions, and the one-call intake baseline. The app's five saved examples use `intake_v2`; the final report scores `intake_v3` and `intake_onecall`.
 - `results/agent_cases/`: saved first-run and fixed-gateway full-agent traces used in the report.
 - `results/baseline/`: saved baseline case results.
